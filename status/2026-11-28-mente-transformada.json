@@ -1,0 +1,22 @@
+{
+ "id": "2026-11-28-mente-transformada",
+ "tipo": "imagem",
+ "inicio": "2026-11-29T01:00:25.438545Z",
+ "etapas": [
+  "container feed IG: {'id': '18102146180482228'}",
+  "processamento: {'id': '18102146180482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18047841140829877'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18102146231482228'}",
+  "processamento: {'id': '18102146231482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '17958800109028909'}",
+  "container story IG celioleme: {'id': '18654353902036265'}",
+  "processamento: {'id': '18654353902036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '17963098821267916'}",
+  "foto story FB: {'id': '122114939325531850'}",
+  "story FB: {'success': True, 'post_id': '2420886248663643'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DgTmb6XDL1g/",
+ "fim": "2026-11-29T01:01:41.824846Z"
+}
