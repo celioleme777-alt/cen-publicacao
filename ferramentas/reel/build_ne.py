@@ -6,9 +6,9 @@ os.chdir('/home/claude/work/ne')
 OUT=sys.argv[1] if len(sys.argv)>1 else 'REEL6_PROPOSITO_v2.mp4'
 XF=0.5
 END_START=106.4; END_LEN=4.6; TOTAL=END_START+END_LEN
-SEG=[('P01',0.0,0.0,5.8),('P02',0.0,5.8,11.4),('P03',0.0,11.4,15.6),('P04',0.0,15.6,26.9),
-     ('P05',0.0,26.9,38.2),('P06',0.0,38.2,49.6),('P07',0.0,49.6,60.0),('P08',0.0,60.0,63.6),
-     ('P09',0.0,63.6,76.3),('P10',0.0,76.3,88.2),('P11',0.0,88.2,99.7),('P12',0.0,99.7,TOTAL)]
+SEG=[('P01b',0.0,0.0,5.8),('P02b',0.0,5.8,11.4),('P03',0.0,11.4,15.6),('P04b',0.0,15.6,26.9),
+     ('P05b',0.0,26.9,38.2),('P06b',0.0,38.2,49.6),('P07b',0.0,49.6,60.0),('P08',0.0,60.0,63.6),
+     ('P09',0.0,63.6,76.3),('P10b',0.0,76.3,88.2),('P11b',0.0,88.2,99.7),('P12b',0.0,99.7,TOTAL)]
 N2='NEEMIAS 6:2'; N3='NEEMIAS 6:3'; N4='NEEMIAS 6:4'; N9='NEEMIAS 6:9'; N15='NEEMIAS 6:15'; MT='MATEUS 27:40'
 CAP=[(0.0,'Quem tem um *propósito*',None),(1.2,'sabe dizer *não*',None),(2.38,'e sabe exatamente para onde está indo.',None),
  (5.88,'Neemias sabia.',None),(6.6,'Porque estava em Jerusalém.',None),
