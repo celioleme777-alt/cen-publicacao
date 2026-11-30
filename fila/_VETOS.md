@@ -23,3 +23,4 @@
 - 15/11: 6 promos do oficial canceladas pelo Celio (movidas para cancelados/). Oficial: so Reels.
 - 16/11: Celio pediu de volta a divulgacao do CEN, SEMANAL, no @celioleme e @celiolemeoficial (feed + stories). Fila: promo-semanal-* quartas 21h, conta oficial + collab celioleme, stories nos dois. (A regra 'oficial so Reels' vale para os posts diarios.)
 - 16/11 18:55: trava automatica em publicar.py — se a descricao da imagem (campo origem) tiver elemento vetado, o post nao sai. Nova criacao: legenda trocou 'broto no asfalto' por 'borboleta que deixa o casulo'. 24/12 e 27/12 bloqueados (veleiro) ate trocar imagem.
+- 29/11 23:48: VINHO VETADO (Celio). Nada de vinho nem taça de vinho em imagem ou vídeo; Santa Ceia e brindes com SUCO DE UVA em copo bonito e trabalhado (cristal lapidado, sem haste), nunca taça de vinho. R13 do Resisto descartada; R13b na fila.

@@ -119,7 +119,7 @@
   "id": "R13",
   "reel": "REEL 14 - RESISTO AO DIABO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Close sobre uma mesa de madeira escura e elegante, à noite, com luz dourada lateral: mãos masculinas de camisa clara partem um pão e, em seguida, erguem lentamente um cálice de vidro com vinho tinto escuro contra a luz, que atravessa o vinho e brilha em vermelho profundo. Reverência, Santa Ceia, o sangue de Jesus. Câmera lenta. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas, sem cruz. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "aprovada",
+  "status": "descartada",
   "conv": "5037378fbfe2514e",
   "enviado": "2026-11-26 20:10",
   "obs": "usada na Resisto v1 (26/11)"
@@ -1019,6 +1019,14 @@
   "status": "enviado",
   "conv": "532135a689f5af65",
   "enviado": "2026-11-29 23:15"
+ },
+ {
+  "id": "R13b",
+  "reel": "REEL 14 - RESISTO AO DIABO",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Close sobre uma mesa de madeira escura e elegante, à noite, com luz dourada lateral: mãos masculinas de camisa social branca partem um pão e, em seguida, erguem lentamente um copo baixo de cristal lapidado, trabalhado à mão, sem haste, cheio de suco de uva escuro, contra a luz, que atravessa o suco e brilha em vermelho profundo. Reverência, Santa Ceia, o sangue de Jesus. Câmera lenta. Sem taça de vinho, sem garrafa, sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas, sem cruz. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "conv": null,
+  "enviado": null
  },
  {
   "id": "N06",
