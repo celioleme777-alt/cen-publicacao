@@ -51,3 +51,4 @@ Atualizado 23/11/2026.
 - 30/11 09:45: Resisto v5 APROVADO (Celio 09:38). Na fila: fila/reel14-resisto-ao-diabo, 2026-12-09T01:00Z (ter 08/12 22h), capa CAPA_RESISTO, 3 stories, video reencodado 4,6 Mbps (79 MB) para caber no GitHub; arquivo de VIDEOS = REEL14_RESISTO_AO_DIABO_v5.mp4.
 - 30/11 09:55: Neemias v3 (P04b com camisa branca e relógio) entregue com capa CAPA_PROPOSITO (P12b) e legenda para aprovação; gravado em REEL 6 e CENAS. Ao aprovar: stories em 2–3 partes e fila 2026-12-12T01:00Z (sex 11/12 22h). Citação de Ne 6:3 no vídeo é ARA.
 - 30/11 15:20: Neemias v3 APROVADO; fila/reel6-proposito para 2026-12-12T01:00Z.
+- LIÇÃO 30/11: device_commit_files por stagedPath pode ler versão VELHA de /mnt/user-data/outputs se o mesmo caminho foi usado antes (o _PUBLICACAO.txt voltou a uma versão antiga em 30/11 09:46). Sempre gravar em pasta nova de outputs e conferir o tamanho no device depois. _PUBLICACAO.txt corrigido 30/11 15:30 (763 bytes).
