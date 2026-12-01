@@ -1,0 +1,22 @@
+{
+ "id": "2026-11-30-aguias",
+ "tipo": "imagem",
+ "inicio": "2026-12-01T01:00:23.539407Z",
+ "etapas": [
+  "container feed IG: {'id': '18102517493482228'}",
+  "processamento: {'id': '18102517493482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18123210362061051'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18102517550482228'}",
+  "processamento: {'id': '18102517550482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '17897602077437693'}",
+  "container story IG celioleme: {'id': '18655071628036265'}",
+  "processamento: {'id': '18655071628036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '17979578133187763'}",
+  "foto story FB: {'id': '122115553209531850'}",
+  "story FB: {'success': True, 'post_id': '960338243681380'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DgYwA_dDc07/",
+ "fim": "2026-12-01T01:01:38.263356Z"
+}
