@@ -64,3 +64,4 @@ Atualizado 23/11/2026.
 - 03/12 16:25: post 1 APROVADO e na fila: fila/2027-01-18-estou-por-cima-nunca-por-baixo (seg 18/01 22h).
 - 03/12 16:45: Escatologia 2 gravado (16:33). Cortes: trecho repetido 'às portas/ninguém sabe o dia' (ficou a 2ª tomada) e o fecho repetido (ficou a 2ª tomada); pausas encurtadas + atempo 1,03 + volume ao nível do ep1 (-20 LUFS) -> AUDIO_ESC02_SINAIS_FINAL 2:51. Pasta REELS\ESCATOLOGIA 02 - OS SINAIS DA VOLTA DE JESUS. Aguarda aprovação. Roteiro v6 (com 1 Ts 4:17).
 - 03/12 16:48: Celio APROVOU áudio Escatologia 2 (AUDIO_ESC02_SINAIS_FINAL 2:51).
+- 03/12 17:10: Post 2 Templo (20/01) refeito no Gemini: feed = torre de vidro dourada na hora azul (templo_FEED_v2), story = vista aérea 180° com pavilhão de vidro aceso no parque (templo_STORY_v2). Enviado para aprovação com a legenda (1246 car.). Escatologia 2: transcrevendo áudio final para lista de cenas.
