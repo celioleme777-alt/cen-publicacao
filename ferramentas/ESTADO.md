@@ -66,3 +66,4 @@ Atualizado 23/11/2026.
 - 03/12 16:48: Celio APROVOU áudio Escatologia 2 (AUDIO_ESC02_SINAIS_FINAL 2:51).
 - 03/12 17:10: Post 2 Templo (20/01) refeito no Gemini: feed = torre de vidro dourada na hora azul (templo_FEED_v2), story = vista aérea 180° com pavilhão de vidro aceso no parque (templo_STORY_v2). Enviado para aprovação com a legenda (1246 car.). Escatologia 2: transcrevendo áudio final para lista de cenas.
 - 03/12 17:00: Celio APROVOU legenda Templo. Mandou foto própria (pavilhão de vidro dourado) -> proposta: feed Templo = templo_FEED_v3 (foto dele); torre dourada (templo_gem1) reaproveitada no feed de Luz do mundo 23/01. Story Templo = vista aérea (templo_STORY_v2). Aguarda ok das artes.
+- 03/12 17:05: Celio APROVOU fotos Templo (v2: torre + aérea). Na fila: fila/2027-01-20-sou-templo-do-espirito-santo (01:00Z 21/01). Foto do Celio (pavilhão dourado, templo_celio.png) fica para o feed de Luz do mundo 23/01.
