@@ -68,3 +68,4 @@ Atualizado 23/11/2026.
 - 03/12 17:00: Celio APROVOU legenda Templo. Mandou foto própria (pavilhão de vidro dourado) -> proposta: feed Templo = templo_FEED_v3 (foto dele); torre dourada (templo_gem1) reaproveitada no feed de Luz do mundo 23/01. Story Templo = vista aérea (templo_STORY_v2). Aguarda ok das artes.
 - 03/12 17:05: Celio APROVOU fotos Templo (v2: torre + aérea). Na fila: fila/2027-01-20-sou-templo-do-espirito-santo (01:00Z 21/01). Foto do Celio (pavilhão dourado, templo_celio.png) fica para o feed de Luz do mundo 23/01.
 - 03/12 17:08: Celio escolheu a foto dele para o feed do Templo (templo_FEED_v3) - trocado na fila. Torre dourada (templo_gem1) vai para o feed de Luz do mundo 23/01.
+- 03/12 17:15: Cenas na fila videoq: Escatologia 1 (X01–X16) e Escatologia 2 (Y01–Y21), mesmo protagonista nos dois episódios (homem ~45, grisalho nas têmporas, barba curta, jaqueta azul-marinho + camisa branca, relógio prateado).
