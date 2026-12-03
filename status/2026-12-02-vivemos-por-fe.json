@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-02-vivemos-por-fe",
+ "tipo": "imagem",
+ "inicio": "2026-12-03T01:05:23.915777Z",
+ "etapas": [
+  "container feed IG: {'id': '18102902585482228'}",
+  "processamento: {'id': '18102902585482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18112961363459842'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18102902711482228'}",
+  "processamento: {'id': '18102902711482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '17946257874391650'}",
+  "container story IG celioleme: {'id': '18655770964036265'}",
+  "processamento: {'id': '18655770964036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18141190870737254'}",
+  "foto story FB: {'id': '122116108395531850'}",
+  "story FB: {'success': True, 'post_id': '1865553244591049'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/Dgd6LYwEpon/",
+ "fim": "2026-12-03T01:06:39.237349Z"
+}
