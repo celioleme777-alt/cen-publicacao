@@ -58,3 +58,4 @@ Atualizado 23/11/2026.
 - 03/12 01:31: Celio aprovou manter a arte de 'Deus coroa o meu ano' (28/12). Pasta própria de imagens autorizada: OneDrive\CLAUDE\CRISTO EM NÓS\IMAGENS (mover antigas de Downloads quando houver device_bash).
 - 03/12 01:35: a pedido do Celio, privacidade do story do Facebook pessoal mudada de Amigos (com 3 ocultos) para Público.
 - 03/12 15:40: download voltou (arquivos chegam com atraso; conferir também nomes de tentativas anteriores). Post 1 refeito: 18/01 'EM CRISTO, ESTOU POR CIMA, NUNCA POR BAIXO!' (Dt 28:13 NVI), feed elevador (aprovado como foto), story torres acima das nuvens; legenda 1.297 car. em /home/claude/work/lote1b/legenda_cima.txt. Templo feed baixado (templo_f.png); falta story do templo.
+- 03/12 15:55: story do post 1 trocado (homem de costas no mirante de vidro acima da tempestade, cima_s2.png); post 2 templo enviado (feed templo_f, story átrio com luz, topo escurecido); legenda templo em lote1b/legenda_templo.txt.
