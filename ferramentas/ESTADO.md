@@ -74,3 +74,4 @@ Atualizado 23/11/2026.
 - 03/12 23:09: Celio aprovou legenda nova de 'Dou peso à voz' (1244 car.). Post segue bloqueado até as artes novas.
 - 03/12 23:20: downloads do painel continuam travados (nada novo em Downloads desde 22:35; teste com data-URL também não chegou). Aguardando Celio reiniciar o app. Retorno agendado de hora em hora.
 - 03/12 23:30: Downloads voltaram (Celio). Celio recusou feed escrivaninha (claro, baixa resolução na janela, não transmite). Decisão dele: só tirar a mão deformada -> mantém feed antigo (pai e filho na orla); story novo = casa acesa na colina com a metrópole (voz_STORY.jpg), aguardando ok.
+- 03/12 23:26: Celio aprovou story novo de 'Dou peso à voz'. Post 23/12 desbloqueado (feed antigo + story casa + legenda nova).
