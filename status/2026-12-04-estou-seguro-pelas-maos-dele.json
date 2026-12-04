@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-04-estou-seguro-pelas-maos-dele",
+ "tipo": "imagem",
+ "inicio": "2026-12-04T09:59:37.032787Z",
+ "etapas": [
+  "container feed IG: {'id': '18103122785482228'}",
+  "processamento: {'id': '18103122785482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18120482819332770'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18103123013482228'}",
+  "processamento: {'id': '18103123013482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18147187432716675'}",
+  "container story IG celioleme: {'id': '18656114455036265'}",
+  "processamento: {'id': '18656114455036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '17915314944486793'}",
+  "foto story FB: {'id': '122116485801531850'}",
+  "story FB: {'success': True, 'post_id': '1478433707804477'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DghcG6Djck-/",
+ "fim": "2026-12-04T10:00:52.109989Z"
+}
