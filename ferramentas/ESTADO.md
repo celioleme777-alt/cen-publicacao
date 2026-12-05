@@ -115,3 +115,7 @@ Atualizado 23/11/2026.
 - Ao aprovar: fila/reel08-nunca-passei, publicar_em_utc 2027-01-02T01:00:00Z (22h de 01/01).
 
 - 05/12: REEL 29 v2 com dois-pontos em "E repare quando a restituição chegou:" (pedido do Celio); legenda ajustada; story p1 refeito. Na fila usar v2.
+
+## 05/12/2026 · REEL 9 Um novo caminho (06/01)
+- v1 montado com G01–G12 e AUDIO_MAGOS_DEFINITIVO. Cortada a frase "Neste Natal, Ele continua sendo encontrado por quem O procura" (post sai em 06/01); aguarda o Celio confirmar o corte. Mt 2:10 citado na ARC (é a versão falada). Entregue e gravado na pasta do REEL 9.
+- Ao aprovar: fila/reel09-novo-caminho, publicar_em_utc 2027-01-07T01:00:00Z.
