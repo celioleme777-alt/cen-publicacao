@@ -124,3 +124,4 @@ Atualizado 23/11/2026.
 - v1 montado com A01–A08, A10, A11 e AUDIO_ANANIAS.wav (fala segue o roteiro v6, com "e de todo o mal que ele tem feito", "colega, vizinho"). A09 (volta a ver) não gerou: cota; no trecho das escamas entrou A03. Versículos NVI conferidos (At 9:10, 13, 15, 17). Entregue e gravado na pasta.
 - Ao aprovar: fila/reel0801-instrumento, publicar_em_utc 2027-01-09T01:00:00Z.
 - Pendentes de geração no Gemini: A09 (conv 5735217e4db7ceb0) e J05 (aeef1db8c5f6168b), reenviar quando a cota voltar.
+- 05/12 18:50: Escatologia 1: X01 e X02 conferidos no Gemini sem vídeo (limite de vídeos atingido); provável que X03–X16 e Y01–Y21 estejam iguais. Áudio final em work/x1 (transcrevendo). Ordem de reenvio quando a cota voltar: A09, J05, depois X01→X16, Y01→Y21.
