@@ -94,3 +94,5 @@ Atualizado 23/11/2026.
 - 05/12: legenda de reel parte da fala do vídeo (transcrição) como base, com título "EM CRISTO, …!"; pode ajustar (condensar, polir) quando precisar, sem fugir do que é falado (Celio 05/12 10:53: "não precisa ser regra fixa").
 
 - 05/12 11:00: DOWNLOAD MAIS RÁPIDO: no painel, ler document.querySelector("video").src e fazer fetch(src,{credentials:"include"}) (não precisa clicar Baixar). Empacotar 15 bits por caractere (U+4E00+v) em vez de base64: pedaços de 250.000 caracteres = ~470 KB cada (~10 chamadas por cena de 4-5 MB). Remontar com work/collectu.py <saida> <n> <prefixo> <bytes>. D01-D10 do REEL 22 baixadas assim (work/dc).
+
+- 05/12 11:00: REEL 22 v1 montado (work/dc/build_dc.py; voz = take 1 até "O tempo de Deus chega" + take 2 do trecho do Natal + última confissão; 1:53). Capa, legenda (1.261) e stories p1-p3 prontos em work/dc. Gravado em REELS\REEL 22. Aguarda aprovação do Celio; depois criar fila/reel22-deus-cumpre (publicar_em_utc 2026-12-23T01:00:00Z). Celio NÃO viu as legendas Luz do mundo e Filho amado: reenviadas 05/12, aguardam aprovação.
