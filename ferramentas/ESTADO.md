@@ -90,3 +90,5 @@ Atualizado 23/11/2026.
 - 05/12 09:40: REEL 15 Sou testemunha montado (REEL15_SOU_TESTEMUNHA_v2.mp4, 1:47, 62 MB, sem metadados C2PA): 11 cenas, incluí S11 nova (Bíblia ao amanhecer) para Ap 19:10. Enviado ao Celio para aprovação. Falta capa, stories e fila após ok.
 - 05/12 09:55: REEL 15 v3: cena da Bíblia trocada a pedido do Celio (mesa de vidro em cobertura, vista panorâmica, amanhecer) = S11b (conv 7ea76541b8f39879). Celio disse que o resto do vídeo está perfeito.
 - 05/12 10:15: REEL 15 Sou testemunha na fila (fila/reel15-sou-testemunha, 15/12 22h): v5 com S11d (escrivaninha de vidro, café, pães, suco, Bíblia nova, Manhattan) aprovada pelo Celio; capa CAPA_TESTEMUNHA; legenda 1290 car.; 3 stories.
+
+- 05/12: REGRA (correção do Celio): legenda de reel sai da transcrição do áudio (words.json), não de reescrita livre; título "EM CRISTO, …!" obrigatório também em reel. Conferir legenda × fala antes de mandar.
