@@ -98,3 +98,5 @@ Atualizado 23/11/2026.
 - 05/12 11:00: REEL 22 v1 montado (work/dc/build_dc.py; voz = take 1 até "O tempo de Deus chega" + take 2 do trecho do Natal + última confissão; 1:53). Capa, legenda (1.261) e stories p1-p3 prontos em work/dc. Gravado em REELS\REEL 22. Aguarda aprovação do Celio; depois criar fila/reel22-deus-cumpre (publicar_em_utc 2026-12-23T01:00:00Z). Celio NÃO viu as legendas Luz do mundo e Filho amado: reenviadas 05/12, aguardam aprovação.
 
 - 05/12 11:09: Celio aprovou textos: Luz do mundo (23/01), Filho amado (24/01) e legenda REEL 22 (em ferramentas/legendas_aprovadas). REEL 22: falta aprovar vídeo e capa.
+
+- 05/12 11:40: REEL 7 Deus veio (25/12): N01-N04, N06-N08 em work/dv/clips. N05 descartada (taça de vinho). N09-N11 tinham falhado em 28/11 (pico de demanda) e foram reenviadas nas mesmas conversas; N05b (sem taça) aguarda cota do Gemini (volta 05/12 13:56). Script pronto: work/dv/build_dv.py (SEG e legendas cronometradas; voz única de 1:54). Fala usa "em abundância" em João 10:10 (texto não é NVI puro): legenda do post deve citar sem marcar NVI ou avisar o Celio.
