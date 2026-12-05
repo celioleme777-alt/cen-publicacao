@@ -85,3 +85,4 @@ Atualizado 23/11/2026.
 - 04/12 23:59: a pedido do Celio, enviei REEL13_MEUS_TEMPOS_v4.mp4 só ao grupo WhatsApp DISCIPULADO CRISTO EM NÓS (120363413807020453@g.us). 1ª tentativa foi interrompida por ele no meio: pode ter saído duplicado.
 - 05/12 00:00: CONFIRMADO duplicado no grupo Discipulado. REGRA: envio interrompido = considerar enviado; nunca reenviar sem o Celio confirmar que não chegou.
 - 05/12 08:12: REEL13_MEUS_TEMPOS_v4 copiado para VIDEOS; _PUBLICACAO.txt marcado 'feita' (conferido). Lembrete REEL 14 criado para 09/12 08:10.
+- 05/12 09:12: Chrome continua sem responder na aba Gemini. Não insisto; retomo com o Celio no domingo.
