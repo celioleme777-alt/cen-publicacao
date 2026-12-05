@@ -100,3 +100,5 @@ Atualizado 23/11/2026.
 - 05/12 11:09: Celio aprovou textos: Luz do mundo (23/01), Filho amado (24/01) e legenda REEL 22 (em ferramentas/legendas_aprovadas). REEL 22: falta aprovar vídeo e capa.
 
 - 05/12 11:40: REEL 7 Deus veio (25/12): N01-N04, N06-N08 em work/dv/clips. N05 descartada (taça de vinho). N09-N11 tinham falhado em 28/11 (pico de demanda) e foram reenviadas nas mesmas conversas; N05b (sem taça) aguarda cota do Gemini (volta 05/12 13:56). Script pronto: work/dv/build_dv.py (SEG e legendas cronometradas; voz única de 1:54). Fala usa "em abundância" em João 10:10 (texto não é NVI puro): legenda do post deve citar sem marcar NVI ou avisar o Celio.
+
+- 05/12 12:10: REEL 7: N10 e N11 baixadas. Faltam N09 (família na praia; reenviar) e N05b, ambas quando a cota voltar (13:56). Depois rodar work/dv/build_dv.py.

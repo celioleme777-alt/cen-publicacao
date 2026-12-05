@@ -1075,16 +1075,16 @@
     "id": "N09",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma família corre rindo pela areia de uma praia ao pôr do sol, de costas para a câmera, crianças na frente; vida e alegria em abundância. Câmera lenta. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "enviado",
+    "status": "pendente",
     "conv": "2236f828d0342324",
     "enviado": "2026-12-05 11:30",
-    "obs": "reenviado (falhou em 28/11 por pico de demanda)"
+    "obs": "falhou de novo 05/12 (cota); reenviar após 13:56 na conversa 2236f828d0342324"
   },
   {
     "id": "N10",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma cruz simples de madeira no topo de uma colina baixa ao amanhecer, com o sol nascendo atrás dela e raios de luz; câmera se aproximando devagar. Sem montanhas ao fundo. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "enviado",
+    "status": "baixada",
     "conv": "124f708f38e32abd",
     "enviado": "2026-12-05 11:30",
     "obs": "reenviado (falhou em 28/11 por pico de demanda)"
@@ -1093,7 +1093,7 @@
     "id": "N11",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma porta de entrada de apartamento se abre de dentro para fora e uma luz dourada intensa entra e ilumina toda a casa escura; vista de dentro, de costas para quem abriu. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "enviado",
+    "status": "baixada",
     "conv": "920e2e9c04156af8",
     "enviado": "2026-12-05 11:30",
     "obs": "reenviado (falhou em 28/11 por pico de demanda)"
