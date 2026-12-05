@@ -91,6 +91,6 @@ Atualizado 23/11/2026.
 - 05/12 09:55: REEL 15 v3: cena da Bíblia trocada a pedido do Celio (mesa de vidro em cobertura, vista panorâmica, amanhecer) = S11b (conv 7ea76541b8f39879). Celio disse que o resto do vídeo está perfeito.
 - 05/12 10:15: REEL 15 Sou testemunha na fila (fila/reel15-sou-testemunha, 15/12 22h): v5 com S11d (escrivaninha de vidro, café, pães, suco, Bíblia nova, Manhattan) aprovada pelo Celio; capa CAPA_TESTEMUNHA; legenda 1290 car.; 3 stories.
 
-- 05/12: REGRA (correção do Celio): legenda de reel sai da transcrição do áudio (words.json), não de reescrita livre; título "EM CRISTO, …!" obrigatório também em reel. Conferir legenda × fala antes de mandar.
+- 05/12: legenda de reel parte da fala do vídeo (transcrição) como base, com título "EM CRISTO, …!"; pode ajustar (condensar, polir) quando precisar, sem fugir do que é falado (Celio 05/12 10:53: "não precisa ser regra fixa").
 
 - 05/12 11:00: DOWNLOAD MAIS RÁPIDO: no painel, ler document.querySelector("video").src e fazer fetch(src,{credentials:"include"}) (não precisa clicar Baixar). Empacotar 15 bits por caractere (U+4E00+v) em vez de base64: pedaços de 250.000 caracteres = ~470 KB cada (~10 chamadas por cena de 4-5 MB). Remontar com work/collectu.py <saida> <n> <prefixo> <bytes>. D01-D10 do REEL 22 baixadas assim (work/dc).
