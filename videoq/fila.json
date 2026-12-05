@@ -661,7 +661,7 @@
   "id": "S02",
   "reel": "REEL 15 - SOU TESTEMUNHA",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Num loft moderno à noite, um pequeno grupo de pessoas de costas com as mãos levantadas; uma luz dourada intensa desce do alto e se derrama sobre elas como uma onda. Poder do Espírito. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
+  "status": "baixada",
   "conv": "c4ded6e922de4d65",
   "enviado": "2026-11-27 12:13",
   "obs": "falhou no Gemini (26/11); reenviar"
@@ -714,7 +714,7 @@
   "id": "S04",
   "reel": "REEL 15 - SOU TESTEMUNHA",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Num refeitório de uma obra, um operário de colete, de costas para a câmera, conta algo aos colegas sentados à mesa, que o ouvem atentos e emocionados. Luz natural. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
+  "status": "baixada",
   "conv": "ef69dd42274f6951",
   "enviado": "2026-11-27 12:15",
   "obs": "falhou no Gemini (26/11); reenviar"
@@ -781,7 +781,7 @@
   "id": "S10",
   "reel": "REEL 15 - SOU TESTEMUNHA",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. À noite, numa praça da cidade, um jovem se senta ao lado de um homem que está sozinho num banco e começa a conversar com ele, os dois de costas para a câmera; luz quente dos postes. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
+  "status": "baixada",
   "conv": "a6f0669ba9a4074b",
   "enviado": "2026-11-27 21:11",
   "obs": "falhou no Gemini (26/11); reenviar"
@@ -1627,5 +1627,13 @@
   "status": "enviado",
   "conv": "de2fb1a2105903bc",
   "enviado": "2026-12-04 18:11"
+ },
+ {
+  "id": "S11",
+  "reel": "REEL 15 - SOU TESTEMUNHA",
+  "prompt": "(manual 05/12) Bíblia aberta ao amanhecer junto à janela com vista da cidade",
+  "status": "baixada",
+  "conv": "50610d0f2fdb1ffe",
+  "enviado": "2026-12-05T12:25Z"
  }
 ]
