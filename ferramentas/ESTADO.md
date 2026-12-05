@@ -104,3 +104,5 @@ Atualizado 23/11/2026.
 - 05/12 12:10: REEL 7: N10 e N11 baixadas. Faltam N09 (família na praia; reenviar) e N05b, ambas quando a cota voltar (13:56). Depois rodar work/dv/build_dv.py.
 
 - 05/12 12:48: REEL 22 aprovado (vídeo, capa, legenda). Na fila: fila/reel22-deus-cumpre, 22/12 22h.
+
+- 05/12 14:15: REEL 7 v1 montado (1:59, 98,7 MB), capa, legenda (1.267) e stories em work/dv; gravado em REELS\REEL 7 - DEUS VEIO; enviado ao Celio. Aguarda aprovação; depois fila/reel07-deus-veio para 25/12 22h (publicar_em_utc 2026-12-26T01:00:00Z). Próximo: REEL 29 Deus restitui.

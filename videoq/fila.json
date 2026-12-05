@@ -1075,7 +1075,7 @@
     "id": "N09",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma família corre rindo pela areia de uma praia ao pôr do sol, de costas para a câmera, crianças na frente; vida e alegria em abundância. Câmera lenta. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "pendente",
+    "status": "baixada",
     "conv": "2236f828d0342324",
     "enviado": "2026-12-05 11:30",
     "obs": "falhou de novo 05/12 (cota); reenviar após 13:56 na conversa 2236f828d0342324"
@@ -1653,7 +1653,7 @@
   {
     "id": "N05b",
     "reel": "REEL 7 - DEUS VEIO",
-    "status": "pendente",
+    "status": "baixada",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma sala de jantar moderna em silêncio à noite, cadeiras vazias e um prato de comida intocado com um copo de água, luz fria; aos poucos uma luz dourada quente entra pela porta e muda o ambiente. Sem taças, sem vinho, sem bebidas alcoólicas, sem garrafas. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
     "obs": "cota do Gemini volta 05/12 13:56"
   }
