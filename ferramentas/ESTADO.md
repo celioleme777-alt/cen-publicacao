@@ -108,3 +108,8 @@ Atualizado 23/11/2026.
 - 05/12 14:15: REEL 7 v1 montado (1:59, 98,7 MB), capa, legenda (1.267) e stories em work/dv; gravado em REELS\REEL 7 - DEUS VEIO; enviado ao Celio. Aguarda aprovação; depois fila/reel07-deus-veio para 25/12 22h (publicar_em_utc 2026-12-26T01:00:00Z). Próximo: REEL 29 Deus restitui.
 
 - 05/12 15:20: REEL 29 v1 montado (1:46, 61 MB após recompressão 4600k), capa, legenda (1.222), stories em work/dr; gravado em REELS\REEL 29; enviado ao Celio. Aguarda aprovação; fila 29/12 22h = publicar_em_utc 2026-12-30T01:00:00Z. REEL 7 também aguarda aprovação (fila 2026-12-26T01:00:00Z). Próximo: REEL 8 Nunca passei por aqui (01/01).
+
+## 05/12/2026 · REEL 8 Nunca passei por aqui (01/01)
+- v1 montado com J01–J04, J06–J10 (J05 não gerou: cota do Gemini; pés na água coberto por J09). Entregue ao Celio e gravado na pasta do REEL 8. Aguarda aprovação.
+- Legenda pela fala (1.419 car.), versículos NVI conferidos (Js 3:4 e 3:5). Fala diz "separe hoje o seu coração" (transcrição automática errou "não separe"; roteiro v2 confirma "separe").
+- Ao aprovar: fila/reel08-nunca-passei, publicar_em_utc 2027-01-02T01:00:00Z (22h de 01/01).
