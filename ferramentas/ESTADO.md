@@ -119,3 +119,8 @@ Atualizado 23/11/2026.
 ## 05/12/2026 · REEL 9 Um novo caminho (06/01)
 - v1 montado com G01–G12 e AUDIO_MAGOS_DEFINITIVO. Cortada a frase "Neste Natal, Ele continua sendo encontrado por quem O procura" (post sai em 06/01); aguarda o Celio confirmar o corte. Mt 2:10 citado na ARC (é a versão falada). Entregue e gravado na pasta do REEL 9.
 - Ao aprovar: fila/reel09-novo-caminho, publicar_em_utc 2027-01-07T01:00:00Z.
+
+## 05/12/2026 · REEL 08-01 Sou instrumento de Deus (Ananias, 08/01)
+- v1 montado com A01–A08, A10, A11 e AUDIO_ANANIAS.wav (fala segue o roteiro v6, com "e de todo o mal que ele tem feito", "colega, vizinho"). A09 (volta a ver) não gerou: cota; no trecho das escamas entrou A03. Versículos NVI conferidos (At 9:10, 13, 15, 17). Entregue e gravado na pasta.
+- Ao aprovar: fila/reel0801-instrumento, publicar_em_utc 2027-01-09T01:00:00Z.
+- Pendentes de geração no Gemini: A09 (conv 5735217e4db7ceb0) e J05 (aeef1db8c5f6168b), reenviar quando a cota voltar.
