@@ -994,7 +994,7 @@
     "id": "N01",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. À noite, sobre uma metrópole moderna, as nuvens se abrem e uma luz branca e dourada desce do céu sobre a cidade. Câmera aérea, grandiosa. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "enviado",
+    "status": "baixada",
     "conv": "9caa42fa8438cb3b",
     "enviado": "2026-11-28 12:12"
   },
@@ -1002,7 +1002,7 @@
     "id": "N02",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma rodoviária moderna lotada à noite, multidão apressada; um casal jovem, ela grávida, de costas, procurando lugar sem encontrar. Câmera acompanhando. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "enviado",
+    "status": "baixada",
     "conv": "8853609dde24db6e",
     "enviado": "2026-11-28 12:14"
   },
@@ -1010,7 +1010,7 @@
     "id": "N03",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma garagem simples e limpa iluminada por uma única lâmpada quente; um casal jovem de costas e de perfil cuida de um bebê recém-nascido enrolado numa manta, deitado numa caixa de madeira. Ternura. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "enviado",
+    "status": "baixada",
     "conv": "56ef59587d33131d",
     "enviado": "2026-11-28 12:16"
   },
@@ -1018,7 +1018,7 @@
     "id": "N04",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Corredor de hospital à noite, quase vazio, luz fria; uma pessoa sentada sozinha num banco, de costas, e uma luz quente começa a entrar pela janela do fim do corredor. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "enviado",
+    "status": "baixada",
     "conv": "e7711b7951ffb2cc",
     "enviado": "2026-11-29 23:13"
   },
@@ -1026,9 +1026,10 @@
     "id": "N05",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma sala de jantar moderna em silêncio à noite, cadeiras vazias e um prato intocado, luz fria; aos poucos uma luz dourada quente entra pela porta e muda o ambiente. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "enviado",
+    "status": "descartada",
     "conv": "532135a689f5af65",
-    "enviado": "2026-11-29 23:15"
+    "enviado": "2026-11-29 23:15",
+    "motivo": "taça de vinho na mesa (veto álcool)"
   },
   {
     "id": "R13b",
@@ -1042,7 +1043,7 @@
     "id": "N06",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. De madrugada, uma mulher sentada na beira da cama de costas, a luz do celular no rosto não visível, a cidade escura pela janela; então uma luz suave e quente preenche o quarto. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "enviado",
+    "status": "baixada",
     "conv": "5a3a1e049de7676b",
     "enviado": "2026-11-30 04:12"
   },
@@ -1050,7 +1051,7 @@
     "id": "N07",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. No terraço de um prédio à noite, trabalhadores do turno da noite de uniforme olham para o alto, de costas, enquanto o céu inteiro se ilumina com uma luz intensa e dourada. Espanto e alegria. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "enviado",
+    "status": "baixada",
     "conv": "13db066d5ba5c8d8",
     "enviado": "2026-11-30 04:14"
   },
@@ -1058,7 +1059,7 @@
     "id": "N08",
     "reel": "REEL 7 - DEUS VEIO",
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Um homem de camisa clara caminha de costas por uma rua popular movimentada, tocando o ombro das pessoas; um homem sentado na calçada se levanta, outros sorriem. Bondade e poder. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-    "status": "enviado",
+    "status": "baixada",
     "conv": "e8f3bddd71ad13d5",
     "enviado": "2026-11-30 04:15"
   },
@@ -1076,7 +1077,8 @@
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma família corre rindo pela areia de uma praia ao pôr do sol, de costas para a câmera, crianças na frente; vida e alegria em abundância. Câmera lenta. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
     "status": "enviado",
     "conv": "2236f828d0342324",
-    "enviado": "2026-11-30 09:15"
+    "enviado": "2026-12-05 11:30",
+    "obs": "reenviado (falhou em 28/11 por pico de demanda)"
   },
   {
     "id": "N10",
@@ -1084,7 +1086,8 @@
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma cruz simples de madeira no topo de uma colina baixa ao amanhecer, com o sol nascendo atrás dela e raios de luz; câmera se aproximando devagar. Sem montanhas ao fundo. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
     "status": "enviado",
     "conv": "124f708f38e32abd",
-    "enviado": "2026-11-30 09:16"
+    "enviado": "2026-12-05 11:30",
+    "obs": "reenviado (falhou em 28/11 por pico de demanda)"
   },
   {
     "id": "N11",
@@ -1092,7 +1095,8 @@
     "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma porta de entrada de apartamento se abre de dentro para fora e uma luz dourada intensa entra e ilumina toda a casa escura; vista de dentro, de costas para quem abriu. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
     "status": "enviado",
     "conv": "920e2e9c04156af8",
-    "enviado": "2026-11-30 09:18"
+    "enviado": "2026-12-05 11:30",
+    "obs": "reenviado (falhou em 28/11 por pico de demanda)"
   },
   {
     "id": "U01",
@@ -1645,5 +1649,12 @@
     "status": "baixada",
     "conv": "50610d0f2fdb1ffe",
     "enviado": "2026-12-05T12:25Z"
+  },
+  {
+    "id": "N05b",
+    "reel": "REEL 7 - DEUS VEIO",
+    "status": "pendente",
+    "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma sala de jantar moderna em silêncio à noite, cadeiras vazias e um prato de comida intocado com um copo de água, luz fria; aos poucos uma luz dourada quente entra pela porta e muda o ambiente. Sem taças, sem vinho, sem bebidas alcoólicas, sem garrafas. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+    "obs": "cota do Gemini volta 05/12 13:56"
   }
 ]
