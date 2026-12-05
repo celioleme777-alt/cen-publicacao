@@ -84,3 +84,4 @@ Atualizado 23/11/2026.
 - 04/12 22:20: REEL 13 Meus tempos publicado (https://www.instagram.com/reel/DgjDTkeB9cD/). Chrome do Celio não responde (aba Gemini congelada; provável aviso de downloads múltiplos esperando o Celio). Downloads parados até ele voltar (domingo 06/12). Legendas Luz do mundo (1292) e Filho amado (1270) enviadas para aprovação.
 - 04/12 23:59: a pedido do Celio, enviei REEL13_MEUS_TEMPOS_v4.mp4 só ao grupo WhatsApp DISCIPULADO CRISTO EM NÓS (120363413807020453@g.us). 1ª tentativa foi interrompida por ele no meio: pode ter saído duplicado.
 - 05/12 00:00: CONFIRMADO duplicado no grupo Discipulado. REGRA: envio interrompido = considerar enviado; nunca reenviar sem o Celio confirmar que não chegou.
+- 05/12 08:12: REEL13_MEUS_TEMPOS_v4 copiado para VIDEOS; _PUBLICACAO.txt marcado 'feita' (conferido). Lembrete REEL 14 criado para 09/12 08:10.
