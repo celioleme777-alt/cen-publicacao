@@ -113,3 +113,5 @@ Atualizado 23/11/2026.
 - v1 montado com J01–J04, J06–J10 (J05 não gerou: cota do Gemini; pés na água coberto por J09). Entregue ao Celio e gravado na pasta do REEL 8. Aguarda aprovação.
 - Legenda pela fala (1.419 car.), versículos NVI conferidos (Js 3:4 e 3:5). Fala diz "separe hoje o seu coração" (transcrição automática errou "não separe"; roteiro v2 confirma "separe").
 - Ao aprovar: fila/reel08-nunca-passei, publicar_em_utc 2027-01-02T01:00:00Z (22h de 01/01).
+
+- 05/12: REEL 29 v2 com dois-pontos em "E repare quando a restituição chegou:" (pedido do Celio); legenda ajustada; story p1 refeito. Na fila usar v2.
