@@ -106,3 +106,5 @@ Atualizado 23/11/2026.
 - 05/12 12:48: REEL 22 aprovado (vídeo, capa, legenda). Na fila: fila/reel22-deus-cumpre, 22/12 22h.
 
 - 05/12 14:15: REEL 7 v1 montado (1:59, 98,7 MB), capa, legenda (1.267) e stories em work/dv; gravado em REELS\REEL 7 - DEUS VEIO; enviado ao Celio. Aguarda aprovação; depois fila/reel07-deus-veio para 25/12 22h (publicar_em_utc 2026-12-26T01:00:00Z). Próximo: REEL 29 Deus restitui.
+
+- 05/12 15:20: REEL 29 v1 montado (1:46, 61 MB após recompressão 4600k), capa, legenda (1.222), stories em work/dr; gravado em REELS\REEL 29; enviado ao Celio. Aguarda aprovação; fila 29/12 22h = publicar_em_utc 2026-12-30T01:00:00Z. REEL 7 também aguarda aprovação (fila 2026-12-26T01:00:00Z). Próximo: REEL 8 Nunca passei por aqui (01/01).
