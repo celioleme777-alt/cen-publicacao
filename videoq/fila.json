@@ -1530,7 +1530,7 @@
   "status": "baixada",
   "conv": "2153847615dce6ac",
   "enviado": "2026-12-06 12:59",
-  "obs": " | 06/12: sem vídeo na conversa; reenviar após 12:56Z"
+  "obs": " | 06/12: sem vídeo na conversa; reenviar após 12:56Z | 06/12 13:1xZ: reenvio duplicado pela rotina (conv fd87d190f35f62fc, vídeo pronto, alternativa)"
  },
  {
   "id": "Y08",
@@ -1665,7 +1665,7 @@
   "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje. À noite, num escritório elegante, as mãos de um homem de cerca de 45 anos, pele morena clara, relógio prateado no pulso esquerdo, punho de camisa branca, abrem devagar uma Bíblia moderna de capa de couro preto com bordas das páginas douradas, sobre uma mesa de madeira escura; luz quente de luminária de mesa; a câmera se aproxima lentamente das páginas finas, com o texto impresso em duas colunas, desfocado e ilegível; a mão pousa aberta sobre a página. Sem pergaminho, sem manuscrito antigo, sem texto legível. Sem texto, sem legendas, sem logotipos, sem bebidas alcoólicas, sem correntes ou algemas, sem velas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
   "status": "baixada",
-  "obs": "substitui X03 (16,9–24,2 s) | limite atingido 08:10Z, reenviar após ~13:10Z",
+  "obs": "substitui X03 (16,9–24,2 s) | limite atingido 08:10Z, reenviar após ~13:10Z | 06/12 13:1xZ: reenvio duplicado pela rotina (conv 7f3f0379af3a1e31, vídeo pronto, alternativa)",
   "pedido": "Celio 06/12 01:20–01:37",
   "conv": "c4dcc94cdf7c827f",
   "enviado": "2026-12-06 12:59"
