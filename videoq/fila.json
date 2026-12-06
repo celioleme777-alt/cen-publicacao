@@ -1527,9 +1527,9 @@
   "id": "Y07",
   "reel": "ESCATOLOGIA 02 - OS SINAIS DA VOLTA DE JESUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje. Rua de asfalto de uma cidade moderna se rachando durante um terremoto, postes e semáforos balançando, carros parados, poeira subindo, câmera lenta, plano baixo. Sem pessoas feridas. Sem texto, sem legendas, sem logotipos, sem bebidas alcoólicas, sem correntes ou algemas, sem velas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
-  "conv": "743512fcde82d7d0",
-  "enviado": "2026-12-04 03:16",
+  "status": "baixada",
+  "conv": "2153847615dce6ac",
+  "enviado": "2026-12-06 12:59",
   "obs": " | 06/12: sem vídeo na conversa; reenviar após 12:56Z"
  },
  {
@@ -1664,9 +1664,11 @@
   "id": "X03b",
   "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje. À noite, num escritório elegante, as mãos de um homem de cerca de 45 anos, pele morena clara, relógio prateado no pulso esquerdo, punho de camisa branca, abrem devagar uma Bíblia moderna de capa de couro preto com bordas das páginas douradas, sobre uma mesa de madeira escura; luz quente de luminária de mesa; a câmera se aproxima lentamente das páginas finas, com o texto impresso em duas colunas, desfocado e ilegível; a mão pousa aberta sobre a página. Sem pergaminho, sem manuscrito antigo, sem texto legível. Sem texto, sem legendas, sem logotipos, sem bebidas alcoólicas, sem correntes ou algemas, sem velas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
+  "status": "baixada",
   "obs": "substitui X03 (16,9–24,2 s) | limite atingido 08:10Z, reenviar após ~13:10Z",
-  "pedido": "Celio 06/12 01:20–01:37"
+  "pedido": "Celio 06/12 01:20–01:37",
+  "conv": "c4dcc94cdf7c827f",
+  "enviado": "2026-12-06 12:59"
  },
  {
   "id": "J02b",
@@ -1742,12 +1744,16 @@
   "id": "Y05b",
   "reel": "ESCATOLOGIA 02 - OS SINAIS DA VOLTA DE JESUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje. Um grande auditório moderno de show, vazio, palco com telão de LED apagado e luzes coloridas de espetáculo girando; a parede atrás do palco é lisa e totalmente vazia, sem nenhum símbolo religioso, sem cruz e sem marca de cruz; a câmera avança lentamente pelo corredor central entre as cadeiras vazias. Sem cruz, sem crucifixo, sem símbolo religioso. Sem texto, sem legendas, sem logotipos, sem bebidas alcoólicas, sem correntes ou algemas, sem velas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente"
+  "status": "baixada",
+  "conv": "9e7ac2db5d1ac234",
+  "enviado": "2026-12-06 12:59"
  },
  {
   "id": "Y09b",
   "reel": "ESCATOLOGIA 02 - OS SINAIS DA VOLTA DE JESUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje. Close nas mãos de um homem de cerca de 45 anos, pele morena clara, relógio prateado no pulso esquerdo, punho de camisa branca, virando devagar as páginas finas de uma Bíblia moderna impressa de capa preta, aberta sobre uma mesa de madeira junto a uma janela; luz natural da manhã; texto impresso em duas colunas, desfocado e ilegível. Sem pergaminho, sem manuscrito antigo, sem pena, sem texto legível. Sem texto, sem legendas, sem logotipos, sem bebidas alcoólicas, sem correntes ou algemas, sem velas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente"
+  "status": "baixada",
+  "conv": "4a52163198c9f92f",
+  "enviado": "2026-12-06 12:59"
  }
 ]
