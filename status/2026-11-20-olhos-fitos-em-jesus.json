@@ -1,0 +1,22 @@
+{
+ "id": "2026-11-20-olhos-fitos-em-jesus",
+ "tipo": "imagem",
+ "inicio": "2026-12-06T01:06:04.204232Z",
+ "etapas": [
+  "container feed IG: {'id': '18103392764482228'}",
+  "processamento: {'id': '18103392764482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18005027372811204'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18103392857482228'}",
+  "processamento: {'id': '18103392857482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18115002650231993'}",
+  "container story IG celioleme: {'id': '18656537464036265'}",
+  "processamento: {'id': '18656537464036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '17996414010118029'}",
+  "foto story FB: {'id': '122116961625531850'}",
+  "story FB: {'success': True, 'post_id': '1911160793453874'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DglopG0jE3P/",
+ "fim": "2026-12-06T01:07:17.290343Z"
+}
