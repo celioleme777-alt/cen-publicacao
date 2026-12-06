@@ -142,3 +142,4 @@ Atualizado 23/11/2026.
 - 06/12 05:45: REEL 08-01 v3 montado (A01b no início e em 55,7 s com offset 3; A08b encontro em quarto atual; A06b homem cego). A12 recusada (pose de meditação/yoga). 74 MB; stories p1/p2 v3 (p3 inalterado). Entregue na pasta REEL 08-01. REGRA: nada de pose de meditação, lótus ou mudra nas cenas de oração.
 - 06/12 08:55: Escatologia 2: áudio transcrito (work/x2/words.json, segs.json); Y01-Y05 baixadas em work/x2/clips (prefixos MA-ME). Continuar Y06 em diante (prefixos MF...).
 - 06/12 09:20: Esc2 Y06, Y08, Y09, Y10 baixadas (MF, MH, MI, MJ). Y07 sem vídeo (reenviar quando a cota voltar, 09:56 local). Continuar Y11 (MK...).
+- 06/12 09:30: Esc2 Y11-Y14 baixadas (MK-MN). Próximo Y15 (MO).
