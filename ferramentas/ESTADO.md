@@ -135,3 +135,4 @@ Atualizado 23/11/2026.
 - 06/12 01:46: Capa Escatologia 1 v3 (homem no terraço olhando o relógio, muralhas e Torre de Davi à noite; foto 1536x2752 do Gemini, capa em 1440x2560, work/x1/capa_x1v3.py). v2 (Cidade Velha com cúpula) recusada pelo Celio.
 - 06/12 01:50: Capa Escatologia 1 v4 = v3 com o Domo da Rocha ao fundo (pedido do Celio). work/x1/jer_capa3.jpg, capa_x1v4.py.
 - 06/12 01:50: Capa v4 do Escatologia 1 APROVADA pelo Celio ("Capa relógio ok").
+- 06/12 02:00: Capa Escatologia 1 v5 = v4 em 4K (2160x3840), foto ampliada com Real-ESRGAN x2 (work/esrgan.py, modelo em /home/claude/models). Usar este método nas próximas capas.
