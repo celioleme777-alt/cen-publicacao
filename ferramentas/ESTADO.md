@@ -143,3 +143,4 @@ Atualizado 23/11/2026.
 - 06/12 08:55: Escatologia 2: áudio transcrito (work/x2/words.json, segs.json); Y01-Y05 baixadas em work/x2/clips (prefixos MA-ME). Continuar Y06 em diante (prefixos MF...).
 - 06/12 09:20: Esc2 Y06, Y08, Y09, Y10 baixadas (MF, MH, MI, MJ). Y07 sem vídeo (reenviar quando a cota voltar, 09:56 local). Continuar Y11 (MK...).
 - 06/12 09:30: Esc2 Y11-Y14 baixadas (MK-MN). Próximo Y15 (MO).
+- 06/12 12:05: Escatologia 2: 20 cenas baixadas; build work/x2/build_x2.py (SEG/CAP pela fala, voz tratada voz_eq.wav = DeepFilter 12 + EQ leve); rascunho 2:56 ok. Legenda pronta (work/x2/legenda.txt, 2.107 car., versículos NVI conferidos). Faltam Y07 (terremoto), Y05b (auditório sem cruz) e Y09b (Bíblia moderna) e a imagem da capa (figueira brotando, cidade ao amanhecer): cota de vídeo e de imagem do Gemini volta 12:56Z. Hoje Y05b/Y09b/Y07 são substitutos temporários por link simbólico em clips/.
