@@ -126,3 +126,4 @@ Atualizado 23/11/2026.
 - Pendentes de geração no Gemini: A09 (conv 5735217e4db7ceb0) e J05 (aeef1db8c5f6168b), reenviar quando a cota voltar.
 - 05/12 18:50: Escatologia 1: X01 e X02 conferidos no Gemini sem vídeo (limite de vídeos atingido); provável que X03–X16 e Y01–Y21 estejam iguais. Áudio final em work/x1 (transcrevendo). Ordem de reenvio quando a cota voltar: A09, J05, depois X01→X16, Y01→Y21.
 - 05/12 20:30: A09 e J05 baixadas; REEL 08-01 v2 e REEL 8 v2 entregues e gravados (stories afetados refeitos). X01–X03 baixadas (work/x1/clips); X04, X05 gerando. Cota do Gemini: ~7 vídeos por janela; próxima liberação 05/12 23:56 local. Continuar X06 em diante.
+- 06/12 00:30: Escatologia 1: baixadas X01–X05, X10, X12–X16 (work/x1/clips). Gerando X06, X07, X08, X09 (prompt sem "Israel" no texto da bandeira), X11. ATENÇÃO: várias convs "enviado" já tinham vídeo; esperar 10 s antes de checar (vídeo carrega devagar) para não regerar à toa.
