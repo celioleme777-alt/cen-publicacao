@@ -129,3 +129,4 @@ Atualizado 23/11/2026.
 - 06/12 00:30: Escatologia 1: baixadas X01–X05, X10, X12–X16 (work/x1/clips). Gerando X06, X07, X08, X09 (prompt sem "Israel" no texto da bandeira), X11. ATENÇÃO: várias convs "enviado" já tinham vídeo; esperar 10 s antes de checar (vídeo carrega devagar) para não regerar à toa.
 - 06/12 00:45: Escatologia 1 v1 montado (2:59,8 com cartão final), 15 cenas; X09 (proclamação 1948) NÃO usada: o Gemini pôs bandeira errada (azul-branco-azul com brasão, não é a de Israel). Legenda 2.183 car. (limite 2.200). Entregue e gravado na pasta ESCATOLOGIA 01. Ao enfileirar: reencodar abaixo de 100 MB (hoje 107 MB) e publicar_em_utc 2027-01-06T01:00:00Z.
 - Próximo: Escatologia 2 (Y01–Y21); conferir cada conv com espera de 15 s antes de reenviar.
+- 06/12 01:20: REEL 9 (Novo caminho) aprovado pelo Celio ("Aprovado o 9"); enfileirado em fila/reel09-novo-caminho para 2027-01-07T01:00:00Z (corte de "Neste Natal" mantido). Celio revendo o REEL 8 v2.
