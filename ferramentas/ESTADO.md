@@ -136,3 +136,4 @@ Atualizado 23/11/2026.
 - 06/12 01:50: Capa Escatologia 1 v4 = v3 com o Domo da Rocha ao fundo (pedido do Celio). work/x1/jer_capa3.jpg, capa_x1v4.py.
 - 06/12 01:50: Capa v4 do Escatologia 1 APROVADA pelo Celio ("Capa relógio ok").
 - 06/12 02:00: Capa Escatologia 1 v5 = v4 em 4K (2160x3840), foto ampliada com Real-ESRGAN x2 (work/esrgan.py, modelo em /home/claude/models). Usar este método nas próximas capas.
+- 06/12 02:25: Celio achou a v5 aquém ("tem que ser maravilhosa"). Feitas 2 opções em 4K: A (homem de costas no Monte das Oliveiras, hora dourada, céu com raios de sol, capa_A.py) e B (relógio em primeiro plano com Jerusalém desfocada ao entardecer, mostrador sem marca, capa_B.py). Aguardando escolha.
