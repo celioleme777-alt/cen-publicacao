@@ -134,3 +134,4 @@ Atualizado 23/11/2026.
 - 06/12 01:42: REGRA (Celio): todo o contexto dos vídeos é atualizado, nos dias de hoje. Nada de cena de época bíblica (túnicas, arca, Damasco antiga); a história bíblica é contada pela fala e pelo texto, e a imagem mostra o equivalente atual. Prompts J05b, J06b, A08b, A06b reescritos nesse padrão.
 - 06/12 01:46: Capa Escatologia 1 v3 (homem no terraço olhando o relógio, muralhas e Torre de Davi à noite; foto 1536x2752 do Gemini, capa em 1440x2560, work/x1/capa_x1v3.py). v2 (Cidade Velha com cúpula) recusada pelo Celio.
 - 06/12 01:50: Capa Escatologia 1 v4 = v3 com o Domo da Rocha ao fundo (pedido do Celio). work/x1/jer_capa3.jpg, capa_x1v4.py.
+- 06/12 01:50: Capa v4 do Escatologia 1 APROVADA pelo Celio ("Capa relógio ok").
