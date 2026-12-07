@@ -152,3 +152,10 @@ Atualizado 23/11/2026.
 - Ordem de geração pela data de publicação: REEL 7 (26/12), REEL 29 (30/12), REEL 8 (02/01), Escatologia 1 (06/01), REEL 9 (07/01, G04), Ananias (09/01), Escatologia 2 (13/01).
 - Capa Escatologia 1: opção D entregue 06/12 14:19 (Domo nítido gerado à parte + relógio embutido no muro, ponteiros 11h59 desenhados; work/x1/capa_E.py).
 - Ananias: Celio diz que Ananias é o mais novo; A17 coloca o de camisa branca (Ananias, ~30) impondo as mãos no de camiseta escura (Saulo, ~35, mesmo de A06b).
+
+## REGRAS 07/12 08:03 (Celio)
+- Nada é "pronto" sem ele ver: toda versão vai para ele assistir antes de qualquer status de pronto ou fila.
+- Cenário rico e cinematográfico, com detalhe e direção de arte; nada de cenário pobre (mesa de madeira solta, quarto vazio, homem parado na janela repetido).
+- Oração: nunca mãos juntas/cruzadas (clichê). Ex.: homem sentado na cama, olhos fechados, em comunhão, cenário bonito.
+- Escatologia 2 (ele gostou do vídeo): trocar Y09b (mesa de madeira) por Y33 biblioteca; Y12/Y15/Y16 (janela e quarto pobre) por Y30/Y31/Y32; repetições por Y22-Y29. Novo SEG: Y01 0-8.1, Y02 8.1-14.2, Y03 14.2-19.2, Y04 19.2-25.7, Y23 25.7-29.5, Y05b 29.5-36.2, Y11 36.2-41.9, Y07 41.9-48.9, Y08 48.9-58.2, Y24 58.2-62.4, Y25 62.4-66.3, Y33 66.3-72.6, Y10 72.6-80.5, Y26 80.5-85.4, Y30 85.4-91.3, Y13 91.3-98.9, Y14 98.9-105, Y31 105-110, Y32 110-116, Y27 116-121.8, Y18 121.8-131.1, Y21 131.1-136.4, Y17 136.4-139.2, Y06 139.2-142.7, Y19 142.7-151, Y20 151-159.4, Y29 159.4-162.4, Y28 162.4-167.1, Y22 167.1-fim.
+- Ananias: A05 (preocupado, mão na testa) sai; entra A20 (sentado na cama, olhos fechados, em comunhão, quarto bonito no alto de arranha-céu).
