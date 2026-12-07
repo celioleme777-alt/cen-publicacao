@@ -1876,7 +1876,7 @@
   "id": "N14",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Close de um pequeno presépio de Natal numa sala moderna, ao amanhecer; a câmera se afasta do presépio, atravessa a sala e chega à janela de vidro, revelando a cidade de hoje acordando com o sol nascendo. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
+  "status": "baixada",
   "obs": "06/12: substitui cena repetida (regra sem repetição) | 07/12: Gemini falhou (pico de demanda); reenviar com o texto enriquecido (sala elegante decorada para o Natal)",
   "conv": "276eb5bc881bdd9a"
  },
@@ -2032,7 +2032,7 @@
   "id": "N16",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Um salão de palácio luxuoso e completamente vazio, com lustres de cristal dourados acesos, piso de mármore espelhado e cortinas de veludo; a câmera recua lentamente pelo salão silencioso, sem ninguém. Sem pessoas. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
+  "status": "baixada",
   "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)",
   "conv": "a3b7ed1f9a3fe536"
  },
@@ -2040,23 +2040,23 @@
   "id": "N17",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. À noite, numa grande praça de uma cidade decorada para o Natal, com luzes douradas penduradas entre os prédios, uma multidão diversa de pessoas de hoje, famílias e crianças, sorri e olha para o alto, maravilhada; câmera de drone desce devagar sobre a praça. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
-  "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)",
+  "status": "pendente",
+  "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11) | 07/12 19h: falhou (sobrecarga); reenviar",
   "conv": "54af33b182a9de41"
  },
  {
   "id": "N18",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Numa clínica comunitária moderna e bem iluminada, um médico voluntário de jaleco branco atende com carinho uma senhora idosa e depois uma criança, colocando um curativo e sorrindo; outras pessoas esperam acolhidas; câmera em movimento suave. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
-  "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)",
+  "status": "pendente",
+  "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11) | 07/12 19h: falhou (sobrecarga); reenviar",
   "conv": "bd0568fe48bca36d"
  },
  {
   "id": "N19",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Ao pôr do sol, no jardim gramado de uma casa bonita, uma família de três gerações celebra junta: crianças correm rindo, os avós abraçados, luzes penduradas nas árvores; luz dourada; câmera lenta. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
+  "status": "baixada",
   "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)",
   "conv": "97b654b625516ef0"
  },
@@ -2064,7 +2064,7 @@
   "id": "N20",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Ao anoitecer, numa grande praça, uma árvore de Natal gigante se acende inteira de uma vez, do pé ao topo, com milhares de luzes douradas, diante de uma multidão maravilhada; a câmera sobe acompanhando as luzes até a estrela no topo. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
+  "status": "baixada",
   "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)",
   "conv": "afb3421c8a9384e1"
  },
@@ -2072,7 +2072,7 @@
   "id": "N21",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Numa sala de jantar elegante decorada para o Natal, uma família está reunida à mesa farta e iluminada; na cabeceira, uma cadeira vazia e um lugar posto, iluminados por uma luz dourada suave que entra pela janela; a câmera se aproxima lentamente do lugar vazio. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
+  "status": "baixada",
   "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)",
   "conv": "cdbabd870268f632"
  }
