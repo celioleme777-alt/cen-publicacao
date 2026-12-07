@@ -2131,5 +2131,12 @@
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica, sofisticada e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas elegantes com roupas atuais. Numa sala de jantar de altíssimo padrão decorada para o Natal, com lustre de cristal, mesa longa de mármore, louça fina com borda dourada, taças de cristal com água e suco, arranjos de flores brancas e ramos verdes, uma família elegante está reunida; na cabeceira, uma cadeira vazia e um lugar posto, iluminados por uma luz dourada suave que entra pela janela; a câmera se aproxima lentamente do lugar vazio. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
   "status": "pendente",
   "obs": "07/12 16:59: Celio achou pobres hospital/sala/casa/empresa e o presépio rococó; mesa mais chique"
+ },
+ {
+  "id": "G13",
+  "reel": "REEL 9 - UM NOVO CAMINHO",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. À noite, três viajantes elegantes, com casacos de viagem, numa rua de pedra iluminada de uma cidade antiga e bonita, param, olham para o céu onde uma estrela muito brilhante se fixa acima deles, e se alegram: sorriem, se abraçam, um ergue os braços de alegria; a luz dourada da estrela banha a rua; câmera lenta girando ao redor deles. Sem rostos em close, sem texto, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "07/12: substitui a repetição de G04 em 61.0-66.26 (\"vendo eles a estrela, alegraram-se muito\"); Celio: \"cena repetida, SEMPRE troque\""
  }
 ]
