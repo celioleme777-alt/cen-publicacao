@@ -1924,15 +1924,18 @@
   "id": "U15",
   "reel": "REEL 29 - DEUS RESTITUI",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Close macro de um broto verde novo nascendo entre as cinzas e a terra escura de uma área queimada, gotas de orvalho, a luz da manhã chegando e iluminando o broto; câmera lenta se aproximando. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
-  "obs": "06/12: substitui cena repetida (regra sem repetição)"
+  "status": "enviado",
+  "obs": "06/12: substitui cena repetida (regra sem repetição)",
+  "conv": "6ad69238fdb28a11",
+  "enviado": "2026-12-07 16:09"
  },
  {
   "id": "Y23",
   "reel": "ESCATOLOGIA 02 - OS SINAIS DA VOLTA DE JESUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Close de dedos rolando rapidamente o feed de um celular moderno numa sala escura iluminada só pela tela; no feed passam vídeos de um homem de terno elegante falando com carisma num palco; a câmera se afasta e mostra dezenas de pessoas num vagão de metrô de luxo fazendo o mesmo, hipnotizadas pelos celulares. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
   "status": "pendente",
-  "obs": "07/12: sem repetição e sem cenário pobre (pedido do Celio)"
+  "obs": "07/12: sem repetição e sem cenário pobre (pedido do Celio)",
+  "conv": null
  },
  {
   "id": "Y24",
