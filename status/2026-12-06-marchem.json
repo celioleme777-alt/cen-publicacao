@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-06-marchem",
+ "tipo": "imagem",
+ "inicio": "2026-12-07T01:05:16.989349Z",
+ "etapas": [
+  "container feed IG: {'id': '18103551242482228'}",
+  "processamento: {'id': '18103551242482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18031970540696518'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18103551368482228'}",
+  "processamento: {'id': '18103551368482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18158353831540690'}",
+  "container story IG celioleme: {'id': '18656805151036265'}",
+  "processamento: {'id': '18656805151036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18205938205380402'}",
+  "foto story FB: {'id': '122117290365531850'}",
+  "story FB: {'success': True, 'post_id': '1374435444662950'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DgoNWFtjClG/",
+ "fim": "2026-12-07T01:06:29.298937Z"
+}
