@@ -1859,59 +1859,65 @@
   "id": "N12",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. À noite, numa sala de apartamento bagunçada, um homem de cerca de 40 anos, cansado, sentado no sofá entre caixas, contas e roupas espalhadas; a porta se abre e uma luz quente e dourada entra e ilumina a sala aos poucos; ele levanta a cabeça. Câmera lenta, de perfil. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
+  "status": "baixada",
   "obs": "06/12: substitui cena repetida (regra sem repetição)",
-  "conv": "7ad72bb0732da6ce",
+  "conv": "65f4fb0a6abf70cb",
   "enviado": "2026-12-06 20:19"
  },
  {
   "id": "N13",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Vista aérea noturna da cidade de Belém nos dias de hoje, casas de pedra clara iluminadas nas colinas, ruas com luzes amarelas; no céu limpo e estrelado, uma estrela muito brilhante sobre a cidade; a câmera desce lentamente. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
-  "obs": "06/12: substitui cena repetida (regra sem repetição)"
+  "status": "baixada",
+  "obs": "06/12: substitui cena repetida (regra sem repetição)",
+  "conv": "5a88ffaea59c534d"
  },
  {
   "id": "N14",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Close de um pequeno presépio de Natal numa sala moderna, ao amanhecer; a câmera se afasta do presépio, atravessa a sala e chega à janela de vidro, revelando a cidade de hoje acordando com o sol nascendo. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
   "status": "pendente",
-  "obs": "06/12: substitui cena repetida (regra sem repetição)"
+  "obs": "06/12: substitui cena repetida (regra sem repetição) | 07/12: Gemini falhou (pico de demanda); reenviar com o texto enriquecido (sala elegante decorada para o Natal)"
  },
  {
   "id": "N15",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Uma mulher de cerca de 35 anos, de pé diante de uma janela ao amanhecer, de perfil, leva a mão ao peito e sorri de leve, com os olhos fechados; a luz dourada do sol nascente ilumina seu rosto e a mão. Pessoa de pé, sem posição de meditação. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
-  "obs": "06/12: substitui cena repetida (regra sem repetição)"
+  "status": "baixada",
+  "obs": "06/12: substitui cena repetida (regra sem repetição)",
+  "conv": "9e03ffb129fa6f6a"
  },
  {
   "id": "U11",
   "reel": "REEL 29 - DEUS RESTITUI",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Ao entardecer, numa praça de uma cidade moderna, uma multidão diversa de pessoas de hoje para e olha para o alto enquanto começa a cair uma chuva fina e dourada, iluminada pelo sol; algumas abrem as mãos para receber a chuva. Câmera lenta, plano aberto. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
-  "obs": "06/12: substitui cena repetida (regra sem repetição)"
+  "status": "baixada",
+  "obs": "06/12: substitui cena repetida (regra sem repetição)",
+  "conv": "a36e843eea50c85b"
  },
  {
   "id": "U12",
   "reel": "REEL 29 - DEUS RESTITUI",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Time-lapse de um campo de terra seca e rachada recebendo chuva e ficando verde rapidamente, brotos surgindo e crescendo até virar uma plantação viçosa, sob luz dourada da manhã. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
-  "obs": "06/12: substitui cena repetida (regra sem repetição)"
+  "status": "baixada",
+  "obs": "06/12: substitui cena repetida (regra sem repetição)",
+  "conv": "022128a685fe5a38"
  },
  {
   "id": "U13",
   "reel": "REEL 29 - DEUS RESTITUI",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Ao entardecer, um homem de cerca de 50 anos, sentado ao volante de um carro parado no acostamento de uma estrada vazia, olha pelo retrovisor a estrada que ficou para trás; a câmera foca o reflexo no retrovisor e depois o rosto dele de perfil, pensativo. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
-  "obs": "06/12: substitui cena repetida (regra sem repetição)"
+  "status": "baixada",
+  "obs": "06/12: substitui cena repetida (regra sem repetição)",
+  "conv": "ee56ad85738be1b4"
  },
  {
   "id": "U14",
   "reel": "REEL 29 - DEUS RESTITUI",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Ao nascer do sol, uma cruz de madeira simples e rústica no alto de uma colina acima de uma cidade moderna; a câmera sobe devagar pela base da cruz até revelar o céu dourado e a cidade ao fundo. Sem pessoas. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
-  "obs": "06/12: substitui cena repetida (regra sem repetição)"
+  "status": "baixada",
+  "obs": "06/12: substitui cena repetida (regra sem repetição)",
+  "conv": "1c21eb188fc7be53"
  },
  {
   "id": "U15",
@@ -2017,5 +2023,47 @@
   "prompt": "Vídeo realista em estilo de filmagem de arquivo histórica, preto e branco, granulada, formato vertical 9:16. 14 de maio de 1948, num salão de museu lotado: um homem de terno escuro, visto de longe e de lado, lê de pé uma declaração diante de um microfone antigo, sob duas grandes bandeiras com a estrela de Davi penduradas na parede; a plateia de terno se levanta e aplaude emocionada. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem fumaça, sem bebidas alcoólicas.",
   "status": "pendente",
   "obs": "07/12: Celio aprovou a cena da proclamação de 1948; entra em 88,4-91,9 (\"Em 14 de maio de 1948, ela nasceu\")"
+ },
+ {
+  "id": "N16",
+  "reel": "REEL 7 - DEUS VEIO",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Um salão de palácio luxuoso e completamente vazio, com lustres de cristal dourados acesos, piso de mármore espelhado e cortinas de veludo; a câmera recua lentamente pelo salão silencioso, sem ninguém. Sem pessoas. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)"
+ },
+ {
+  "id": "N17",
+  "reel": "REEL 7 - DEUS VEIO",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. À noite, numa grande praça de uma cidade decorada para o Natal, com luzes douradas penduradas entre os prédios, uma multidão diversa de pessoas de hoje, famílias e crianças, sorri e olha para o alto, maravilhada; câmera de drone desce devagar sobre a praça. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)"
+ },
+ {
+  "id": "N18",
+  "reel": "REEL 7 - DEUS VEIO",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Numa clínica comunitária moderna e bem iluminada, um médico voluntário de jaleco branco atende com carinho uma senhora idosa e depois uma criança, colocando um curativo e sorrindo; outras pessoas esperam acolhidas; câmera em movimento suave. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)"
+ },
+ {
+  "id": "N19",
+  "reel": "REEL 7 - DEUS VEIO",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Ao pôr do sol, no jardim gramado de uma casa bonita, uma família de três gerações celebra junta: crianças correm rindo, os avós abraçados, luzes penduradas nas árvores; luz dourada; câmera lenta. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)"
+ },
+ {
+  "id": "N20",
+  "reel": "REEL 7 - DEUS VEIO",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Ao anoitecer, numa grande praça, uma árvore de Natal gigante se acende inteira de uma vez, do pé ao topo, com milhares de luzes douradas, diante de uma multidão maravilhada; a câmera sobe acompanhando as luzes até a estrela no topo. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)"
+ },
+ {
+  "id": "N21",
+  "reel": "REEL 7 - DEUS VEIO",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Numa sala de jantar elegante decorada para o Natal, uma família está reunida à mesa farta e iluminada; na cabeceira, uma cadeira vazia e um lugar posto, iluminados por uma luz dourada suave que entra pela janela; a câmera se aproxima lentamente do lugar vazio. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11)"
  }
 ]

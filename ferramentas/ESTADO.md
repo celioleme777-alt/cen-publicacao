@@ -161,3 +161,6 @@ Atualizado 23/11/2026.
 - Ananias: A05 (preocupado, mão na testa) sai; entra A20 (sentado na cama, olhos fechados, em comunhão, quarto bonito no alto de arranha-céu).
 - 07/12 08:09 (Celio): "Quanto mais cenas, melhor" e nenhuma repetida. Ao remontar, cortar em trechos curtos (cerca de 3 a 5 s por cena, acompanhando as frases), cada clipe uma vez só. Cena da proclamação de 1948 aprovada para o Escatologia 1 (X17 na fila).
 - 07/12 08:07: pediu mover os reels ultrapassados para "A DELETAR" (agendado para 12:50Z, com o note ligado).
+- 07/12 13:00-16:30Z: Gemini liberou 8 vídeos. Baixados N12, N13, N15 (work/dv/clips) e U11-U14 (work/dr/clips). N14 falhou (pico de demanda). Limite: "Redefinido às 15:56" (18:56Z). Próxima janela: N14 + N16-N21 (divisão dos trechos longos do REEL 7, regra "mais cenas"). Depois U15 + divisões do REEL 29.
+- Download: _cu com padding maior (o último pedaço pequeno volta inline e não é salvo; usar '#'.repeat(150000)). Coletor rápido: work/collect2.py (grep por prefixo, pega o mais recente).
+- device_bash indisponível hoje: mover reels para A DELETAR ficou pendente até o shell voltar.
