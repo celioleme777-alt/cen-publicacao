@@ -51,7 +51,7 @@ Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/c
 2. REEL 29: trocar 5 repetições (U15 + divisões de U04/U02/U09/U10), v3, aprovação · Claude→Celio · 29/12.
 3. REEL 8: J11–J14, v4, aprovação · Claude→Celio · 01/01.
 4. Escatologia 1: 12 repetições, X17 (1948), decidir cenas do ano 70 · Claude (cenas) / CELIO (ano 70) · 05/01.
-5. REEL 9: v2 entregue 08/12 13:35 (G13); trocar vídeo e story p2 na fila só após ele aprovar · Claude→Celio · 06/01.
+5. REEL 9: v2 reprovada (magos diferentes entre cenas, mulher no grupo). Gerar G01b, G06b, G13b, G09b (três homens fixos), montar v3; trocar na fila só após aprovação · 06/01.
 6. Ananias: A13–A20 (arranha-céu, tela do tamanho da parede, A20 cama em comunhão, A17 imposição: Ananias ~30 camisa branca impõe as mãos em Saulo ~35 camiseta escura) · Claude→Celio · 08/01.
 7. Escatologia 2: Y22–Y33 e novo SEG · Claude→Celio · 12/01.
 8. Mover para "A DELETAR": reels/stories ultrapassados (REEL 7 v1–v3, etc.) e capas C–L do Esc 1 · Claude quando houver device_bash (tarefa diária 13:00Z, trig_01REyUXet4ZbhBV7TATZKXTP) ou Celio via chat FHMV.
