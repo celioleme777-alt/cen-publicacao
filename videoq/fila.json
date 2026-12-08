@@ -2032,22 +2032,28 @@
   "id": "Y33",
   "reel": "ESCATOLOGIA 02 - OS SINAIS DA VOLTA DE JESUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Uma biblioteca histórica monumental, com estantes de madeira escura do chão ao teto, galerias e escadas, luminárias acesas; um homem de cerca de 45 anos, de terno, caminha entre as estantes segurando uma Bíblia de couro preto aberta, lendo enquanto anda; a câmera em grua desce do alto da galeria até ele. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
-  "obs": "07/12: sem repetição e sem cenário pobre (pedido do Celio)"
+  "status": "enviado",
+  "obs": "07/12: sem repetição e sem cenário pobre (pedido do Celio)",
+  "conv": "8cfb346fafddb916",
+  "enviado": "2026-12-08 17:08"
  },
  {
   "id": "A20",
   "reel": "REEL 08-01 - SOU INSTRUMENTO DE DEUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Num quarto amplo e bonito de um apartamento no alto de um arranha-céu, ao entardecer, um jovem de cerca de 30 anos, cabelo curto escuro, barba curta, camisa social branca, está sentado na beira de uma cama bem arrumada, as mãos repousando soltas sobre os joelhos, os olhos fechados, sereno, em comunhão com Deus; atrás dele, uma janela panorâmica com a cidade dourada ao pôr do sol; a câmera se aproxima lentamente, de perfil. Sem mãos unidas, sem posição de meditação. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
-  "obs": "07/12: oração sem mãos juntas (clichê), sentado na cama, olhos fechados, cenário bonito; substitui A05"
+  "status": "enviado",
+  "obs": "07/12: oração sem mãos juntas (clichê), sentado na cama, olhos fechados, cenário bonito; substitui A05",
+  "conv": "1bf1f05cde39f2b6",
+  "enviado": "2026-12-08 17:11"
  },
  {
   "id": "X17",
   "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
   "prompt": "Vídeo realista em estilo de filmagem de arquivo histórica, preto e branco, granulada, formato vertical 9:16. 14 de maio de 1948, num salão de museu lotado: um homem de terno escuro, visto de longe e de lado, lê de pé uma declaração diante de um microfone antigo, sob duas grandes bandeiras com a estrela de Davi penduradas na parede; a plateia de terno se levanta e aplaude emocionada. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem fumaça, sem bebidas alcoólicas.",
-  "status": "pendente",
-  "obs": "07/12: Celio aprovou a cena da proclamação de 1948; entra em 88,4-91,9 (\"Em 14 de maio de 1948, ela nasceu\")"
+  "status": "erro",
+  "obs": "07/12: Celio aprovou a cena da proclamação de 1948; entra em 88,4-91,9 (\"Em 14 de maio de 1948, ela nasceu\") | 08/12: Gemini recusou (limitação de figura pública); prompt precisa de ajuste",
+  "conv": "788c09a90c843fb8",
+  "enviado": "2026-12-08 17:14"
  },
  {
   "id": "N16",
@@ -2061,17 +2067,19 @@
   "id": "N17",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. À noite, numa grande praça de uma cidade decorada para o Natal, com luzes douradas penduradas entre os prédios, uma multidão diversa de pessoas de hoje, famílias e crianças, sorri e olha para o alto, maravilhada; câmera de drone desce devagar sobre a praça. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
+  "status": "enviado",
   "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11) | 07/12 19h: falhou (sobrecarga); reenviar",
-  "conv": "54af33b182a9de41"
+  "conv": "84d39ac955a915c5",
+  "enviado": "2026-12-08 17:16"
  },
  {
   "id": "N18",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Numa clínica comunitária moderna e bem iluminada, um médico voluntário de jaleco branco atende com carinho uma senhora idosa e depois uma criança, colocando um curativo e sorrindo; outras pessoas esperam acolhidas; câmera em movimento suave. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
+  "status": "enviado",
   "obs": "07/12: mais cenas (dividir trechos longos de N03, N07, N08, N09, N10, N11) | 07/12 19h: falhou (sobrecarga); reenviar",
-  "conv": "bd0568fe48bca36d"
+  "conv": "276df23bf85b5072",
+  "enviado": "2026-12-08 17:18"
  },
  {
   "id": "N19",
@@ -2101,8 +2109,10 @@
   "id": "N12b",
   "reel": "REEL 7 - DEUS VEIO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica, sofisticada e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas elegantes com roupas atuais. À noite, numa garagem subterrânea moderna e elegante, um homem de cerca de 40 anos, de camisa social com a gravata afrouxada, está sentado ao volante de um carro sedã preto parado, cabeça baixa, cansado; aos poucos uma luz quente e dourada enche a garagem e ilumina o carro; ele levanta a cabeça. Câmera lenta, de lado. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
-  "obs": "07/12 16:59: Celio achou pobres hospital/sala/casa/empresa e o presépio rococó; mesa mais chique"
+  "status": "enviado",
+  "obs": "07/12 16:59: Celio achou pobres hospital/sala/casa/empresa e o presépio rococó; mesa mais chique",
+  "conv": "81c9078d61fc94e4",
+  "enviado": "2026-12-08 17:19"
  },
  {
   "id": "N22",
