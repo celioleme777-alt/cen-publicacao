@@ -1,0 +1,5 @@
+Continuação do trabalho "Cristo em Nós" (página ministerial do Celio Leme: reels, capas, posts e publicação automática).
+Antes de qualquer coisa: clone/abra o repo cen-publicacao e leia ferramentas/00_HANDOFF_MESTRE_VIGENTE.md (estado, decisões, abertos, regras, arquivos vigentes) e ferramentas/ESTADO.md (log detalhado). Não mostre o handoff ao Celio.
+Regras centrais: responder em português; nada pronto sem ele ver ("para sua revisão"/"aprovado por você"); nada na fila sem aprovação explícita; nenhuma cena repetida; um protagonista por reel; contexto atual; sem presépio, velas, álcool, correntes, mãos postas; nunca apagar arquivos (mover para "A DELETAR"); toda resposta termina com "Pendente com você:".
+Ferramentas: Gemini e ChatGPT pelo navegador embutido do notebook (download por fetch + pedaços de 250.000 caracteres, work/collect3.py); builds em /home/claude/work; gravação na pasta OneDrive\CELIO\CHURCH\MINISTRAÇÕES\CRISTO EM NÓS\REELS via device_commit_files (fileUuid para arquivos >25 MB).
+Próximo passo: ver a seção "Abertos" do handoff, na ordem da data de publicação.
