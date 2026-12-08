@@ -47,7 +47,7 @@ Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/c
 - 08/12 07:41 · responder sempre em português · chat [CEL]
 
 ## 3. Abertos (o que falta · dono · prazo · próxima ação)
-1. N28b + REEL 7 v5 + capa/legenda + fila 26/12 01Z · Claude · antes de 25/12 · gerar 12:00 de 08/12.
+1. N28c (levantar gradual: um pé, o outro, perde o equilíbrio, se ajusta; Celio 08/12 13:06) + REEL 7 v6 (v5 com N28b montada em work/dv/R7v5.mp4, não enviada) + capa/legenda + fila 26/12 01Z · Claude · antes de 25/12 · gerar 12:00 de 08/12.
 2. REEL 29: trocar 5 repetições (U15 + divisões de U04/U02/U09/U10), v3, aprovação · Claude→Celio · 29/12.
 3. REEL 8: J11–J14, v4, aprovação · Claude→Celio · 01/01.
 4. Escatologia 1: 12 repetições, X17 (1948), decidir cenas do ano 70 · Claude (cenas) / CELIO (ano 70) · 05/01.

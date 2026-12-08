@@ -2136,7 +2136,7 @@
   "id": "G13",
   "reel": "REEL 9 - UM NOVO CAMINHO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. À noite, três viajantes elegantes, com casacos de viagem, numa rua de pedra iluminada de uma cidade antiga e bonita, param, olham para o céu onde uma estrela muito brilhante se fixa acima deles, e se alegram: sorriem, se abraçam, um ergue os braços de alegria; a luz dourada da estrela banha a rua; câmera lenta girando ao redor deles. Sem rostos em close, sem texto, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "pendente",
+  "status": "enviado 08/12 13:00 (conv 582f58607fbd0abe)",
   "obs": "07/12: substitui a repetição de G04 em 61.0-66.26 (\"vendo eles a estrela, alegraram-se muito\"); Celio: \"cena repetida, SEMPRE troque\""
  },
  {
@@ -2148,7 +2148,13 @@
  {
   "id": "N28b",
   "reel": "REEL 7",
-  "status": "pendente",
+  "status": "baixado; Celio pediu levantar gradual (pé por pé, perde equilíbrio, se ajusta)",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16, movimento lento. Ambientação nos dias de hoje, pessoas com roupas atuais. Durante o dia, numa rua de pedra de uma cidade antiga, com prédios de pedra clara e varandas de ferro, um homem de cerca de 50 anos, magro, sentado numa cadeira de rodas gasta, com as pernas finas e atrofiadas cobertas por uma manta, visivelmente paralisado há muitos anos. Um homem de cerca de 35 anos, cabelo escuro curto e barba curta, de camisa social branca de manga comprida e calça preta, se ajoelha diante dele, olha nos olhos dele e coloca a mão sobre o joelho dele, em silêncio. Muito devagar, o homem da cadeira apoia as mãos nos braços da cadeira, as pernas tremem, ele se levanta com esforço e insegurança, quase cai, é amparado pelo homem de camisa branca, firma os pés no chão e dá os primeiros passos lentos e trêmulos, chorando; as pessoas da rua param e olham, emocionadas, cobrindo a boca com a mão. Câmera lenta, de lado, ritmo contemplativo e real. Sem mãos postas, sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura."
+ },
+ {
+  "id": "N28c",
+  "reel": "REEL 7",
+  "status": "pendente",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16, em câmera lenta e ritmo muito gradual. Ambientação nos dias de hoje, pessoas com roupas atuais. Durante o dia, numa rua de pedra de uma cidade antiga, com prédios de pedra clara e varandas de ferro, um homem de cerca de 50 anos, magro, de suéter cinza, sentado numa cadeira de rodas gasta, com as pernas finas cobertas por uma manta, visivelmente paralisado há muitos anos. Diante dele, um homem de cerca de 35 anos, cabelo escuro curto e barba curta, de camisa social branca de manga comprida e calça preta, segura as duas mãos dele. A ação acontece passo a passo, devagar: primeiro o homem da cadeira tira a manta e coloca um pé no chão, com dificuldade; depois coloca o outro pé; segurando nas mãos do homem de camisa branca, ele tenta se erguer, as pernas tremem, ele fica inseguro, perde o equilíbrio e quase cai para o lado; é segurado; respira, tenta de novo, firma os joelhos e, aos poucos, consegue ficar de pé, ainda apoiado; por fim dá um primeiro passo curto e trêmulo, olhando para as próprias pernas, emocionado. As pessoas da rua param e assistem em silêncio. Câmera lenta, de lado, plano médio. Sem mãos postas, sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura."
  }
 ]
