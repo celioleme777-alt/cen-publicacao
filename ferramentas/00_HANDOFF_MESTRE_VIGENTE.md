@@ -1,7 +1,7 @@
 # 00_HANDOFF_MESTRE_VIGENTE — Cristo em Nós (Reels, capas, publicação)
 Uso interno. Não mostrar ao Celio. Consultar antes de produzir/responder; atualizar a cada fato novo.
 Montado em 08/12/2026 10:45 (BRT). Legenda de evidência: [DOC] fato documentado (arquivo/pasta/fila/e-mail), [CEL] dito pelo Celio no chat (relato com data/hora), [INF] inferência minha, [HIP] hipótese, [SEM FONTE].
-Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/cristo-em-nos.md, pasta REELS no OneDrive (listagem 08/12 10:40), REELS\_PUBLICACAO.txt e REELS\_MUDANCAS.txt, repo fila/ (publicar_em_utc), videoq/fila.json. E-mail (Outlook + Gmail, desde 01/11): nada sobre reels além de "Pendências do dia 04/11" (Cristo em Nós: aprovar temas e artes do lote 20/11) [DOC]. Agenda Outlook: NÃO conferida na montagem (Graph rate limit 429) — conferir antes de citar datas de compromisso. WhatsApp: sem acesso de leitura confiável nesta conversa.
+Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/cristo-em-nos.md, pasta REELS no OneDrive (listagem 08/12 10:40), REELS\_PUBLICACAO.txt e REELS\_MUDANCAS.txt, repo fila/ (publicar_em_utc), videoq/fila.json. E-mail (Outlook + Gmail, desde 01/11): nada sobre reels além de "Pendências do dia 04/11" (Cristo em Nós: aprovar temas e artes do lote 20/11) [DOC]. Agenda Outlook: conferida 08/12 10:50 (ver seção 5). WhatsApp: sem acesso de leitura confiável nesta conversa.
 
 ## 1. Estado atual por frente
 
@@ -64,7 +64,7 @@ Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/c
 - Interno: revisões pendentes do Celio = REEL 29 v2, REEL 8 v3, REEL 08-01 v3, Esc 1 v2 (após trocas), REEL 7 v5.
 
 ## 5. Próximas reuniões e entregas
-- Agenda NÃO conferida (Graph 429 em 08/12 10:40). Datas acima são de publicação (fila), não reuniões. Conferir agenda antes de citar qualquer compromisso.
+- Agenda Outlook conferida 08/12 10:50 (08/12–25/12, 25 de 35 itens): nenhum evento do Cristo em Nós; agenda do período é da MESA/clientes. Véspera e Natal marcados como feriado (24–25/12). Datas acima são de publicação (fila). [DOC]
 
 ## 6. Superados
 - REEL 7: v1 (05/12) → v2 (07/12) → v3 (08/12 08:00) → v4 (08/12 08:30) → v5 (pendente N28b). N21b (taças âmbar/candelabros) → N21c; N14b (presépio) → N14c; N18 (médico) → N28 → N28b; N03 → N03b; N17 retirado (repetia N20).
