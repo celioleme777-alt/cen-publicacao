@@ -186,3 +186,8 @@ Atualizado 23/11/2026.
 - 08/12 16:15Z: N28b baixado (paralítico em cadeira de rodas, mesmo protagonista) e v5 montada (work/dv/R7v5.mp4), NÃO enviada: Celio (13:06) pediu levantar gradual — um pé, depois o outro, inseguro, perde equilíbrio, depois se ajusta. N28c na fila; cota esgotou. G13 (REEL 9) enviado conv 582f58607fbd0abe.
 - 08/12 16:35Z: REEL 9 v2 (G13: três viajantes se alegram sob a estrela, no lugar da repetição de G04 em 61.0-66.26) + STORY p2_v2 (41.0-79.4) enviados para revisão e gravados na pasta REEL 9. Fila NÃO trocada (fila/reel09-novo-caminho segue com v1) até ele ver. N28c: cota esgotada às 13:24; agendado 18:30Z.
 - 08/12 16:40Z: Celio sobre REEL 9 v2: 'os magos estão de uma forma numa cena e de outro na outra. Tem até uma mulher!?' REGRA: magos = três HOMENS, sempre os mesmos (descrição fixa em G01b/G06b/G13b/G09b na videoq). Refazer G01 (tinha mulher), G06 (mochileiros), G13 (tinha mulher), G09 (época/capuz, Maria) -> G01b, G06b, G13b, G09b. Montar REEL 9 v3; fila continua com v1 até aprovação.
+
+## 09/12 08:30 (BRT)
+- N28c baixado e conferido (levanta gradual: pé, outro pé, apoio, desequilíbrio, firma). REEL 7 v6 montado (N28b→N28c em 70.5–78.6), enviado ao Celio para revisão com STORY p2 v6. fileUuids: reel a24bf99f-5b2e-4c24-abd6-278190b6aa2e, story 2c008a79-71cc-45a4-9993-fde5ac54a52a. Gravar em REELS\REEL 7 - DEUS VEIO quando o note voltar (v4 vai para A DELETAR só após aprovação).
+- G01b pronto no Gemini (d3ac4acec91d4b52), 7 de 10 blocos RX baixados antes de cair a ponte; G06b, G13b em geração; G09b enviado (8d6344952b14042c).
+- Gatilho 11:10Z: conferir REEL 14 publicado 08/12 e copiar v5 para VIDEOS. Pendente: note offline.

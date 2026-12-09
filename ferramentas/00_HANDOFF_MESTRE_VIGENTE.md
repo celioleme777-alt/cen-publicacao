@@ -100,3 +100,5 @@ Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/c
 
 ## 10. Prompt de abertura para conversa nova
 (ver ferramentas/00_PROMPT_ABERTURA.md — gerar/atualizar quando a troca for necessária)
+
+- 09/12: REEL 7 v6 (N28c) enviado para revisão; REEL 9 v3 aguardando clipes G01b/G06b/G13b/G09b (todos gerados ou em geração no Gemini). Regra confirmada: cura gradual e realista.
