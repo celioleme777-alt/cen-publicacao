@@ -191,3 +191,10 @@ Atualizado 23/11/2026.
 - N28c baixado e conferido (levanta gradual: pé, outro pé, apoio, desequilíbrio, firma). REEL 7 v6 montado (N28b→N28c em 70.5–78.6), enviado ao Celio para revisão com STORY p2 v6. fileUuids: reel a24bf99f-5b2e-4c24-abd6-278190b6aa2e, story 2c008a79-71cc-45a4-9993-fde5ac54a52a. Gravar em REELS\REEL 7 - DEUS VEIO quando o note voltar (v4 vai para A DELETAR só após aprovação).
 - G01b pronto no Gemini (d3ac4acec91d4b52), 7 de 10 blocos RX baixados antes de cair a ponte; G06b, G13b em geração; G09b enviado (8d6344952b14042c).
 - Gatilho 11:10Z: conferir REEL 14 publicado 08/12 e copiar v5 para VIDEOS. Pendente: note offline.
+
+## 09/12 16h20 (BRT)
+- Note voltou ~16h. REEL 7 v6 + story p2 v6 gravados em REELS\REEL 7 - DEUS VEIO.
+- G01b, G06b, G13b aprovados (os três magos iguais, sem mulher). G09b descartado (tarjas pretas no início e o mago negro some ao ajoelhar); G09c gerado e aprovado.
+- REEL 9 v3 montado em teste (work/mg/R9v3_test.mp4). Falta trocar G03 (estudioso sozinho, 8.2–15.7, "O título de reis veio da tradição"), que seria um quarto homem. G03b na fila (cota Gemini em 90%, zera 17h56).
+- REEL 14: publicado 08/12, copiado para VIDEOS, _PUBLICACAO.txt marcado "feita". Lembrete REEL 6 criado (12/12 11:10Z).
+- Fila do Git reconciliada com origin (merge por id).
