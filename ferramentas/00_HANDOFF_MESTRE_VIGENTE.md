@@ -103,3 +103,4 @@ Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/c
 
 - 09/12: REEL 7 v6 (N28c) enviado para revisão; REEL 9 v3 aguardando clipes G01b/G06b/G13b/G09b (todos gerados ou em geração no Gemini). Regra confirmada: cura gradual e realista.
 - 09/12 16h: REEL 7 v6 gravado na pasta (aguarda aprovação). REEL 9 v3 aguarda G03b (cena do estudioso sozinho virava quarto mago). REEL 14 em VIDEOS. Regra reforçada: em cena dos magos, os três sempre visíveis.
+- 09/12 22h: REEL 9 v3 entregue para revisão e gravado na pasta (v2 fica até aprovação). Fila de publicação do REEL 9 ainda com v1; trocar só após aprovação.

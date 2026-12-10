@@ -198,3 +198,7 @@ Atualizado 23/11/2026.
 - REEL 9 v3 montado em teste (work/mg/R9v3_test.mp4). Falta trocar G03 (estudioso sozinho, 8.2–15.7, "O título de reis veio da tradição"), que seria um quarto homem. G03b na fila (cota Gemini em 90%, zera 17h56).
 - REEL 14: publicado 08/12, copiado para VIDEOS, _PUBLICACAO.txt marcado "feita". Lembrete REEL 6 criado (12/12 11:10Z).
 - Fila do Git reconciliada com origin (merge por id).
+
+## 09/12 22h (BRT)
+- G03b: 1ª conversa (8a4b0edab1674ebd) recusada pelo Gemini ("figuras públicas"); reenviado com descrição por cabelo/óculos em vez de idade (92d6c0b31082ec4e), aprovado.
+- REEL 9 v3 montado (G01b, G03b, G06b, G13b, G09c), enviado ao Celio para revisão e gravado em REELS\REEL 9 - UM NOVO CAMINHO com stories p1/p2 v3. Fila de publicação continua com v1 (07/01) até aprovação.
