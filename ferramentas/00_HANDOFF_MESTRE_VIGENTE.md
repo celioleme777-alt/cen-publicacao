@@ -109,3 +109,4 @@ Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/c
 - 10/12 12h: REEL 29 v3 e REEL 8 v4 (sem repetições) enviados para revisão e gravados nas pastas; aguardam aprovação. Fila de publicação não alterada.
 - REGRA 10/12: não usar cruz nas cenas (Celio 'não gosto muito de cruz'). REGRA 10/12: em revisões, mandar só as cenas trocadas, não o vídeo completo.
 - REGRA 10/12: antes de entregar, conferir as legendas da tela contra a transcrição da fala (erro 'Esse/Ele, sim' no REEL 7). REEL 7 vigente: v9 (vídeo), p1 v4, p2 v7, p3 v9, capa v2, legenda v3; falta aprovação de capa e legenda.
+- 10/12 15h10: REEL 29 v4 (sem cruz) e REEL 8 v5 (pastor no lugar do 'maestro') nas pastas; aguardam aprovação final. REEL 7 v8 (túmulo) aprovado como cena ('perfeito'); capa v2 e legenda v2 aguardam.

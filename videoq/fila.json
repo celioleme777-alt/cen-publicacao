@@ -1206,7 +1206,7 @@
   "id": "J04",
   "reel": "REEL 8 - NUNCA PASSEI POR AQUI",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Num auditório moderno, um grupo de pessoas de costas, de pé, com as mãos levantadas, preparando-se; luz quente do palco. Expectativa. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "baixada",
+  "status": "descartada",
   "conv": "22105c975656dd11",
   "enviado": "2026-12-01 15:15"
  },
@@ -1916,7 +1916,7 @@
   "id": "U14",
   "reel": "REEL 29 - DEUS RESTITUI",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Ao nascer do sol, uma cruz de madeira simples e rústica no alto de uma colina acima de uma cidade moderna; a câmera sobe devagar pela base da cruz até revelar o céu dourado e a cidade ao fundo. Sem pessoas. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "aprovada",
+  "status": "descartada",
   "obs": "06/12: substitui cena repetida (regra sem repetição)",
   "conv": "1c21eb188fc7be53"
  },
@@ -2260,6 +2260,30 @@
   "status": "aprovada",
   "prompt": "Ao amanhecer, cozinha moderna; homem ~45, camisa clara, Bíblia aberta e café, luz dourada; levanta os olhos sereno (68.9–73.7 \"Precisa seguir a presença\")",
   "conv": "0dcfbf681c573316",
+  "enviado": "2026-12-10"
+ },
+ {
+  "id": "U16",
+  "reel": "REEL 29",
+  "status": "aprovada",
+  "prompt": "(ver localStorage __N4 na aba do Gemini)",
+  "conv": "ca35c6e867b0b775",
+  "enviado": "2026-12-10"
+ },
+ {
+  "id": "J16",
+  "reel": "REEL 8",
+  "status": "aprovada",
+  "prompt": "(ver localStorage __N4 na aba do Gemini)",
+  "conv": "d0dbc03a34d27d56",
+  "enviado": "2026-12-10"
+ },
+ {
+  "id": "N29",
+  "reel": "REEL 7",
+  "status": "aprovada",
+  "prompt": "(ver localStorage __N4 na aba do Gemini)",
+  "conv": "5da454053f823286",
   "enviado": "2026-12-10"
  }
 ]
