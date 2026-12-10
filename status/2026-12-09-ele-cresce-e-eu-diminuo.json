@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-09-ele-cresce-e-eu-diminuo",
+ "tipo": "imagem",
+ "inicio": "2026-12-10T01:05:58.955775Z",
+ "etapas": [
+  "container feed IG: {'id': '18104023259482228'}",
+  "processamento: {'id': '18104023259482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18348664021276338'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18104023340482228'}",
+  "processamento: {'id': '18104023340482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18488945764112568'}",
+  "container story IG celioleme: {'id': '18657656719036265'}",
+  "processamento: {'id': '18657656719036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '17980086081154723'}",
+  "foto story FB: {'id': '122118060195531850'}",
+  "story FB: {'success': True, 'post_id': '1868378590867191'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/Dgv7z4slTHH/",
+ "fim": "2026-12-10T01:07:21.890986Z"
+}
