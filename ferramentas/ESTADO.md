@@ -212,3 +212,4 @@ Atualizado 23/11/2026.
 - REEL 7: CAPA_DEUS_VEIO_v2 (frame N03b, manjedoura do celeiro) e LEGENDA_DEUS_VEIO_v2 gravadas na pasta e enviadas para revisão. Legenda: "presépio"→"manjedoura"; Jo 10:10 passou para paráfrase sem aspas (a fala mistura NVI "vem apenas" e ARA "em abundância"; NVI diz "plenamente").
 - Conflito levado ao Celio: a narração dele diz "presépio" aos 1:02, contra a regra de 08/12.
 - REEL 29 v3 e REEL 8 v4 em produção em paralelo.
+- 10/12 11h45: Celio mandou cortar "E Jesus também não ficou no presépio" → REEL07_DEUS_VEIO_v7 (116,6 s; corte áudio 62.14–64.20 e vídeo 62.30–64.36, ambos 2,06 s) + STORY p2 v7 (41.6–76.54). p1 e p3 seguem v4 (p3 começa em 76.54 na v7). Gravados na pasta; aguardam aprovação.
