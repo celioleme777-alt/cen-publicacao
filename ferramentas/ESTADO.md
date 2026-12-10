@@ -213,3 +213,8 @@ Atualizado 23/11/2026.
 - Conflito levado ao Celio: a narração dele diz "presépio" aos 1:02, contra a regra de 08/12.
 - REEL 29 v3 e REEL 8 v4 em produção em paralelo.
 - 10/12 11h45: Celio mandou cortar "E Jesus também não ficou no presépio" → REEL07_DEUS_VEIO_v7 (116,6 s; corte áudio 62.14–64.20 e vídeo 62.30–64.36, ambos 2,06 s) + STORY p2 v7 (41.6–76.54). p1 e p3 seguem v4 (p3 começa em 76.54 na v7). Gravados na pasta; aguardam aprovação.
+
+## 10/12 12h (BRT)
+- REEL 29 v3: as 5 repetições foram trocadas (U11 chuva dourada em 50.9, U12 campo seco que fica verde em 59.4, U13 retrovisor em 67.4, U14 cruz em 78.8, U15 broto nas cinzas em 84.0). Stories p1/p2/p3 v3 (0–38.1, 38.1–75.7, 75.7–fim). Enviado ao Celio e gravado em REELS\REEL 29 - DEUS RESTITUI. Fila de publicação intocada (v2).
+- REEL 8 v4: as 5 repetições foram trocadas (J11 colheita com o Jordão cheio em 15.7, J12 estrada com a luz à frente em 31.7, J15 novo — cozinha, Bíblia, café — em 68.9, J13 mão no peito na varanda em 73.7 (uma mão, não são mãos juntas), J14 ponte em 76.4). Stories p1/p2/p3 v4 (0–31.6, 31.6–61.3, 61.3–fim). Enviado e gravado em REELS\REEL 8 - NUNCA PASSEI POR AQUI. Fila intocada.
+- Build: work/dr/build_dr.py (v2 em build_dr_v2bak.py); work/np/build_np.py (v3 em build_np_v3bak.py).
