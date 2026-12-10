@@ -206,3 +206,9 @@ Atualizado 23/11/2026.
 ## 10/12 00:50 (BRT)
 - Celio aprovou o REEL 9 v3 ("video OK . aprovado"). Fila fila/reel09-novo-caminho trocada: video.mp4, story_p1, story_p2 = v3; p3, capa e legenda mantidos; publicação 07/01 01Z inalterada.
 - REEL 7 v6 ainda aguarda a aprovação dele.
+
+## 10/12 11h30 (BRT)
+- Login Microsoft 365 da MESA resolvido (chamado PDG IT); conector reconectado e testado (Outlook e SharePoint).
+- REEL 7: CAPA_DEUS_VEIO_v2 (frame N03b, manjedoura do celeiro) e LEGENDA_DEUS_VEIO_v2 gravadas na pasta e enviadas para revisão. Legenda: "presépio"→"manjedoura"; Jo 10:10 passou para paráfrase sem aspas (a fala mistura NVI "vem apenas" e ARA "em abundância"; NVI diz "plenamente").
+- Conflito levado ao Celio: a narração dele diz "presépio" aos 1:02, contra a regra de 08/12.
+- REEL 29 v3 e REEL 8 v4 em produção em paralelo.
