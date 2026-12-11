@@ -244,3 +244,4 @@ Atualizado 23/11/2026.
 - 11/12 13:10: REEL 29 capa v3 (trigal ao pôr do sol, imagem gerada no Gemini, sem marca visível) aprovada e posta na fila. Lição: Celio quer capas cinematográficas e com cor; frame de vídeo apagado não serve.
 
 - 11/12 16:50Z: capa Ananias v3 enviada; legenda aprovada; regra: legendas de reels sem aprovacao previa.
+- 11/12 16:49Z: Celio aprovou capa Ananias v3; fila/reel0801-instrumento desbloqueado.
