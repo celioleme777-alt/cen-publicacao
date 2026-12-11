@@ -15,9 +15,9 @@ Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/c
 | 25/12 sex | REEL 7 Deus veio | EM PRODUÇÃO (v4 gostou; falta N28b → v5) | chat 08/12 08:39 |
 | 29/12 ter | REEL 29 Deus restitui v2 | entregue, NÃO aprovado; 5 repetições a trocar (U11–U15 + divisões) | ESTADO 06–07/12 |
 | 01/01 sex | REEL 8 Nunca passei por aqui v3 | entregue, NÃO aprovado; 5 repetições (J11–J14 na fila) | ESTADO |
-| 05/01 ter | ESCATOLOGIA 01 Israel, o relógio de Deus v2 | entregue, NÃO aprovado; 12 repetições + X17 (1948) + cenas do ano 70 em aberto; CAPA aprovada (OPCAO_M) | ESTADO, chat 07/12 19:42 |
+| 05/01 ter | ESCATOLOGIA 01 Israel, o relógio de Deus v2 | entregue, NÃO aprovado; v3 em produção: X17 (1948) e X18–X21 baixadas 10/12; X22–X30 pendentes (cota Gemini); cenas do ano 70 em aberto; CAPA aprovada (OPCAO_M) | ESTADO 10/12 22h30 |
 | 06/01 qua | REEL 9 Um novo caminho v1 | APROVADO e na fila (07/01 01Z); G13 para tirar repetição de G04 → v2, só trocar na fila após ele ver | chat 06/12 01:20; 07/12 17:53 |
-| 08/01 sex | REEL 08-01 Sou instrumento de Deus (Ananias) v3 | entregue, NÃO aprovado; refazer abertura/visão/imposição (A13–A20) | chat 06–07/12 |
+| 08/01 sex | REEL 08-01 Sou instrumento de Deus (Ananias) v4 | v4 entregue 10/12 (A13–A20 + A15b, sem repetição), NÃO aprovado; capa/legenda/fila pendentes | ESTADO 10/12 22h30 |
 | 12/01 ter | ESCATOLOGIA 02 Os sinais da volta de Jesus v1 | Celio GOSTOU do vídeo (07/12) mas pediu trocas (Y22–Y33, novo SEG); legenda APROVADA com "sem poder" | ESTADO 07/12 |
 | 18/12 sex | livre (sem reel) | — | ESTADO calendário |
 

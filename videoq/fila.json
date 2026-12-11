@@ -1296,7 +1296,8 @@
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Um homem sentado na beira da cama, de perfil, com a mão na testa, preocupado, conversando com Deus em voz baixa à noite; luz da cidade pela janela. Sem rostos em close, sem texto, sem logotipos, sem plantas, sem árvores, sem montanhas, sem névoa, sem fumaça, sem velas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
   "status": "baixada",
   "conv": "b258e78372588c3b",
-  "enviado": "2026-12-01 23:07"
+  "enviado": "2026-12-01 23:07",
+  "obs": "10/12: fora da v4 (troca por A20, pedido 07/12)"
  },
  {
   "id": "A06",
@@ -1705,7 +1706,7 @@
   "reel": "REEL 08-01 - INSTRUMENTO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje. Ao amanhecer, numa sala simples de apartamento, um homem comum de uns 40 anos, camiseta escura e calça jeans, ajoelhado ao lado do sofá, cabeça baixa e mãos juntas, orando em silêncio; um raio de sol dourado entra pela janela e ilumina o ambiente aos poucos; câmera lenta que se aproxima de perfil. Sem Bíblia, sem mesa em primeiro plano, sem rostos em close. Sem texto, sem legendas, sem logotipos, sem bebidas alcoólicas, sem correntes ou algemas, sem velas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
   "status": "baixada",
-  "obs": "substitui A01 (0–9,5 s)",
+  "obs": "substitui A01 (0–9,5 s) | 10/12: fora da v4 (mãos postas)",
   "pedido": "Celio 06/12 01:20–01:37",
   "conv": "045135fec0ab731f",
   "enviado": "2026-12-06T08:06Z"
@@ -1725,7 +1726,7 @@
   "reel": "REEL 08-01 - INSTRUMENTO",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Num apartamento simples à tarde, um homem de cerca de 50 anos, barba grisalha, camisa clara, abre a porta do quarto e se aproxima com cuidado de um homem de cerca de 35 anos, barba escura, sentado na beira da cama, abatido, de olhos fechados, sem enxergar; o mais velho coloca as duas mãos sobre a cabeça dele; uma luz dourada suave entra pela janela e preenche o quarto. Reverente, emocionante, câmera lenta, de perfil. Sem rostos em close. Sem texto, sem legendas, sem logotipos, sem bebidas alcoólicas, sem correntes ou algemas, sem velas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
   "status": "baixada",
-  "obs": "substitui A08 (62,3–71,3 s): Ananias encontra Saulo",
+  "obs": "substitui A08 (62,3–71,3 s): Ananias encontra Saulo | 10/12: fora da v4 (Ananias mais velho, outro rosto)",
   "pedido": "Celio 06/12 01:20–01:37",
   "conv": "19450f1af23103e1",
   "enviado": "2026-12-06T08:06Z"
@@ -1796,8 +1797,8 @@
   "id": "A13",
   "reel": "REEL 08-01 - SOU INSTRUMENTO DE DEUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Plano de drone ao amanhecer: no último andar de um arranha-céu de vidro, um jovem de cerca de 30 anos, cabelo curto escuro, barba curta, camisa social branca, de pé diante de uma parede de vidro do chão ao teto, olha a cidade lá embaixo; a câmera, por fora do prédio, se aproxima lentamente do vidro enquanto o sol nasce entre os prédios. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
-  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos)",
+  "status": "baixada",
+  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos) | 10/12: baixada e conferida, usada na v4",
   "conv": "7af4ef206c6d9660",
   "enviado": "2026-12-06 15:17"
  },
@@ -1805,8 +1806,8 @@
   "id": "A14",
   "reel": "REEL 08-01 - SOU INSTRUMENTO DE DEUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. À noite, num apartamento moderno no alto de um arranha-céu, um jovem de cerca de 30 anos, cabelo curto escuro, barba curta, camisa social branca, de costas para a câmera, está de pé quando a parede inteira, uma tela plana gigante do chão ao teto, se acende com uma luz branca intensa e suave que envolve o ambiente; ele dá um passo em direção à tela. A tela só tem luz, sem imagem, sem texto. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
-  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos)",
+  "status": "baixada",
+  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos) | 10/12: baixada e conferida, usada na v4",
   "conv": "f1b7b6e4736592dc",
   "enviado": "2026-12-06 15:19"
  },
@@ -1814,8 +1815,8 @@
   "id": "A15",
   "reel": "REEL 08-01 - SOU INSTRUMENTO DE DEUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. À noite, num apartamento moderno no alto de um arranha-céu, um jovem de cerca de 30 anos, cabelo curto escuro, barba curta, camisa social branca, de costas para a câmera, assiste a uma tela plana gigante do tamanho da parede; na tela aparece um homem de casaco escuro, duro e imponente, andando com seguranças numa rua escura; a imagem na tela se transforma lentamente e mostra o mesmo homem de casaco escuro falando com paixão a uma multidão num estádio iluminado por luz dourada. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
-  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos)",
+  "status": "recusada",
+  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos) | 10/12: Saulo saiu com ~55 anos e grisalho; substituída por A15b",
   "conv": "f811d22b411064cd",
   "enviado": "2026-12-06 20:09"
  },
@@ -1823,8 +1824,8 @@
   "id": "A16",
   "reel": "REEL 08-01 - SOU INSTRUMENTO DE DEUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Ao amanhecer, um jovem de cerca de 30 anos, cabelo curto escuro, barba curta, camisa social branca veste o paletó, atravessa decidido o hall de um apartamento moderno e entra num elevador panorâmico de vidro que desce pela fachada de um arranha-céu, com a cidade dourada ao fundo; a câmera o acompanha. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
-  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos)",
+  "status": "baixada",
+  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos) | 10/12: baixada e conferida, usada na v4",
   "conv": "74f16889e83e20e5",
   "enviado": "2026-12-06 20:11"
  },
@@ -1832,8 +1833,8 @@
   "id": "A17",
   "reel": "REEL 08-01 - SOU INSTRUMENTO DE DEUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Num apartamento simples à tarde, um jovem de cerca de 30 anos, cabelo curto escuro, barba curta, camisa social branca, entra no quarto e coloca as duas mãos sobre a cabeça de um homem de cerca de 35 anos, barba escura, camiseta escura, sentado na beira da cama, de olhos fechados, sem enxergar; uma luz dourada entra pela janela e ilumina os dois. O homem de camisa branca, que está de pé, é visivelmente o mais jovem dos dois. Câmera lenta, de perfil. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
-  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos)",
+  "status": "baixada",
+  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos) | 10/12: baixada e conferida, usada na v4",
   "conv": "30af4e2f5b562967",
   "enviado": "2026-12-06 20:13"
  },
@@ -1841,8 +1842,8 @@
   "id": "A18",
   "reel": "REEL 08-01 - SOU INSTRUMENTO DE DEUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Plano de drone ao pôr do sol: um jovem de cerca de 30 anos, cabelo curto escuro, barba curta, camisa social branca caminha por uma passarela de vidro suspensa entre dois arranha-céus; a câmera se afasta e sobe, revelando a cidade inteira iluminada pela luz dourada. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
-  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos)",
+  "status": "baixada",
+  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos) | 10/12: baixada e conferida, usada na v4",
   "conv": "8df0496d7d5c998d",
   "enviado": "2026-12-06 20:15"
  },
@@ -1850,8 +1851,8 @@
   "id": "A19",
   "reel": "REEL 08-01 - SOU INSTRUMENTO DE DEUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Close nas mãos abertas, palmas para cima, de um jovem de cerca de 30 anos, cabelo curto escuro, barba curta, camisa social branca, no terraço de um arranha-céu ao pôr do sol; a luz dourada pousa sobre as mãos; a cidade ao fundo, suavemente fora de foco. Sem rostos em close, sem texto, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
-  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos)",
+  "status": "baixada",
+  "obs": "06/12: refação pedida pelo Celio (sem repetição, arranha-céu cinematográfico, tela de parede na visão, Ananias mais novo impondo as mãos) | 10/12: baixada e conferida, usada na v4",
   "conv": "673a9062fd50c34b",
   "enviado": "2026-12-06 20:17"
  },
@@ -2041,18 +2042,18 @@
   "id": "A20",
   "reel": "REEL 08-01 - SOU INSTRUMENTO DE DEUS",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16. Ambientação nos dias de hoje, pessoas com roupas atuais. Num quarto amplo e bonito de um apartamento no alto de um arranha-céu, ao entardecer, um jovem de cerca de 30 anos, cabelo curto escuro, barba curta, camisa social branca, está sentado na beira de uma cama bem arrumada, as mãos repousando soltas sobre os joelhos, os olhos fechados, sereno, em comunhão com Deus; atrás dele, uma janela panorâmica com a cidade dourada ao pôr do sol; a câmera se aproxima lentamente, de perfil. Sem mãos unidas, sem posição de meditação. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem névoa, sem fumaça, sem velas, sem bebidas alcoólicas, sem correntes. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
-  "status": "enviado",
-  "obs": "07/12: oração sem mãos juntas (clichê), sentado na cama, olhos fechados, cenário bonito; substitui A05",
+  "status": "baixada",
+  "obs": "07/12: oração sem mãos juntas (clichê), sentado na cama, olhos fechados, cenário bonito; substitui A05 | 10/12: baixada e conferida, usada na v4",
   "conv": "1bf1f05cde39f2b6",
   "enviado": "2026-12-08 17:11"
  },
  {
   "id": "X17",
   "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
-  "prompt": "Vídeo realista em estilo de filmagem de arquivo histórica, preto e branco, granulada, formato vertical 9:16. 14 de maio de 1948, num salão de museu lotado: um homem de terno escuro, visto de longe e de lado, lê de pé uma declaração diante de um microfone antigo, sob duas grandes bandeiras com a estrela de Davi penduradas na parede; a plateia de terno se levanta e aplaude emocionada. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem fumaça, sem bebidas alcoólicas.",
-  "status": "erro",
-  "obs": "07/12: Celio aprovou a cena da proclamação de 1948; entra em 88,4-91,9 (\"Em 14 de maio de 1948, ela nasceu\") | 08/12: Gemini recusou (limitação de figura pública); prompt precisa de ajuste",
-  "conv": "788c09a90c843fb8",
+  "prompt": "Vídeo realista em estilo de cinejornal antigo dos anos 1940, preto e branco, granulado, formato vertical 9:16. Um salão de museu lotado: um orador de terno escuro, visto de costas e de longe, lê um documento de pé diante de um microfone antigo; na parede ao fundo, duas grandes bandeiras brancas com duas faixas azuis horizontais e uma estrela de seis pontas azul no centro; a plateia de terno se levanta e aplaude emocionada. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem fumaça, sem bebidas alcoólicas.",
+  "status": "baixada",
+  "obs": "07/12: Celio aprovou a cena da proclamação de 1948; entra em 88,4-91,9 (\"Em 14 de maio de 1948, ela nasceu\") | 08/12: Gemini recusou (limitação de figura pública); prompt precisa de ajuste | 10/12: prompt reescrito (orador anônimo de costas, sem data no texto) e gerado; conferido, ok. Entra em 88,4–94,1",
+  "conv": "baff42c7a0949761",
   "enviado": "2026-12-08 17:14"
  },
  {
@@ -2285,5 +2286,113 @@
   "prompt": "(ver localStorage __N4 na aba do Gemini)",
   "conv": "5da454053f823286",
   "enviado": "2026-12-10"
+ },
+ {
+  "id": "A15b",
+  "reel": "REEL 08-01 - SOU INSTRUMENTO DE DEUS",
+  "prompt": "(prompt em localStorage __N4 do Gemini) mesmo jovem de camisa branca diante de tela de parede; na tela, homem ~35, cabelo curto escuro, barba cheia escura, camiseta escura e jaqueta de couro preta, cara fechada, andando com 2 seguranças numa rua escura molhada; vira o mesmo homem sorrindo, pregando para multidão atenta numa praça moderna ao pôr do sol",
+  "status": "baixada",
+  "conv": "c3fc9277f4972f29",
+  "enviado": "2026-12-10 21:40",
+  "obs": "10/12: usada na v4 em 51,84–55,74 (offset 2 s)"
+ },
+ {
+  "id": "X18",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Drone avança ao nascer do sol sobre o horizonte moderno de Tel Aviv, arranha-céus de vidro refletindo a luz dourada, o mar Mediterrâneo azul ao lado, cidade cheia de vida. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "baixada",
+  "obs": "10/12: cena nova para tirar repetição; entra em 41,2–44,2 (no lugar da repetição de X01)",
+  "conv": "fbe32d083188323f",
+  "enviado": "2026-12-10 22:25"
+ },
+ {
+  "id": "X19",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Amanhecer na praça do Muro Ocidental em Jerusalém: um homem de cerca de 45 anos, cabelo escuro curto grisalho nas têmporas, barba curta, jaqueta azul-marinho sobre camisa branca, relógio de pulso prateado está de pé na praça, visto de lado, olhando para as grandes pedras antigas do muro iluminadas pela primeira luz; ao fundo, pessoas de pé junto ao muro; a câmera se aproxima devagar. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "baixada",
+  "obs": "10/12: cena nova para tirar repetição; entra em 110–115,1 (Rm 11:25, no lugar de X12)",
+  "conv": "0e3f4a84e462c576",
+  "enviado": "2026-12-10 22:25"
+ },
+ {
+  "id": "X20",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. À noite, numa grande praça moderna, uma multidão de pessoas de muitas nações e cores, de roupas contemporâneas, levanta o rosto para o céu ao mesmo tempo, enquanto as nuvens se abrem e uma luz branca intensa ilumina os rostos; drone sobe devagar mostrando a multidão imensa. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "baixada",
+  "obs": "10/12: cena nova para tirar repetição; entra em 115,1–120,6 (plenitude dos gentios / todo Israel será salvo) | conferida: feixe de luz forte no céu sobre a multidão; pode lembrar ficção científica, mostrar ao Celio",
+  "conv": "61d008ca7647762a",
+  "enviado": "2026-12-10 22:25"
+ },
+ {
+  "id": "X21",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Vista aérea ampla das colinas da Judeia e do deserto ao amanhecer, com Jerusalém moderna no horizonte, nuvens de tempestade escuras se formando no céu e avançando sobre a terra; drone avança lentamente. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "baixada",
+  "obs": "10/12: cena nova para tirar repetição; entra em 120,6–126 (Zc 13:8 \"na terra toda\")",
+  "conv": "280292e6927438d6",
+  "enviado": "2026-12-10 22:25"
+ },
+ {
+  "id": "X22",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma tempestade violenta à noite passa sobre uma cidade moderna de arranha-céus: relâmpagos, chuva forte varrendo avenidas vazias, luzes da cidade piscando e se apagando quarteirão por quarteirão. Sem pessoas feridas. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "10/12: cena nova para tirar repetição; entra em 126–129,2 (\"dois terços\") | 10/12 22:30: cota de vídeo do Gemini esgotada ao enviar; reenviar"
+ },
+ {
+  "id": "X23",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Depois da tempestade, as nuvens se abrem e um feixe de sol forte ilumina um pequeno grupo de pessoas de pé no alto de uma colina de pedra com vista para Jerusalém; o chão ainda molhado brilha; a câmera gira devagar em volta do grupo. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "10/12: cena nova para tirar repetição; entra em 129,2–132,1 (\"a terça parte permanecerá\")"
+ },
+ {
+  "id": "X24",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Entardecer de céu vermelho escuro sobre as muralhas de Jerusalém: um grupo de pessoas de roupas contemporâneas, protegidas sob um arco de pedra antigo, levanta os olhos para o céu ao mesmo tempo, com expressão de expectativa; a câmera sobe lentamente. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "10/12: cena nova para tirar repetição; entra em 132,1–136,8 (grande tribulação, remanescente)"
+ },
+ {
+  "id": "X25",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Close cinematográfico de um jovem judeu de cerca de 25 anos, de quipá, numa rua de pedra de Jerusalém ao amanhecer; ele ergue o rosto para o céu, uma luz branca e quente o ilumina, os olhos se enchem de lágrimas e o rosto passa de espanto a alegria profunda. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "10/12: cena nova para tirar repetição; entra em 136,8–141,4 (reconhecer Jesus como Messias)"
+ },
+ {
+  "id": "X26",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. um homem de cerca de 45 anos, cabelo escuro curto grisalho nas têmporas, barba curta, jaqueta azul-marinho sobre camisa branca, relógio de pulso prateado caminha confiante por uma rua moderna de Jerusalém ao pôr do sol, ao lado dos trilhos do bonde moderno, pedras claras douradas pela luz, gente passando; ele sorri de leve; câmera em travelling à frente dele. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "10/12: cena nova para tirar repetição; entra em 141,4–147,2 (\"Ele cumpriu... vai cumprir\")"
+ },
+ {
+  "id": "X27",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Nascer do sol sobre o Monte das Oliveiras visto de Jerusalém: as nuvens se abrem e raios de luz brilhante descem do céu sobre o monte; a câmera inclina lentamente para cima, para o céu cada vez mais luminoso. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "10/12: cena nova para tirar repetição; entra em 147,2–151,1 (\"Jesus vai voltar\")"
+ },
+ {
+  "id": "X28",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma multidão incontável de pessoas de todas as nações, vestidas de branco, caminha junta, lado a lado, por uma avenida larga de uma cidade luminosa de pedra clara e vidro, em direção a uma luz branca radiante no horizonte; drone sobe e revela a multidão sem fim. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "10/12: cena nova para tirar repetição; entra em 159,7–167,7 (um só povo diante de um só Rei)"
+ },
+ {
+  "id": "X29",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. À noite, numa avenida movimentada de uma metrópole moderna, todas as pessoas andam olhando para o celular; só um homem de cerca de 45 anos, cabelo escuro curto grisalho nas têmporas, barba curta, jaqueta azul-marinho sobre camisa branca, relógio de pulso prateado para no meio da calçada e levanta os olhos para o céu, onde um grande anel de luz azul brilha entre as nuvens; câmera se aproxima dele. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "10/12: cena nova para tirar repetição; entra em 167,7–172,4 (\"Não viva distraído\")"
+ },
+ {
+  "id": "X30",
+  "reel": "ESCATOLOGIA 01 - ISRAEL O RELÓGIO DE DEUS",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. À noite, num terraço moderno de vidro com vista para as muralhas iluminadas de Jerusalém e o Domo da Rocha ao fundo, um homem de cerca de 45 anos, cabelo escuro curto grisalho nas têmporas, barba curta, jaqueta azul-marinho sobre camisa branca, relógio de pulso prateado olha o relógio de pulso prateado, depois levanta o olhar para o horizonte com serenidade; o drone se afasta devagar revelando a cidade. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "status": "pendente",
+  "obs": "10/12: cena nova para tirar repetição; entra em 172,4–fim (\"Em Cristo, eu vivo atento\")"
  }
 ]
