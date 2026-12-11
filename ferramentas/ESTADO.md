@@ -242,3 +242,5 @@ Atualizado 23/11/2026.
 - 11/12 LIÇÃO: o clique em "Baixar vídeo" grava o arquivo em C:\Users\Celio\Downloads (nome curto/aleatório). Trazer com device_stage_files em vez de transferir por pedaços em JS (muito mais rápido). Conferir o conteúdo pela folha de contato: a ordem dos downloads pode não bater com a ordem dos cliques.
 - 11/12 12:39: Celio aprovou Ananias v5 (A17b) e as cenas novas da Escatologia 1 (X20, X22, X23, X31–X33). Ananias na fila (08/01 22h BRT) BLOQUEADO até capa v2 + legenda. Escatologia 1: faltam X24–X30 (rotina 11/12 18:30).
 - 11/12 13:10: REEL 29 capa v3 (trigal ao pôr do sol, imagem gerada no Gemini, sem marca visível) aprovada e posta na fila. Lição: Celio quer capas cinematográficas e com cor; frame de vídeo apagado não serve.
+
+- 11/12 16:50Z: capa Ananias v3 enviada; legenda aprovada; regra: legendas de reels sem aprovacao previa.

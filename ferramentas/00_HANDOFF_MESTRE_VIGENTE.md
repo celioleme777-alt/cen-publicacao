@@ -114,3 +114,5 @@ Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/c
 - REGRA 10/12: capas de reel com selo '▶ ASSISTA' (work/selo.py) abaixo da referência; preferir quadro com pessoas.
 - REGRA 10/12: trechos para revisão = um arquivo por cena trocada (nunca emendar vários). Imposição de mãos: gesto sóbrio, mão na cabeça e nos olhos, sem afago nem proximidade de rostos.
 - 11/12 11:20: Ananias v5 entregue (aguarda Celio). Escatologia 1 v3 parcial: X22/X23/X31–X33 prontas, X24–X30 aguardam cota do Gemini; trechos enviados; pergunta X20 aberta. Downloads do Gemini caem em C:\Users\Celio\Downloads: usar device_stage_files.
+
+- 11/12 16:50Z REGRA (Celio): legendas dos reels nao precisam mais de aprovacao; Claude ajusta/reduz automaticamente. Legenda Ananias aprovada. Capa Ananias v2 reprovada (fraca); v3 (Gemini, rua ao entardecer) enviada para aprovacao. Lista de reels por data enviada para o chat DISCIPULADO.
