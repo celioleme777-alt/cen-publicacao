@@ -245,3 +245,4 @@ Atualizado 23/11/2026.
 
 - 11/12 16:50Z: capa Ananias v3 enviada; legenda aprovada; regra: legendas de reels sem aprovacao previa.
 - 11/12 16:49Z: Celio aprovou capa Ananias v3; fila/reel0801-instrumento desbloqueado.
+- 11/12 22:05Z: X24–X29 gerados e baixados (fetch direto do video.src, sem janela Salvar). Cota de vídeo esgotou antes do X30 (renova 19:56 BRT). build_x1v3.py atualizado (X24..X29; último segmento via env LAST/LASTOFF, provisório X16). Montagem provisória ESC01_v3p2.mp4; 6 trechos enviados ao Celio (ex3/). Retomada agendada 23:05Z para X30 + v3 final + stories.
