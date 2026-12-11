@@ -2394,5 +2394,29 @@
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. À noite, num terraço moderno de vidro com vista para as muralhas iluminadas de Jerusalém e o Domo da Rocha ao fundo, um homem de cerca de 45 anos, cabelo escuro curto grisalho nas têmporas, barba curta, jaqueta azul-marinho sobre camisa branca, relógio de pulso prateado olha o relógio de pulso prateado, depois levanta o olhar para o horizonte com serenidade; o drone se afasta devagar revelando a cidade. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
   "status": "pendente",
   "obs": "10/12: cena nova para tirar repetição; entra em 172,4–fim (\"Em Cristo, eu vivo atento\")"
+ },
+ {
+  "id": "X31",
+  "reel": "ESCATOLOGIA 01",
+  "status": "pendente-manual",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16, imagem em tela cheia do início ao fim, sem tarjas pretas. Ambientação nos dias de hoje. Em Jerusalém, ao amanhecer, o Muro Ocidental de grandes blocos de pedra calcária clara, vazio e silencioso, a primeira luz dourada do sol batendo nas pedras antigas e nas plantas que brotam entre as frestas; pombos levantam voo. Câmera sobe devagar ao longo do muro. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem bandeiras, sem névoa, sem fumaça, sem velas, sem cruz, sem soldados, sem armas, sem figurino de época. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "conv": null,
+  "enviado": null
+ },
+ {
+  "id": "X32",
+  "reel": "ESCATOLOGIA 01",
+  "status": "pendente-manual",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16, imagem em tela cheia do início ao fim, sem tarjas pretas. Ambientação nos dias de hoje. No sítio arqueológico ao pé do Monte do Templo, em Jerusalém, em dia claro: enormes blocos de pedra caídos e quebrados, amontoados sobre a antiga rua de pedra, exatamente como ficaram; turistas de roupas atuais passam ao fundo, pequenos. Câmera desliza devagar rente às pedras caídas. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem bandeiras, sem névoa, sem fumaça, sem velas, sem cruz, sem soldados, sem armas, sem figurino de época. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "conv": null,
+  "enviado": null
+ },
+ {
+  "id": "X33",
+  "reel": "ESCATOLOGIA 01",
+  "status": "pendente-manual",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16, imagem em tela cheia do início ao fim, sem tarjas pretas. Ambientação nos dias de hoje. Sequência de dispersão nos dias de hoje: famílias judias de roupas atuais, com malas e crianças pela mão, caminhando em estações de trem e aeroportos de várias cidades do mundo, uma depois da outra, como se o povo estivesse se espalhando pelas nações; luz fria de inverno, sensação de exílio. Câmera acompanha por trás. Sem rostos em close, sem texto legível, sem legendas, sem logotipos, sem bandeiras, sem névoa, sem fumaça, sem velas, sem cruz, sem soldados, sem armas, sem figurino de época. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "conv": null,
+  "enviado": null
  }
 ]
