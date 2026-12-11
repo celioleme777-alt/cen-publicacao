@@ -111,3 +111,4 @@ Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/c
 - REGRA 10/12: antes de entregar, conferir as legendas da tela contra a transcrição da fala (erro 'Esse/Ele, sim' no REEL 7). REEL 7 vigente: v9 (vídeo), p1 v4, p2 v7, p3 v9, capa v2, legenda v3; falta aprovação de capa e legenda.
 - 10/12 15h10: REEL 29 v4 (sem cruz) e REEL 8 v5 (pastor no lugar do 'maestro') nas pastas; aguardam aprovação final. REEL 7 v8 (túmulo) aprovado como cena ('perfeito'); capa v2 e legenda v2 aguardam.
 - REGRA 10/12: todo vídeo final com -pix_fmt yuv420p (v7–v9 do REEL 7 saíram 4:4:4). REEL 7 vigente = v10 + stories p1/p2/p3 v10; capa v2 e legenda v3 aguardam aprovação. REEL 8 na fila (01/01 22h), bloqueado só pela capa (legenda aprovada 10/12 20:03).
+- REGRA 10/12: capas de reel com selo '▶ ASSISTA' (work/selo.py) abaixo da referência; preferir quadro com pessoas.
