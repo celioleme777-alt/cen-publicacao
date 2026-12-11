@@ -94,9 +94,9 @@ Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/c
 - Trabalho interno (container): /home/claude/work/{dv,dr,x1,x2,...}; builds build_dv3.py etc.; fila de geração videoq/fila.json.
 
 ## 9. Conflitos/divergências abertos (só o Celio resolve)
-1. Cadeira de rodas: regra de nov/2026 "evitar cadeira de rodas e fotos tristes" × pedido de 08/12 de cena realista de paralítico curado (N28b usa cadeira de rodas).
+1. RESOLVIDO 11/12 (Celio "podemos manter"): posts de imagem sem cadeira de rodas; reels podem mostrar cadeira de rodas quando a cena for de cura.
 2. Escatologia 1, cenas do ano 70 (soldados romanos, templo em chamas): regra "nada de época bíblica" (06/12) × narrativa histórica; ele liberou só 1948. Pergunta feita em 06/12, sem resposta registrada.
-3. Pasta de arquivos: memória diz "arquivar na pasta do Claude (OneDrive\CLAUDE)"; na prática os reels ficam em OneDrive\CELIO\CHURCH\MINISTRAÇÕES\CRISTO EM NÓS\REELS e os publicados em OneDrive\CELIO\CHURCH\CRISTO EM NÓS\VIDEOS (duas árvores "CRISTO EM NÓS" diferentes).
+3. RESOLVIDO 11/12 (prática mantida): memória dizia "arquivar na pasta do Claude (OneDrive\CLAUDE)"; na prática os reels ficam em OneDrive\CELIO\CHURCH\MINISTRAÇÕES\CRISTO EM NÓS\REELS e os publicados em OneDrive\CELIO\CHURCH\CRISTO EM NÓS\VIDEOS (duas árvores "CRISTO EM NÓS" diferentes).
 
 ## 10. Prompt de abertura para conversa nova
 (ver ferramentas/00_PROMPT_ABERTURA.md — gerar/atualizar quando a troca for necessária)
@@ -116,3 +116,6 @@ Fontes consultadas na montagem: ESTADO.md (log 23/11–08/12), memória /areas/c
 - 11/12 11:20: Ananias v5 entregue (aguarda Celio). Escatologia 1 v3 parcial: X22/X23/X31–X33 prontas, X24–X30 aguardam cota do Gemini; trechos enviados; pergunta X20 aberta. Downloads do Gemini caem em C:\Users\Celio\Downloads: usar device_stage_files.
 
 - 11/12 16:50Z REGRA (Celio): legendas dos reels nao precisam mais de aprovacao; Claude ajusta/reduz automaticamente. Legenda Ananias aprovada. Capa Ananias v2 reprovada (fraca); v3 (Gemini, rua ao entardecer) enviada para aprovacao. Lista de reels por data enviada para o chat DISCIPULADO.
+
+- REGRA 11/12 (Celio): ao baixar do Gemini, NÃO disparar o download nativo (abre janela "Salvar" na tela dele e o que ele digita vira nome do arquivo: arere, Herere, ionan, ensage, pra, ffffff). Capturar o blob pelo fetch e bloquear o clique de download (ex.: sobrescrever HTMLAnchorElement.prototype.click para blob: durante a captura) ou desenhar via canvas.
+- 11/12 21:20Z: script _organizar_downloads.ps1 gravado em Downloads (por mês >7 dias; .exe, gemini_generated_video_* e os 6 nomes estranhos -> A DELETAR; cópias idênticas "(1)" -> A DELETAR; log _MUDANCAS.txt). Não consegui executar remotamente (Executar bloqueia digitação; IDLE não abriu janela). Pedido ao Celio: botão direito > Executar com o PowerShell.
