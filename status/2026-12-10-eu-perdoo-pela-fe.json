@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-10-eu-perdoo-pela-fe",
+ "tipo": "imagem",
+ "inicio": "2026-12-11T01:00:22.574867Z",
+ "etapas": [
+  "container feed IG: {'id': '18104222300482228'}",
+  "processamento: {'id': '18104222300482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '17927115822221954'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18104222381482228'}",
+  "processamento: {'id': '18104222381482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18064653773651621'}",
+  "container story IG celioleme: {'id': '18658124482036265'}",
+  "processamento: {'id': '18658124482036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18101932103667902'}",
+  "foto story FB: {'id': '122118353559531850'}",
+  "story FB: {'success': True, 'post_id': '1802131580858651'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/Dgyf9rPmnJK/",
+ "fim": "2026-12-11T01:01:41.206313Z"
+}
