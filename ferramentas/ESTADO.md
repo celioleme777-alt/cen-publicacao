@@ -246,3 +246,4 @@ Atualizado 23/11/2026.
 - 11/12 16:50Z: capa Ananias v3 enviada; legenda aprovada; regra: legendas de reels sem aprovacao previa.
 - 11/12 16:49Z: Celio aprovou capa Ananias v3; fila/reel0801-instrumento desbloqueado.
 - 11/12 22:05Z: X24–X29 gerados e baixados (fetch direto do video.src, sem janela Salvar). Cota de vídeo esgotou antes do X30 (renova 19:56 BRT). build_x1v3.py atualizado (X24..X29; último segmento via env LAST/LASTOFF, provisório X16). Montagem provisória ESC01_v3p2.mp4; 6 trechos enviados ao Celio (ex3/). Retomada agendada 23:05Z para X30 + v3 final + stories.
+- 11/12 22:10Z: Celio aprovou X25, X26, X27, X29; X28 "ótima", só quer ruas de OURO reluzente -> X28b. X24 (remanescente) mostra 3-4 pessoas, quer o POVO -> X24b (multidão na praça diante das muralhas). Na retomada de 23:05Z gerar X30, X24b, X28b e montar v3 com LAST=X30 e X24b/X28b no lugar de X24/X28.

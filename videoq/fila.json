@@ -2434,5 +2434,15 @@
     "conv": "50efe8e5cbad3961",
     "enviado": "2026-12-11",
     "obs": "REEL0801 v5 entregue 11/12; aguarda o Celio"
+  },
+  {
+    "id": "X24b",
+    "status": "pendente-manual",
+    "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Ambientação nos dias de hoje. Entardecer de céu vermelho escuro sobre as muralhas antigas de Jerusalém: uma multidão enorme, centenas de pessoas do povo judeu, homens, mulheres, crianças e idosos de roupas contemporâneas, muitos homens de quipá, reunida na grande praça de pedra diante das muralhas; todos levantam os olhos para o céu ao mesmo tempo, com expressão de expectativa; o drone sobe lentamente e revela o tamanho do povo reunido. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura."
+  },
+  {
+    "id": "X28b",
+    "status": "pendente-manual",
+    "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, formato vertical 9:16. Uma multidão incontável de pessoas de todas as nações, vestidas de branco, caminha junta, lado a lado, por uma avenida larga pavimentada de ouro puro e reluzente, o chão de ouro brilhando e refletindo a luz como vidro, numa cidade luminosa de pedra clara, em direção a uma luz branca radiante no horizonte; drone sobe e revela a multidão sem fim sobre a rua de ouro. Sem texto, sem legendas, sem logotipos, sem cruzes, sem velas, sem bebidas alcoólicas, sem correntes ou algemas, sem mãos postas, sem fumaça. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura."
   }
 ]
