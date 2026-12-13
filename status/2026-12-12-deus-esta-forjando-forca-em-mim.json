@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-12-deus-esta-forjando-forca-em-mim",
+ "tipo": "imagem",
+ "inicio": "2026-12-13T01:06:27.356311Z",
+ "etapas": [
+  "container feed IG: {'id': '18104636624482228'}",
+  "processamento: {'id': '18104636624482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '17868438333695328'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18104636669482228'}",
+  "processamento: {'id': '18104636669482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18119398118033820'}",
+  "container story IG celioleme: {'id': '18659389852036265'}",
+  "processamento: {'id': '18659389852036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '17918445090474377'}",
+  "foto story FB: {'id': '122118940413531850'}",
+  "story FB: {'success': True, 'post_id': '27608627562168358'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/Dg3qQH_oHO9/",
+ "fim": "2026-12-13T01:07:51.671272Z"
+}
