@@ -266,3 +266,4 @@ Atualizado 23/11/2026.
 - 14/12 09:00 BRT (Celio): gostou da 2ª foto (D, avenida) e pediu um homem olhando para cima -> CAPA_ESC02_OPCAO_E (edição no Gemini), enviada e gravada na pasta; já copiada para fila/esc02-os-sinais/capa.jpg, que segue BLOQUEADA até o ok dele.
 - 14/12 09:00 BRT (Celio): título Ezequias/Senaqueribe = "Em Cristo, o exército celestial luta por mim!" (2Rs 19; 185 mil). Para março.
 - 14/12 09:50 BRT: Celio: "ele não está olhando pro céu" -> corrigido no Gemini (cabeça inclinada para cima). CAPA_ESC02_FINAL_v2 enviada, gravada na pasta e copiada para fila/esc02-os-sinais/capa.jpg (segue BLOQUEADA até ok).
+- 14/12 12:22 BRT: Celio: "o homem não está olhando pro céu" (FINAL_v2 reprovada). Geradas do zero: OPCAO_H (de perfil, rosto voltado para cima; recomendada) e OPCAO_G (de costas, braços abertos para a luz). Enviadas e gravadas na pasta. fila/esc02-os-sinais segue BLOQUEADA; trocar capa.jpg pela escolhida.
