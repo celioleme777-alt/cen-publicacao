@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-13-mordomo-da-multiforme-graca",
+ "tipo": "imagem",
+ "inicio": "2026-12-14T01:06:48.855563Z",
+ "etapas": [
+  "container feed IG: {'id': '18104825903482228'}",
+  "processamento: {'id': '18104825903482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18135513788510913'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18104825963482228'}",
+  "processamento: {'id': '18104825963482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18128149861928390'}",
+  "container story IG celioleme: {'id': '18659877319036265'}",
+  "processamento: {'id': '18659877319036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '17913916089669853'}",
+  "foto story FB: {'id': '122119165695531850'}",
+  "story FB: {'success': True, 'post_id': '1159881150086841'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/Dg6PFcMlQep/",
+ "fim": "2026-12-14T01:08:08.021059Z"
+}
