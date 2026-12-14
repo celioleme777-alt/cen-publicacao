@@ -20,6 +20,7 @@ Repare: o arrebatamento e a segunda vinda são dois momentos diferentes. No arre
 E quando vai ser? Jesus disse em Mt 24:36: "Quanto ao dia e à hora ninguém sabe, nem os anjos dos céus, nem o Filho, senão somente o Pai." Pode ser a qualquer momento.
 Por isso o arrebatamento não é assunto para dar medo. Paulo chama de "a bendita esperança", em Tt 2:13. É a noiva esperando o noivo.
 A pergunta que importa é outra: se fosse hoje, você estaria pronto? Viva perto de Jesus, cheio do Espírito, com a lâmpada acesa.
+E, se você ainda não entregou a sua vida a Jesus, hoje é o dia. Está escrito em Rm 10:9: "Se você confessar com a sua boca que Jesus é Senhor e crer em seu coração que Deus o ressuscitou dentre os mortos, será salvo."
 Em Cristo, eu estou pronto para encontrar o Senhor nos ares!"""),
 ("22/01 (sexta) · EM CRISTO, DEUS MULTIPLICA O POUCO QUE EU TENHO",
 """Deus não precisa do muito que você não tem. Ele usa o pouco que está na sua casa.
