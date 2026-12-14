@@ -269,3 +269,5 @@ Atualizado 23/11/2026.
 - 14/12 12:22 BRT: Celio: "o homem não está olhando pro céu" (FINAL_v2 reprovada). Geradas do zero: OPCAO_H (de perfil, rosto voltado para cima; recomendada) e OPCAO_G (de costas, braços abertos para a luz). Enviadas e gravadas na pasta. fila/esc02-os-sinais segue BLOQUEADA; trocar capa.jpg pela escolhida.
 
 - 14/12 16:59: Celio aprovou capa ESC02 = OPCAO_G ("o segundo está ok"). Item esc02-os-sinais desbloqueado, publica 12/01 22h BRT.
+
+- 14/12 17:30 BRT: Samuel S11-S14 baixados e conferidos (work/sm/clips; S13 veio como extensão de S11, cortado 10-20 s). Conjunto Samuel completo (S09 descartado). Falta só a narração do Celio para montar. Prefixos usados até VH; próximo VI. Prompts Viúva V01-V14 em ferramentas/viuva_prompts.json (mãe 35 anos + 2 filhos, apartamento, pastor no papel de Eliseu, azeite multiplicando na cozinha). Cota Gemini 63%, redefine 17:56.
