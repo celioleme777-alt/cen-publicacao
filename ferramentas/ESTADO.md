@@ -271,3 +271,5 @@ Atualizado 23/11/2026.
 - 14/12 16:59: Celio aprovou capa ESC02 = OPCAO_G ("o segundo está ok"). Item esc02-os-sinais desbloqueado, publica 12/01 22h BRT.
 
 - 14/12 17:30 BRT: Samuel S11-S14 baixados e conferidos (work/sm/clips; S13 veio como extensão de S11, cortado 10-20 s). Conjunto Samuel completo (S09 descartado). Falta só a narração do Celio para montar. Prefixos usados até VH; próximo VI. Prompts Viúva V01-V14 em ferramentas/viuva_prompts.json (mãe 35 anos + 2 filhos, apartamento, pastor no papel de Eliseu, azeite multiplicando na cozinha). Cota Gemini 63%, redefine 17:56.
+
+- 14/12 18:55 BRT: Viúva V01-V06 baixados e conferidos (work/vi/clips; prefixos VI-VN, próximo VO). Personagens consistentes (mãe cardigã bege, filhos verde/amarelo, pastor cabelo branco camisa azul). Cota ~87%, redefine 22:56; retomada agendada 23:05 para V07-V14. Narrações do Celio ainda não estão na pasta REELS.
