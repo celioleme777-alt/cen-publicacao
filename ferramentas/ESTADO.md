@@ -281,3 +281,5 @@ Atualizado 23/11/2026.
 - 15/12 00:20 BRT: Viúva V07-V11 baixados e conferidos (prefixos VO-VS; próximo VT). Faltam V12, V13, V14. Cota 72%+ (redefine 03:56). Atenção: botão Enviar às vezes não registra no clique por coordenada; usar find "Enviar mensagem" + ref e esperar 30 s antes de reclicar. Narrações ainda não estão na pasta REELS.
 
 - 15/12 00:30 BRT: Celio liberou o note até 6h15 de 15/12. Prompts ESC03 (Arrebatamento) E01-E16 em ferramentas/esc03_prompts.json e localStorage __N4 (sem protagonista fixo; cidade com céu se abrindo, olho piscando, morada celestial, cemitério em luz, noiva à janela, Monte das Oliveiras, tempestade = tribulação, grupo adorando com mãos erguidas, multidão olhando o céu). Ordem: terminar Viúva V12-V14, depois ESC03 E01 em diante.
+
+- 15/12 04:30 BRT: Viúva COMPLETA V01-V14 em work/vi/clips (V13 tem plaquinhas de preço na padaria: na montagem usar só a parte da cozinha ou desfocar). ESC03 E01 baixado (work/e3/clips; facho de luz dourada sobre a cidade à noite). Prefixos usados até VW; próximo VX.
