@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-14-o-fogo-de-deus-pousou-sobre-mim",
+ "tipo": "imagem",
+ "inicio": "2026-12-15T01:13:48.290929Z",
+ "etapas": [
+  "container feed IG: {'id': '18105020237482228'}",
+  "processamento: {'id': '18105020237482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18118916876603567'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18105020306482228'}",
+  "processamento: {'id': '18105020306482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18430405132154879'}",
+  "container story IG celioleme: {'id': '18660297859036265'}",
+  "processamento: {'id': '18660297859036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18085961330381223'}",
+  "foto story FB: {'id': '122119384407531850'}",
+  "story FB: {'success': True, 'post_id': '1161799933165115'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/Dg80r4Cj4yx/",
+ "fim": "2026-12-15T01:15:16.738108Z"
+}
