@@ -285,3 +285,5 @@ Atualizado 23/11/2026.
 - 15/12 04:30 BRT: Viúva COMPLETA V01-V14 em work/vi/clips (V13 tem plaquinhas de preço na padaria: na montagem usar só a parte da cozinha ou desfocar). ESC03 E01 baixado (work/e3/clips; facho de luz dourada sobre a cidade à noite). Prefixos usados até VW; próximo VX.
 
 - 15/12 04:50 BRT: ESC03 E01, E02 (olho piscando com céu no reflexo), E05 (avenida, pessoas olhando o céu) baixados em work/e3/clips. Próximo prefixo VZ. Faltam E03, E04, E06-E16. Cota 87% (redefine 8:56); semanal 33% (redefine 20/12). Note devolvido ao Celio às 6h15; retomar quando ele liberar de novo.
+
+- 15/12 13:10 BRT: ESC03 E04 (morada celestial; atenção: cruz pequena no topo da cúpula nos primeiros segundos, na montagem começar a partir da porta) e E06 (cemitério em luz dourada com pétalas, bom) baixados em work/e3/clips (prefixos VZ, WA; próximo WB). E07 (cozinha) e E08 (idoso no hospital) enviados ao Gemini nas abas seed/tab-1; o note desconectou antes do download: ao reconectar, abrir o histórico do Gemini e baixar os dois. Faltam E03, E09-E16. Narrações ainda não chegaram.
