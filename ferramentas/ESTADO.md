@@ -283,3 +283,5 @@ Atualizado 23/11/2026.
 - 15/12 00:30 BRT: Celio liberou o note até 6h15 de 15/12. Prompts ESC03 (Arrebatamento) E01-E16 em ferramentas/esc03_prompts.json e localStorage __N4 (sem protagonista fixo; cidade com céu se abrindo, olho piscando, morada celestial, cemitério em luz, noiva à janela, Monte das Oliveiras, tempestade = tribulação, grupo adorando com mãos erguidas, multidão olhando o céu). Ordem: terminar Viúva V12-V14, depois ESC03 E01 em diante.
 
 - 15/12 04:30 BRT: Viúva COMPLETA V01-V14 em work/vi/clips (V13 tem plaquinhas de preço na padaria: na montagem usar só a parte da cozinha ou desfocar). ESC03 E01 baixado (work/e3/clips; facho de luz dourada sobre a cidade à noite). Prefixos usados até VW; próximo VX.
+
+- 15/12 04:50 BRT: ESC03 E01, E02 (olho piscando com céu no reflexo), E05 (avenida, pessoas olhando o céu) baixados em work/e3/clips. Próximo prefixo VZ. Faltam E03, E04, E06-E16. Cota 87% (redefine 8:56); semanal 33% (redefine 20/12). Note devolvido ao Celio às 6h15; retomar quando ele liberar de novo.
