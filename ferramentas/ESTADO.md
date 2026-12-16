@@ -295,3 +295,5 @@ Atualizado 23/11/2026.
 - 15/12 19:25 BRT: ESC03 COMPLETO E01-E16 em work/e3/clips. E13 (rapaz lendo Bíblia no ônibus), E14 (grupo adorando na sala, mãos abertas), E15 (homem no terraço ao pôr do sol, emocionado), E16 (multidão na praça, céu se abrindo) ok. Prefixos até WL; próximo WM. Ressalva de montagem: E04 cortar o início (cruz na cúpula). Narrações ainda não estão na pasta REELS (conferido 19:00). Próximo: prompts ESC04 (Grande Tribulação) e Fornalha.
 
 - 16/12 13:41 BRT: Celio aprovou o título do Zaqueu (05/02): "Em Cristo, Jesus me chama pelo nome!".
+
+- 16/12 19:55 BRT: Viúva (22/01, pode ir para 18/12 se ele gravar): título trocado para "Em Cristo, vivo a provisão de Deus!" (pedido do Celio: provisão, não prosperidade). Abertura nova "O que parece pouco nas suas mãos vira muito nas mãos de Deus." + parágrafo provisão x prosperidade + Fp 4:19 NVI. Salvo ROTEIROS GRAVAÇÃO 12-12 v3.docx em REELS.
