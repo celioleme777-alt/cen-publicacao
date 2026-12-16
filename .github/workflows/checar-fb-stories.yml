@@ -1,0 +1,30 @@
+name: checar-fb-stories
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  checar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Listar stories da Pagina (somente leitura)
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json,urllib.request,urllib.parse,os,datetime
+          G="https://graph.facebook.com/v21.0";T=os.environ["META_TOKEN"];PAGE="1336827002856846"
+          def get(p,**k):
+              k.setdefault("access_token",T)
+              try: return json.loads(urllib.request.urlopen(f"{G}/{p}?"+urllib.parse.urlencode(k),timeout=60).read())
+              except urllib.error.HTTPError as e: return json.loads(e.read() or b"{}")
+          pt=get(PAGE,fields="access_token")["access_token"]
+          r={"agora":datetime.datetime.utcnow().isoformat()+"Z","stories":get(f"{PAGE}/stories",access_token=pt)}
+          for vid in ["1826896038429851","3020210708327941","2644422786034662"]:
+              r[vid]=get(vid,fields="status,created_time,permalink_url",access_token=pt)
+          os.makedirs("status",exist_ok=True)
+          json.dump(r,open("status/checagem-fb-stories.json","w"),indent=1,ensure_ascii=False)
+          PY
+          git config user.name "publicador-cen"; git config user.email "publicador-cen@users.noreply.github.com"
+          git add status/checagem-fb-stories.json && git commit -qm "checagem FB stories" && git push -q
