@@ -293,3 +293,5 @@ Atualizado 23/11/2026.
 - 15/12 17:55 BRT: ESC03 E09 (tempestade sobre a cidade), E10 (noiva à janela), E11 (Monte das Oliveiras, nascer do sol sobre Jerusalém), E12 (moça para na multidão e olha o céu) baixados e ok. Prefixos até WH; próximo WI. Prontas: E01-E12. Faltam E13-E16. Cota 86% (redefine 18:56); semanal 49% (redefine 20/12 21:56). Retomada agendada 19:00.
 
 - 15/12 19:25 BRT: ESC03 COMPLETO E01-E16 em work/e3/clips. E13 (rapaz lendo Bíblia no ônibus), E14 (grupo adorando na sala, mãos abertas), E15 (homem no terraço ao pôr do sol, emocionado), E16 (multidão na praça, céu se abrindo) ok. Prefixos até WL; próximo WM. Ressalva de montagem: E04 cortar o início (cruz na cúpula). Narrações ainda não estão na pasta REELS (conferido 19:00). Próximo: prompts ESC04 (Grande Tribulação) e Fornalha.
+
+- 16/12 13:41 BRT: Celio aprovou o título do Zaqueu (05/02): "Em Cristo, Jesus me chama pelo nome!".
