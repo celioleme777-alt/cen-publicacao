@@ -317,3 +317,4 @@ Atualizado 23/11/2026.
 - 17/12 15:10: Celio aprovou viúva v3 ("excelente"); fila/reel-viuva-provisao atualizada com v3 (video + 4 stories) para sex 18/12 22h.
 
 - 17/12 17:15: ESC04 Grande Tribulação gravado (take 16:48 + correções 17:05: Dn 9:27 e "A Grande Tribulação não foi revelada"); narração montada em work/e4/voz.m4a (168 s; mantida a frase dele "semana de anos"). Prompts T01-T16 em esc04_prompts.json; gerar após 20/12 21:56.
+- 17/12 17:20: gravações recebidas. Fornalha (16:54) narração em work/fo/voz.m4a (140,7 s; cortada a repetição de "Repare, o fogo só queimou as cordas" e de "E quem era esse quarto homem"). Pesca (16:57, reenviada idêntica 17:10) em work/pe/voz.m4a (110,7 s; cortados "Talvez você esteja trabalhando" e o primeiro fecho "...em nome de Jesus"; mantido o fecho limpo). Falta só gravar "o meu futuro está na palavra". Cenas de Fornalha e Pesca: escrever prompts e gerar após 20/12.
