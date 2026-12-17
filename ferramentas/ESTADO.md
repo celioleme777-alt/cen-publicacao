@@ -315,3 +315,5 @@ Atualizado 23/11/2026.
 - 17/12 14:00: Viúva v3 montada (REEL_VIUVA_v3, 172.9 s): novas V01,V03,V04,V07,V08,V09,V10,V15,V16,V18 (cozinha moderna, pastor 38 anos). Ficaram antigas V05 (armário), V13b (padaria), V14 (janela final) por cota semanal (98%). Enviada ao Celio; fila ainda com v1 até ele aprovar a v3.
 
 - 17/12 15:10: Celio aprovou viúva v3 ("excelente"); fila/reel-viuva-provisao atualizada com v3 (video + 4 stories) para sex 18/12 22h.
+
+- 17/12 17:15: ESC04 Grande Tribulação gravado (take 16:48 + correções 17:05: Dn 9:27 e "A Grande Tribulação não foi revelada"); narração montada em work/e4/voz.m4a (168 s; mantida a frase dele "semana de anos"). Prompts T01-T16 em esc04_prompts.json; gerar após 20/12 21:56.
