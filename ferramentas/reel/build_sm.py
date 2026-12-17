@@ -5,11 +5,11 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 os.chdir('/home/claude/work/sm')
 OUT=sys.argv[1] if len(sys.argv)>1 else 'REEL_SAMUEL_v1.mp4'
 XF=0.5; C='/home/claude/work/sm/clips/'
-END_START=167.8; END_LEN=4.6; TOTAL=END_START+END_LEN
+END_START=168.8; END_LEN=4.6; TOTAL=END_START+END_LEN
 SEG=[('S01',0.0,0.0,6.3),('S15',0.0,6.3,16.4),('S22',0.0,16.4,23.9),('S02',0.0,23.9,31.6),('S03',0.0,31.6,41.9),
      ('S07',0.0,41.9,49.4),('S04',0.0,49.4,57.9),('S05',0.0,57.9,63.5),('S08',0.0,63.5,75.5),('S06',0.0,75.5,83.1),
      ('S16',0.0,83.1,93.4),('S10',0.0,93.4,100.0),('S17',0.0,100.0,110.3),('S18',0.0,110.3,116.6),('S19',0.0,116.6,121.3),
-     ('S20',0.0,121.3,126.2),('S21',0.0,126.2,131.0),('S13',0.0,131.0,136.8),('S11',0.0,136.8,145.2),('S12',0.0,145.2,156.4),('S14',0.0,156.4,TOTAL)]
+     ('S20',0.0,121.3,126.2),('S21',0.0,126.2,132.0),('S13',0.0,132.0,137.8),('S11',0.0,137.8,146.2),('S12',0.0,146.2,157.4),('S14',0.0,157.4,TOTAL)]
 R1='1 SAMUEL 3:1'; R3='1 SAMUEL 3:3'; R10='1 SAMUEL 3:10'; R19='1 SAMUEL 3:19'; R20='1 SAMUEL 3:20'; RJ='JOÃO 10:27'
 CAP=[(0.00,'Deus está *falando* com você.',None),(4.06,'A pergunta é: você está *ouvindo*?',None),
 (6.44,'Samuel nasceu da oração de Ana,',None),(8.72,'uma mulher que não podia ter filhos.',None),
@@ -38,14 +38,14 @@ CAP=[(0.00,'Deus está *falando* com você.',None),(4.06,'A pergunta é: você e
 (116.80,'E foi ele quem foi até Belém,',None),(118.78,'passou por todos os filhos de Jessé',None),
 (121.46,'e ungiu o caçula,',None),(122.94,'um menino que cuidava das ovelhas:',None),(125.12,'*Davi*.',None),
 (126.42,'O homem que *ungiu reis*',None),(127.70,'começou como um menino',None),(128.92,'que aprendeu a *ouvir a voz de Deus*.',None),
-(131.21,'Talvez hoje você esteja num tempo',None),(132.85,'em que parece que Deus está em *silêncio*.',None),
-(135.49,'Ele *não está*.',None),(136.97,'Jesus disse em João 10:27:',None),
-(139.73,'“As minhas ovelhas *ouvem a minha voz*;',RJ),(142.57,'eu as conheço, e elas me seguem.”',RJ),
-(145.33,'E o Espírito Santo *mora em você*.',None),(148.11,'Ele fala com você TODOS os dias.',None),
-(150.97,'Talvez você tenha confundido a voz dEle',None),(153.09,'com outras vozes,',None),(154.45,'como Samuel confundiu.',None),
-(156.53,'Volte para perto.',None),(158.25,'Desligue o barulho.',None),(159.71,'Abra a Palavra.',None),
-(160.63,'E diga com o coração:',None),(162.59,'“*Fala, Senhor*, que eu estou ouvindo.”',None),
-(165.19,'Em Cristo,',None),(166.27,'eu *ouço a voz de Deus*!',None)]
+(132.21,'Talvez hoje você esteja num tempo',None),(133.85,'em que parece que Deus está em *silêncio*.',None),
+(136.49,'Ele *não está*.',None),(137.97,'Jesus disse em João 10:27:',None),
+(140.73,'“As minhas ovelhas *ouvem a minha voz*;',RJ),(143.57,'eu as conheço, e elas me seguem.”',RJ),
+(146.33,'E o Espírito Santo *mora em você*.',None),(149.11,'Ele fala com você TODOS os dias.',None),
+(151.97,'Talvez você tenha confundido a voz dEle',None),(154.09,'com outras vozes,',None),(155.45,'como Samuel confundiu.',None),
+(157.53,'Volte para perto.',None),(159.25,'Desligue o barulho.',None),(160.71,'Abra a Palavra.',None),
+(161.63,'E diga com o coração:',None),(163.59,'“*Fala, Senhor*, que eu estou ouvindo.”',None),
+(166.19,'Em Cristo,',None),(167.27,'eu *ouço a voz de Deus*!',None)]
 W=[(a,b,t) for a,b,t in json.load(open('words2.json'))]
 def last_word_end(t0,t1):
     e=[b for a,b,_ in W if a>=t0-0.05 and a<t1]
