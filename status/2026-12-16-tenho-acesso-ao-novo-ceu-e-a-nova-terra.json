@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-16-tenho-acesso-ao-novo-ceu-e-a-nova-terra",
+ "tipo": "imagem",
+ "inicio": "2026-12-17T01:07:33.190791Z",
+ "etapas": [
+  "container feed IG: {'id': '18105378680482228'}",
+  "processamento: {'id': '18105378680482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18656507377038981'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18105378806482228'}",
+  "processamento: {'id': '18105378806482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18122852843078609'}",
+  "container story IG celioleme: {'id': '18661565293036265'}",
+  "processamento: {'id': '18661565293036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18407646091202614'}",
+  "foto story FB: {'id': '122119967775531850'}",
+  "story FB: {'success': True, 'post_id': '2590167418157076'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DhB9jr-mp8A/",
+ "fim": "2026-12-17T01:08:56.091420Z"
+}
