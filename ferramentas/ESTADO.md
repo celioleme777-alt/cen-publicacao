@@ -297,3 +297,5 @@ Atualizado 23/11/2026.
 - 16/12 13:41 BRT: Celio aprovou o título do Zaqueu (05/02): "Em Cristo, Jesus me chama pelo nome!".
 
 - 16/12 19:55 BRT: Viúva (22/01, pode ir para 18/12 se ele gravar): título trocado para "Em Cristo, vivo a provisão de Deus!" (pedido do Celio: provisão, não prosperidade). Abertura nova "O que parece pouco nas suas mãos vira muito nas mãos de Deus." + parágrafo provisão x prosperidade + Fp 4:19 NVI. Salvo ROTEIROS GRAVAÇÃO 12-12 v3.docx em REELS.
+
+- 16/12 22:08: Reel A viúva (provisão) aprovado pelo Celio; capa refeita sem a lâmpada. Na fila fila/reel-viuva-provisao para sex 18/12 22h (2026-12-19T01:00Z), 4 partes de story. Samuel: prompts S15–S21 adicionados (Ana, crescimento, juiz, unção de Saul, casa de Jessé, Davi pastor, unção de Davi); S15 gerado 22:08; S16–S21 após renovar a cota (0:56).
