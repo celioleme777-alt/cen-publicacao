@@ -313,3 +313,5 @@ Atualizado 23/11/2026.
 - 17/12 10:55 (Celio): pesca v3 OK, título "Em Cristo, sob a Tua palavra eu lanço as redes!" (Lc 5:5 ARA); novo vídeo "Em Cristo, o meu futuro está na palavra!" OK (Gn 1:3, Hb 11:3, Gn 1:26, Jo 1:12 ARA, Rm 4:17, Js 10:12, 1Rs 17:1, Mc 11:23, Pv 18:21). Datas propostas: pesca sex 22/01 (vaga porque a viúva foi para 18/12), futuro sex 19/03 (fev e 05-12/03 já ocupados). ROTEIROS GRAVAÇÃO 12-12 v4.docx gravado em REELS (v1-v3 ainda na pasta, mover p/ A DELETAR). Viúva no docx agora 18/12.
 
 - 17/12 14:00: Viúva v3 montada (REEL_VIUVA_v3, 172.9 s): novas V01,V03,V04,V07,V08,V09,V10,V15,V16,V18 (cozinha moderna, pastor 38 anos). Ficaram antigas V05 (armário), V13b (padaria), V14 (janela final) por cota semanal (98%). Enviada ao Celio; fila ainda com v1 até ele aprovar a v3.
+
+- 17/12 15:10: Celio aprovou viúva v3 ("excelente"); fila/reel-viuva-provisao atualizada com v3 (video + 4 stories) para sex 18/12 22h.
