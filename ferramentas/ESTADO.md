@@ -301,3 +301,5 @@ Atualizado 23/11/2026.
 - 16/12 22:08: Reel A viúva (provisão) aprovado pelo Celio; capa refeita sem a lâmpada. Na fila fila/reel-viuva-provisao para sex 18/12 22h (2026-12-19T01:00Z), 4 partes de story. Samuel: prompts S15–S21 adicionados (Ana, crescimento, juiz, unção de Saul, casa de Jessé, Davi pastor, unção de Davi); S15 gerado 22:08; S16–S21 após renovar a cota (0:56).
 
 - 17/12 01:50: Samuel: S15–S21 gerados e conferidos (S16 e S21 reescritos após recusa do Gemini: sem menor em quarto à noite / sem toque). S22 (Eli velho deitado) aguarda cota (5:56). Narração editada em work/sm/voz.m4a (cortes: 1ª tentativa "até que ele entendeu", ref falada "1Sm 3,9" (errada), Belém duplicado, 2º "O homem que ungiu reis", 1º "Talvez hoje"); build_sm.py testado; capa_sm.py pronta. Legenda mostra 1 SAMUEL 3:19 como ref. Cota semanal 78% (reset 20/12 21:56): sobram ~12 vídeos para a pesca maravilhosa.
+
+- 17/12 06:15: S22 gerado; REEL_SAMUEL_v1 (172 s) montado e enviado ao Celio para aprovação (15/01 22h). Capa CAPA_SAMUEL.jpg (S07). Aguardando aprovação para entrar na fila.
