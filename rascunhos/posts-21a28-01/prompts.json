@@ -1,0 +1,38 @@
+{
+ "cond_f": {
+  "ar": "3:4",
+  "p": "Fotografia real. Tribunal moderno vazio pela manhã: paredes de vidro do chão ao teto com vista para a cidade, bancada de madeira clara, um martelo de juiz descansando sobre a mesa, luz dourada do sol nascente entrando em feixes e iluminando a sala inteira. A metade superior da imagem mostra, pelo vidro, céu azul profundo e limpo, espaço livre para um título. Sem pessoas. Fotografia real, profissional, nítida, cores ricas, alto contraste, sem aparência de pintura nem de render 3D. Sem texto legível, sem logotipos, sem cruz, sem correntes, sem algemas, sem árvores em destaque, sem bebidas, sem pessoas em close."
+ },
+ "cond_s": {
+  "ar": "9:16",
+  "p": "Fotografia real. Lente 14mm, vista de dentro do saguão de um fórum moderno: grandes portas de vidro totalmente abertas para uma avenida larga ao amanhecer, o sol nascendo no fim da avenida e entrando no saguão em luz dourada, piso de pedra polida refletindo. O terço superior é céu azul profundo e limpo. Sem pessoas. Fotografia real, profissional, nítida, cores ricas, alto contraste, sem aparência de pintura nem de render 3D. Sem texto legível, sem logotipos, sem cruz, sem correntes, sem algemas, sem árvores em destaque, sem bebidas, sem pessoas em close."
+ },
+ "luz_s": {
+  "ar": "9:16",
+  "p": "Fotografia real. Noite, lente 14mm, vista de longe de uma cidade moderna construída no alto de um monte rochoso, prédios contemporâneos de vidro todos iluminados em luz dourada, refletindo num lago calmo em primeiro plano. O terço superior é céu azul profundo da hora azul, limpo, com poucas estrelas. Fotografia real, profissional, nítida, cores ricas, alto contraste, sem aparência de pintura nem de render 3D. Sem texto legível, sem logotipos, sem cruz, sem correntes, sem algemas, sem árvores em destaque, sem bebidas, sem pessoas em close."
+ },
+ "conf_f": {
+  "ar": "3:4",
+  "p": "Fotografia real. Vista frontal simétrica de portas duplas muito altas de vidro e bronze de um edifício moderno e imponente, abertas, com luz dourada intensa vindo de dentro de um salão de mármore; do lado de fora, hora azul e piso molhado refletindo a luz. O terço superior é céu azul profundo e limpo. Sem pessoas, sem trono. Fotografia real, profissional, nítida, cores ricas, alto contraste, sem aparência de pintura nem de render 3D. Sem texto legível, sem logotipos, sem cruz, sem correntes, sem algemas, sem árvores em destaque, sem bebidas, sem pessoas em close."
+ },
+ "conf_s": {
+  "ar": "9:16",
+  "p": "Fotografia real. Lente 14mm, interior de um longo corredor de mármore claro com pé-direito altíssimo e claraboia, levando a uma sala ao fundo banhada de luz dourada, com as portas abertas; o caminho está livre e convidativo. O topo da imagem é mais escuro, em azul profundo. Sem pessoas, sem trono, sem velas. Fotografia real, profissional, nítida, cores ricas, alto contraste, sem aparência de pintura nem de render 3D. Sem texto legível, sem logotipos, sem cruz, sem correntes, sem algemas, sem árvores em destaque, sem bebidas, sem pessoas em close."
+ },
+ "obra_f": {
+  "ar": "3:4",
+  "p": "Fotografia real. Amanhecer numa grande cidade: um arranha-céu de vidro quase concluído, com um guindaste de torre no topo colocando a última peça da estrutura, luz dourada do sol nascente batendo na fachada, o resto da cidade ainda em tons de azul. O terço superior é céu azul profundo e limpo. Fotografia real, profissional, nítida, cores ricas, alto contraste, sem aparência de pintura nem de render 3D. Sem texto legível, sem logotipos, sem cruz, sem correntes, sem algemas, sem árvores em destaque, sem bebidas, sem pessoas em close."
+ },
+ "obra_s": {
+  "ar": "9:16",
+  "p": "Fotografia real. Vista aérea, lente 14mm, 180 graus, hora azul: uma grande ponte estaiada moderna sobre uma baía, com o último segmento do tabuleiro sendo encaixado no centro por um guindaste, luzes da cidade ao redor refletindo na água. O terço superior é céu azul profundo. Fotografia real, profissional, nítida, cores ricas, alto contraste, sem aparência de pintura nem de render 3D. Sem texto legível, sem logotipos, sem cruz, sem correntes, sem algemas, sem árvores em destaque, sem bebidas, sem pessoas em close."
+ },
+ "venc_f": {
+  "ar": "3:4",
+  "p": "Fotografia real. Um trem de alta velocidade moderno saindo de um túnel escuro numa encosta rochosa para uma paisagem aberta iluminada pelo sol nascente, faróis acesos, nuvens de tempestade ficando para trás. O terço superior é céu azul profundo se abrindo. Sem pessoas. Fotografia real, profissional, nítida, cores ricas, alto contraste, sem aparência de pintura nem de render 3D. Sem texto legível, sem logotipos, sem cruz, sem correntes, sem algemas, sem árvores em destaque, sem bebidas, sem pessoas em close."
+ },
+ "venc_s": {
+  "ar": "9:16",
+  "p": "Fotografia real. Vista aérea, lente 14mm, entardecer: uma longa ponte sobre o mar; atrás, nuvens escuras de tempestade e mar agitado; à frente, o céu se abrindo em luz dourada sobre uma cidade moderna; carros com faróis acesos atravessando a ponte. O topo é céu azul profundo. Sem barcos, sem veleiros, sem âncoras. Fotografia real, profissional, nítida, cores ricas, alto contraste, sem aparência de pintura nem de render 3D. Sem texto legível, sem logotipos, sem cruz, sem correntes, sem algemas, sem árvores em destaque, sem bebidas, sem pessoas em close."
+ }
+}
