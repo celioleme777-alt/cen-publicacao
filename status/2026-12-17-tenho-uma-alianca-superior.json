@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-17-tenho-uma-alianca-superior",
+ "tipo": "imagem",
+ "inicio": "2026-12-18T01:09:09.545258Z",
+ "etapas": [
+  "container feed IG: {'id': '18105545939482228'}",
+  "processamento: {'id': '18105545939482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18119712548625159'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18105545993482228'}",
+  "processamento: {'id': '18105545993482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18658144651030350'}",
+  "container story IG celioleme: {'id': '18662180506036265'}",
+  "processamento: {'id': '18662180506036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '17926328379531173'}",
+  "foto story FB: {'id': '122120177805531850'}",
+  "story FB: {'success': True, 'post_id': '1676496507504122'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DhEiiWUifLH/",
+ "fim": "2026-12-18T01:10:30.470879Z"
+}
