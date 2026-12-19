@@ -44,7 +44,8 @@ rel["itens"]["fb_pagina_feed"] = bool(pf); rel["itens"]["fb_pagina_story"] = boo
 origem = None
 for pj in sorted(glob.glob("fila/*/post*.json")):
     p = json.load(open(pj)); q = ts(p["publicar_em_utc"].replace("Z", ""))
-    if desde <= q <= agora and os.path.exists(os.path.dirname(pj) + "/story.jpg.enc") and not pj.endswith("pulado.json"):
+    if desde <= q <= agora and not pj.endswith("pulado.json") and (os.path.exists(os.path.dirname(pj) + "/story.jpg.enc")
+                                                                  or glob.glob(os.path.dirname(pj) + "/story_p*.mp4.enc")):
         origem = os.path.dirname(pj); break
 if origem is None:  # dias do Business Suite: usa a reserva do dia
     r = glob.glob(f"fila/reserva-{dia}-*/story.jpg.enc"); origem = os.path.dirname(r[0]) if r else None
@@ -55,6 +56,21 @@ def story_url():
     subprocess.run(["git", "add", t]); subprocess.run(["git", "commit", "-qm", f"tmp conf {dia}"]); subprocess.run(["git", "push", "-q"])
     import time; time.sleep(15); return t, f"https://raw.githubusercontent.com/{REPO}/main/{t}"
 tmp = None
+if origem and not os.path.exists(origem + "/story.jpg.enc"):
+    # story em video (Reel): reenfileira as partes como item story_video so para o que faltou (18/12: stories da viuva falharam)
+    import shutil
+    faltam = [n for n in IG if rel["itens"][f"ig_{n}_feed"] and not rel["itens"][f"ig_{n}_story"]]
+    fb = not rel["itens"]["fb_pagina_story"]
+    if faltam or fb:
+        dst = f"fila/story-{os.path.basename(origem)}-reenvio"
+        if not os.path.exists(dst):
+            os.makedirs(dst)
+            for p in glob.glob(origem + "/story_p*.mp4.enc"): shutil.copy(p, dst)
+            json.dump({"tipo": "story_video", "facebook": fb, "stories_em": faltam,
+                       "publicar_em_utc": agora.replace(microsecond=0).isoformat() + "Z", "legenda": "",
+                       "origem": f"reenvio automatico pela conferencia de {dia}"}, open(dst + "/post.json", "w"), ensure_ascii=False)
+            subprocess.run(["git", "add", dst]); rel["correcoes"].append({"story_video_reenfileirado": dst, "contas": faltam, "fb": fb})
+    origem = None
 if origem:
     if not rel["itens"]["fb_pagina_story"]:
         tmp, url = story_url()
