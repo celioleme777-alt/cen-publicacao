@@ -1,0 +1,12 @@
+{
+ "tipo": "story_video",
+ "teste": false,
+ "facebook": true,
+ "stories_em": [
+  "cristoemnoscelioleme",
+  "celioleme"
+ ],
+ "publicar_em_utc": "2026-12-19T14:01:59Z",
+ "legenda": "",
+ "origem": "Reenvio dos stories do reel da viúva (18/12) pedido pelo Celio 19/12 11:01: na publicação de 18/12 o reel saiu no feed, mas os stories falharam (post.erro.json)."
+}
