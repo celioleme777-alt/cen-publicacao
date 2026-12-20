@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-19-estou-completo-nele",
+ "tipo": "imagem",
+ "inicio": "2026-12-20T01:00:23.121172Z",
+ "etapas": [
+  "container feed IG: {'id': '18105923297482228'}",
+  "processamento: {'id': '18105923297482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18663242725058513'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18105923495482228'}",
+  "processamento: {'id': '18105923495482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18151955539578457'}",
+  "container story IG celioleme: {'id': '18663218734036265'}",
+  "processamento: {'id': '18663218734036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18132804583912311'}",
+  "foto story FB: {'id': '122120683893531850'}",
+  "story FB: {'success': True, 'post_id': '1730367105093859'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DhJrHraDrsM/",
+ "fim": "2026-12-20T01:01:40.029998Z"
+}
