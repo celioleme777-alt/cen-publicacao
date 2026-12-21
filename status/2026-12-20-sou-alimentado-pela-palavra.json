@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-20-sou-alimentado-pela-palavra",
+ "tipo": "imagem",
+ "inicio": "2026-12-21T01:09:48.879655Z",
+ "etapas": [
+  "container feed IG: {'id': '18106096745482228'}",
+  "processamento: {'id': '18106096745482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '17956874592346520'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18106096823482228'}",
+  "processamento: {'id': '18106096823482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '17917134156596585'}",
+  "container story IG celioleme: {'id': '18663801223036265'}",
+  "processamento: {'id': '18663801223036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18138130555746666'}",
+  "foto story FB: {'id': '122120977467531850'}",
+  "story FB: {'success': True, 'post_id': '1729061098554052'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DhMQ_jUkpCO/",
+ "fim": "2026-12-21T01:11:10.389710Z"
+}
