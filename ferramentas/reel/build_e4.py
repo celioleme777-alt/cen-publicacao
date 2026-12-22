@@ -65,12 +65,13 @@ ec.alpha_composite(sh,(0,3)); ec.alpha_composite(txt); ec.save('endcard.png')
 os.makedirs('seg',exist_ok=True)
 def dur(p): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p]))
 segfiles=[]
+ZM={'T18':1.25,'T17':1.3}
 for k,(c,off,s,e) in enumerate(SEG):
     pre=XF/2 if k>0 else 0; post=XF/2 if k<len(SEG)-1 else 0
     L=(e-s)+pre+post; src=C+f'{c}.mp4'; avail=dur(src)-off-0.05
     fac=min(max(1.0,L/avail),1.3)
     out=f'seg/s{k:02d}.mp4'
-    vf=f"trim=start={off}:duration={min(avail,L/fac):.3f},setpts=(PTS-STARTPTS)*{fac:.4f},tpad=stop_mode=clone:stop_duration={L:.3f},fps=30,scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,trim=duration={L:.3f},setpts=PTS-STARTPTS"
+    vf=f"trim=start={off}:duration={min(avail,L/fac):.3f},setpts=(PTS-STARTPTS)*{fac:.4f},tpad=stop_mode=clone:stop_duration={L:.3f},fps=30,scale={int(1080*ZM.get(c,1))}:{int(1920*ZM.get(c,1))}:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,trim=duration={L:.3f},setpts=PTS-STARTPTS"
     subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-vf',vf,'-an','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p',out],check=True)
     segfiles.append((out,L,s,fac)); print(c,round(L,2),'fac',round(fac,3))
 inputs=[]; fc=[]; prev='[0:v]'

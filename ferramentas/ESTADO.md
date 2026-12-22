@@ -367,3 +367,8 @@ Atualizado 23/11/2026.
 - Gerados: R06c (silhueta na luz, sem rosto), R07, R08 (usar a partir de 2.5s: mesa com copos no início), R09, T05 (T05b), T15, T17 (multidão antiga + velas: refazer com T17b), T18 (velas pequenas: zoom 1.25). Cota ~6 vídeos por janela de 5h.
 - Arrebatamento v3 montado (build_ar2.py: R01b, R05b, R03b, E07 curto, E08 hospital em "não adoece", R07 em Ap 3:10, R04b, R06c, R08 no lugar do E13 ônibus/Bíblia, R09 no lugar do E14) e enviado com CAPA_ARREBATAMENTO_v3 (quadro do R03b, selo em y=1770).
 - Celio sem wifi 7h–9h30; tarefa agendada para 09:40: T19, T17b, ESC04, depois P/F.
+
+## 22/12/2026 manhã
+- Capa oficial do Arrebatamento: CAPA_ARREBATAMENTO_v5 (imagem gerada: mãe bonita ajoelhada com macacãozinho, pessoas chocadas, roupas no chão; título "EM CRISTO, EU ESTOU PRONTO PARA O ARREBATAMENTO!") — aprovada pelo Celio ("ótimo!"). Regra: capas com pessoas bonitas, cena bonita e contexto claro; nome do tema explícito no título quando for tema buscado.
+- Tribulação v1 enviada (T17 com zoom 1.3, T18 com 1.25; T17 ainda com velas/multidão antiga) + CAPA_TRIBULACAO (quadro do T19).
+- Samuel: Celio apontou que o homem que unge Saul (S18) não é o mesmo da casa de Jessé (S19/S21). S18b escrito; geração falhando desde 9h20; tarefa reagendada 12:30.
