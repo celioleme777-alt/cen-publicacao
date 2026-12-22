@@ -376,3 +376,9 @@ Atualizado 23/11/2026.
 - Capa Tribulação v2 enviada (imagem gerada: família bonita de branco nas nuvens, cidade sob tempestade).
 - Samuel: Celio confirmou que só falta a cena da unção de Saul (S18b); resto ótimo.
 - 22/12 14h40: Celio rejeitou no Arrebatamento v3: E05 (pessoas olhando o céu, 21.27), R02 (avião, 41.89), R03b (mãe no parque, 53.50 — já na capa), E08 (senhor no hospital "não diz nada"), R06c (encontro nos ares), R08 (praia "pobrezinha"). Quer o arrebatamento visível, cenas cinematográficas, elegantes, pessoas bonitas. REGRA: todas as cenas com pessoas bonitas e bem vestidas, ambientes sofisticados; nada de gente simples/pobre. Novos prompts: E05b, R02b, R03c, E08b, R06d, R08b, E03b, R05c (esc03_prompts.json). Prioridade na fila depois de S18b.
+
+## 22/12 ~15h30 (janela Gemini 14:55)
+- Samuel v5 entregue (S18c no lugar do S18: mesmo homem da unção e da casa de Jessé).
+- Arrebatamento v4: instalados R02b (avião, mulher some, blazer cai), E05b (terraço, vestido vazio; offset 0.6; há taças pequenas ao fundo, avisar Celio), R05c (academia, offset 2.7 para pular quadro de "queda"). Faltam R03c, E08b, R06d (recusado com "só gero texto" = cota), R08b, E03b.
+- Capa Tribulação v3: pedido de imagem enviado no Gemini (família em apartamento, tempestade lá fora); conferir e montar com /tmp/capa_e4.py.
+- Tarefa agendada movida para 20:30 BRT.
