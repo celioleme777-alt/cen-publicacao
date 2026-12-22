@@ -362,3 +362,8 @@ Atualizado 23/11/2026.
 - Roteiros 21-12 (Downloads): Mt 16 com parágrafo de autoridade (Lc 10:19) e "Pare nessa frase" (Pétros); Gideão 12/03 virou multiplicação dos pães + Gideão (32 mil); Glória 02/04 abre com Éden/Sl 8:5, Hb 2:9 ("tomou de volta"), Rabi Meir "na Torá ... estava escrito"; Zaqueu com "você" e Lc 19:6. Mt 16 fica com ~4 min (aprovado).
 - Tarefa agendada reprogramada para 01:45 de 22/12: R06c, R07–R09, CAPA_ARR_IMG, T05b, T15, T17–T19, P01–P09, F01–F11.
 - Regra: roteiro de Gideão/multiplicação substitui cenas de soldados/cântaros por multidão/pães/cestos (prompts novos a escrever).
+
+## 22/12/2026 madrugada
+- Gerados: R06c (silhueta na luz, sem rosto), R07, R08 (usar a partir de 2.5s: mesa com copos no início), R09, T05 (T05b), T15, T17 (multidão antiga + velas: refazer com T17b), T18 (velas pequenas: zoom 1.25). Cota ~6 vídeos por janela de 5h.
+- Arrebatamento v3 montado (build_ar2.py: R01b, R05b, R03b, E07 curto, E08 hospital em "não adoece", R07 em Ap 3:10, R04b, R06c, R08 no lugar do E13 ônibus/Bíblia, R09 no lugar do E14) e enviado com CAPA_ARREBATAMENTO_v3 (quadro do R03b, selo em y=1770).
+- Celio sem wifi 7h–9h30; tarefa agendada para 09:40: T19, T17b, ESC04, depois P/F.
