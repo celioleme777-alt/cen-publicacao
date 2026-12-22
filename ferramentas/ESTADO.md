@@ -355,3 +355,10 @@ Atualizado 23/11/2026.
 - 21/12 12:40: Celio aplicou ele mesmo no Downloads as trocas (Atos 16 abertura, Ezequias carta, Gideao abertura e fecho). Eu troquei o cabecalho do Gideao para "O MEU POUCO E SUFICIENTE NAS MAOS DE DEUS". Copia local work/out ...v4 sincronizada.
 - 21/12 12:45: Mt 16 no arquivo de Downloads: Hermon 2.814 m (7x Pao de Acucar, neve no inverno; tirado "e do degelo dela que nasce o Jordao"), caverna "alimentada pelas aguas do Hermon, brotava uma das nascentes do rio Jordao" (fato: no tempo de Jesus a agua saia de dentro da caverna; terremotos mudaram), "todo judeu fiel evitava".
 - 21/12 13:15: Gemini ainda falhando ("Desculpe!"/pico). Guia (aifreeapi) diz que o erro de demanda do Veo e comum das 9h as 17h Pacifico (14h-22h BRT). Nova tentativa 22:30 BRT.
+
+## 21/12/2026 noite
+- Gemini voltou às 20:30 (fora do pico). Gerados e instalados: S16p (S16), S11b (S11), R01b, R03b, R04b, R05b. Cota de 5h esgotou ~20:50 (campo de texto e menus inertes = cota).
+- Samuel v4 montado (S04 cortado, S16 pardo cacheado, S11 rebanho grande) e enviado ao Celio (REEL_SAMUEL_v4.mp4, 3800k).
+- Roteiros 21-12 (Downloads): Mt 16 com parágrafo de autoridade (Lc 10:19) e "Pare nessa frase" (Pétros); Gideão 12/03 virou multiplicação dos pães + Gideão (32 mil); Glória 02/04 abre com Éden/Sl 8:5, Hb 2:9 ("tomou de volta"), Rabi Meir "na Torá ... estava escrito"; Zaqueu com "você" e Lc 19:6. Mt 16 fica com ~4 min (aprovado).
+- Tarefa agendada reprogramada para 01:45 de 22/12: R06c, R07–R09, CAPA_ARR_IMG, T05b, T15, T17–T19, P01–P09, F01–F11.
+- Regra: roteiro de Gideão/multiplicação substitui cenas de soldados/cântaros por multidão/pães/cestos (prompts novos a escrever).
