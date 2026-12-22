@@ -382,3 +382,4 @@ Atualizado 23/11/2026.
 - Arrebatamento v4: instalados R02b (avião, mulher some, blazer cai), E05b (terraço, vestido vazio; offset 0.6; há taças pequenas ao fundo, avisar Celio), R05c (academia, offset 2.7 para pular quadro de "queda"). Faltam R03c, E08b, R06d (recusado com "só gero texto" = cota), R08b, E03b.
 - Capa Tribulação v3: pedido de imagem enviado no Gemini (família em apartamento, tempestade lá fora); conferir e montar com /tmp/capa_e4.py.
 - Tarefa agendada movida para 20:30 BRT.
+- 22/12 19h: Celio viu Samuel v5: legenda 1Sm 3:20 vira "reconheceu" (já no build_sm.py). Samuel adulto tem dois atores: S10/S17 (jovem, cabelo curto) x S18/S19/S21 (cacheado médio, linho). Decisão: refazer S10c e S17c com o ator de S18/S19/S21 (prompts no samuel_prompts.json). Prioridade na janela das 20h30, antes do resto do Arrebatamento.

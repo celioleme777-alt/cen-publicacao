@@ -32,7 +32,7 @@ CAP=[(0.00,'Deus está *falando* com você.',None),(4.06,'A pergunta é: você e
 (86.26,'“Enquanto Samuel crescia, o Senhor estava com ele',R19),(89.32,'e fazia com que todas as suas palavras se cumprissem.”',R19),
 (93.52,'Aquele menino se tornou',None),(94.72,'um dos maiores homens da história de Israel.',None),
 (96.96,'Está escrito em 1 Samuel 3:20:',None),(100.02,'“Todo o Israel, desde Dã até Berseba,',R20),
-(103.14,'reconhecia que Samuel estava confirmado',R20),(105.36,'como *profeta do Senhor*.”',R20),
+(103.14,'reconheceu que Samuel estava confirmado',R20),(105.36,'como *profeta do Senhor*.”',R20),
 (107.92,'Samuel foi o último *juiz* de Israel.',None),(110.46,'Foi *sacerdote*. Foi *profeta*.',None),
 (112.32,'Foi ele quem derramou o óleo',None),(113.56,'sobre a cabeça de *Saul*,',None),(115.44,'o primeiro rei de Israel.',None),
 (116.80,'E foi ele quem foi até Belém,',None),(118.78,'passou por todos os filhos de Jessé',None),
