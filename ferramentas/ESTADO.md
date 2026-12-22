@@ -372,3 +372,6 @@ Atualizado 23/11/2026.
 - Capa oficial do Arrebatamento: CAPA_ARREBATAMENTO_v5 (imagem gerada: mãe bonita ajoelhada com macacãozinho, pessoas chocadas, roupas no chão; título "EM CRISTO, EU ESTOU PRONTO PARA O ARREBATAMENTO!") — aprovada pelo Celio ("ótimo!"). Regra: capas com pessoas bonitas, cena bonita e contexto claro; nome do tema explícito no título quando for tema buscado.
 - Tribulação v1 enviada (T17 com zoom 1.3, T18 com 1.25; T17 ainda com velas/multidão antiga) + CAPA_TRIBULACAO (quadro do T19).
 - Samuel: Celio apontou que o homem que unge Saul (S18) não é o mesmo da casa de Jessé (S19/S21). S18b escrito; geração falhando desde 9h20; tarefa reagendada 12:30.
+- 22/12 14h30: Celio sobre Arrebatamento v3: não gosta da mesa velha com Bíblia (E03, slot 9.27–15.57, Jo 14:3) e acha a cena do arrebatamento (R05b, 34.02–41.89) fake, "figuras coladas, filme dos anos 60". Prompts E03b e R05c em esc03_prompts.json (colocar no __N4 antes de gerar). Ele vai mandar a lista completa de cenas; esperar a lista antes de remontar v4.
+- Capa Tribulação v2 enviada (imagem gerada: família bonita de branco nas nuvens, cidade sob tempestade).
+- Samuel: Celio confirmou que só falta a cena da unção de Saul (S18b); resto ótimo.
