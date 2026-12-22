@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-21-fui-reconciliado-com-deus",
+ "tipo": "imagem",
+ "inicio": "2026-12-22T01:06:19.414379Z",
+ "etapas": [
+  "container feed IG: {'id': '18106255736482228'}",
+  "processamento: {'id': '18106255736482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18098449835700549'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18106255760482228'}",
+  "processamento: {'id': '18106255760482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18237984445323789'}",
+  "container story IG celioleme: {'id': '18664336036036265'}",
+  "processamento: {'id': '18664336036036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '17987998977124811'}",
+  "foto story FB: {'id': '122121246837531850'}",
+  "story FB: {'success': True, 'post_id': '1209833844843617'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DhO1ZGsmR2n/",
+ "fim": "2026-12-22T01:07:40.003231Z"
+}
