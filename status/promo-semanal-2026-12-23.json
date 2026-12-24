@@ -1,0 +1,20 @@
+{
+ "id": "promo-semanal-2026-12-23",
+ "tipo": "imagem",
+ "inicio": "2026-12-24T01:01:52.230617Z",
+ "etapas": [
+  "container feed IG: {'id': '18007352211104284'}",
+  "processamento: {'id': '18007352211104284', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18126356252071102'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG celiolemeoficial: {'id': '18007352247104284'}",
+  "processamento: {'id': '18007352247104284', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celiolemeoficial publicado: {'id': '17982981849159475'}",
+  "container story IG celioleme: {'id': '18665405296036265'}",
+  "processamento: {'id': '18665405296036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18232190023339005'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DhT-dp7CZs6/",
+ "fim": "2026-12-24T01:03:01.482862Z"
+}
