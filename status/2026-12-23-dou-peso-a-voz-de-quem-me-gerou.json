@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-23-dou-peso-a-voz-de-quem-me-gerou",
+ "tipo": "imagem",
+ "inicio": "2026-12-24T01:00:22.519573Z",
+ "etapas": [
+  "container feed IG: {'id': '18106618619482228'}",
+  "processamento: {'id': '18106618619482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18215789596318817'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18106618649482228'}",
+  "processamento: {'id': '18106618649482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18115913999184538'}",
+  "container story IG celioleme: {'id': '18665405110036265'}",
+  "processamento: {'id': '18665405110036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18038816825674203'}",
+  "foto story FB: {'id': '122121913893531850'}",
+  "story FB: {'success': True, 'post_id': '1786472672450061'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DhT-TIsCTam/",
+ "fim": "2026-12-24T01:01:46.344111Z"
+}
