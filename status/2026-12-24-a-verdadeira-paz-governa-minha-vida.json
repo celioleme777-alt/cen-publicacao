@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-24-a-verdadeira-paz-governa-minha-vida",
+ "tipo": "imagem",
+ "inicio": "2026-12-25T01:00:21.734138Z",
+ "etapas": [
+  "container feed IG: {'id': '18106857791482228'}",
+  "processamento: {'id': '18106857791482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18379677808209942'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18106857869482228'}",
+  "processamento: {'id': '18106857869482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '17913662322327689'}",
+  "container story IG celioleme: {'id': '18665885764036265'}",
+  "processamento: {'id': '18665885764036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18111638831203301'}",
+  "foto story FB: {'id': '122122208655531850'}",
+  "story FB: {'success': True, 'post_id': '2370176863741708'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DhWjFzXoHKh/",
+ "fim": "2026-12-25T01:01:42.519771Z"
+}
