@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-26-o-espirito-me-ajuda-a-orar",
+ "tipo": "imagem",
+ "inicio": "2026-12-27T01:00:22.599184Z",
+ "etapas": [
+  "container feed IG: {'id': '18107243429482228'}",
+  "processamento: {'id': '18107243429482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18088870700532083'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18107243459482228'}",
+  "processamento: {'id': '18107243459482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18131952553900540'}",
+  "container story IG celioleme: {'id': '18666855547036265'}",
+  "processamento: {'id': '18666855547036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '17987190924128114'}",
+  "foto story FB: {'id': '122122619535531850'}",
+  "story FB: {'success': True, 'post_id': '29507764512199985'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DhbsrwDpUX9/",
+ "fim": "2026-12-27T01:01:42.032887Z"
+}
