@@ -396,3 +396,8 @@ Atualizado 23/11/2026.
 - Container novo: base REEL_ARREBATAMENTO_v3.mp4 recebida do Celio (upload 268553.mp4) e salva em work/arr. Clipes recuperados do histórico do Gemini: R02b, R05c, R03c, E08b, R06d (work/arr/clips). Gerados hoje: R08b (praia sofisticada OK), E05c (taças de pé com suco: descartado) e E05d (copos retos, sem taça: usar). E03b recusado 2x pelo Gemini ("modelo de linguagem"/resposta vazia); E03c reescrito sem a palavra Bíblia (livro de capa de couro).
 - Novo método de troca de cenas sem refazer o vídeo todo: work/splice.py (SRCV=base, CAPSRC=build_*.py; args clip:ini:fim[:offset]) recria só as legendas do trecho com cap.py recalibrado (Montserrat 800/73, Cinzel woff2 39/10 e ref 43/5) e sobrepõe com fade de 0,5 s. Samuel: S05 novo OK; S18 OK; S19/S21 falham (pico de demanda / tempo esgotado) — retentativa agendada 22h40.
 - Gemini: colar imagem por paste/drop/input deixou de funcionar; Drive pede conectar Workspace (não fazer). Celio usa OneDrive, não Google Drive.
+
+## 29/12/2026 (madrugada)
+- splice.py corrigido: com segmentos ffv1/mkv o deslocamento tem que ir no filtergraph (setpts no [k:v]); antes caíam no segundo 0. Samuel v7 enviado (S05, S18, S19a, S21 com mesmo ator; Davi 20 anos porque o Gemini recusou adolescente).
+- Celio reprovou na v4: terraço (reação de "barata", sem perda de quem se ama) e reencontro nas nuvens (fake). v5: E05e (esposa perde o marido da mão, abraça a camisa; mãe com mochilinha ao fundo) e R06e (reencontro mãe e filho em luz branca/dourada, sem nuvens, offset 4,0). v5 enviado.
+- Gemini: na página /videos esperar a lista lateral carregar (~80 s) antes de enviar; sem ela o pedido vira chat e volta "Sou um modelo de linguagem". Limite de 5 h estourou às 23h50 (reset 02:56).
