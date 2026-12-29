@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-29-deus-coroa-o-meu-ano-com-bondade",
+ "tipo": "imagem",
+ "inicio": "2026-12-29T01:07:50.777389Z",
+ "etapas": [
+  "container feed IG: {'id': '18107601668482228'}",
+  "processamento: {'id': '18107601668482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18120814508034536'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18107601713482228'}",
+  "processamento: {'id': '18107601713482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '18136308211874279'}",
+  "container story IG celioleme: {'id': '18667658368036265'}",
+  "processamento: {'id': '18667658368036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '17975950833200015'}",
+  "foto story FB: {'id': '122122977249531850'}",
+  "story FB: {'success': True, 'post_id': '3011345719252592'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/Dhg3IUxJTVZ/",
+ "fim": "2026-12-29T01:09:14.085147Z"
+}
