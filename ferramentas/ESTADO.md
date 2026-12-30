@@ -405,3 +405,6 @@ Atualizado 23/11/2026.
 ## 29/12/2026 (noite)
 - Arrebatamento v8 enviado: aeroporto R03d (marido perde a esposa da mão, desespero; criança sumindo = recusado pelo Gemini) e encontro R06k = glória sem figura (R06j + faixa escura suave atrás da legenda, offset 4,5). Celio reprovou: silhueta de Jesus de túnica (católico/estereotipado) e contorno humano de luz ("humanoide"). Regra: Jesus nunca como figura; só a glória/luz.
 - Samuel v7: Celio aprovou no geral; notou que Samuel adulto da fazenda (S19a/S21) difere do da rua (mais moreno, rosto fino, cabelo armado). Ofereci refazer as 2 cenas da fazenda; aguardando decisão.
+
+## 30/12 madrugada
+- ESC03 Arrebatamento v8 APROVADO pelo Celio (00:30). Fila: fila/esc03-arrebatamento, Ter 19/01 22h BRT (2027-01-20T01:00Z), capa v5, stories em 3 partes (0-53.4 / 53.4-115.5 / 115.5-fim). BLOQUEADO até ele aprovar a legenda (enviada 30/12).
