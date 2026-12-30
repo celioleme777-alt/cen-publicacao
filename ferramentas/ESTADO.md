@@ -401,3 +401,7 @@ Atualizado 23/11/2026.
 - splice.py corrigido: com segmentos ffv1/mkv o deslocamento tem que ir no filtergraph (setpts no [k:v]); antes caíam no segundo 0. Samuel v7 enviado (S05, S18, S19a, S21 com mesmo ator; Davi 20 anos porque o Gemini recusou adolescente).
 - Celio reprovou na v4: terraço (reação de "barata", sem perda de quem se ama) e reencontro nas nuvens (fake). v5: E05e (esposa perde o marido da mão, abraça a camisa; mãe com mochilinha ao fundo) e R06e (reencontro mãe e filho em luz branca/dourada, sem nuvens, offset 4,0). v5 enviado.
 - Gemini: na página /videos esperar a lista lateral carregar (~80 s) antes de enviar; sem ela o pedido vira chat e volta "Sou um modelo de linguagem". Limite de 5 h estourou às 23h50 (reset 02:56).
+
+## 29/12/2026 (noite)
+- Arrebatamento v8 enviado: aeroporto R03d (marido perde a esposa da mão, desespero; criança sumindo = recusado pelo Gemini) e encontro R06k = glória sem figura (R06j + faixa escura suave atrás da legenda, offset 4,5). Celio reprovou: silhueta de Jesus de túnica (católico/estereotipado) e contorno humano de luz ("humanoide"). Regra: Jesus nunca como figura; só a glória/luz.
+- Samuel v7: Celio aprovou no geral; notou que Samuel adulto da fazenda (S19a/S21) difere do da rua (mais moreno, rosto fino, cabelo armado). Ofereci refazer as 2 cenas da fazenda; aguardando decisão.
