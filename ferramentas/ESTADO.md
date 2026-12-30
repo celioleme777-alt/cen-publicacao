@@ -408,3 +408,4 @@ Atualizado 23/11/2026.
 
 ## 30/12 madrugada
 - ESC03 Arrebatamento v8 APROVADO pelo Celio (00:30). Fila: fila/esc03-arrebatamento, Ter 19/01 22h BRT (2027-01-20T01:00Z), capa v5, stories em 3 partes (0-53.4 / 53.4-115.5 / 115.5-fim). BLOQUEADO até ele aprovar a legenda (enviada 30/12).
+- 30/12 00:44: legenda ESC03 aprovada ("ok"). Destravado; sai Ter 19/01 22h.
