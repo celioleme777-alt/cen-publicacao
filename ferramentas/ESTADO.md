@@ -410,3 +410,4 @@ Atualizado 23/11/2026.
 - ESC03 Arrebatamento v8 APROVADO pelo Celio (00:30). Fila: fila/esc03-arrebatamento, Ter 19/01 22h BRT (2027-01-20T01:00Z), capa v5, stories em 3 partes (0-53.4 / 53.4-115.5 / 115.5-fim). BLOQUEADO até ele aprovar a legenda (enviada 30/12).
 - 30/12 00:44: legenda ESC03 aprovada ("ok"). Destravado; sai Ter 19/01 22h.
 - 31/12 09:13: Samuel v8 APROVADO. Fila fila/reel-samuel-voz-de-deus, Sex 15/01 22h (2027-01-16T01:00Z), capa v2 nova (S05, menino no corredor; a antiga tinha o menino velho), stories 0-56.75/56.75-116.65/116.65-fim. BLOQUEADO até aprovar capa e legenda.
+- 31/12 12:39: capa e legenda do Samuel aprovadas ("Perfeito"). Destravado.
