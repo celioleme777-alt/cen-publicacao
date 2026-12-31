@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-30-ate-aqui-o-senhor-me-ajudou",
+ "tipo": "imagem",
+ "inicio": "2026-12-31T01:10:35.467582Z",
+ "etapas": [
+  "container feed IG: {'id': '18108030887482228'}",
+  "processamento: {'id': '18108030887482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18043299608655208'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18108030956482228'}",
+  "processamento: {'id': '18108030956482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '17878118460647348'}",
+  "container story IG celioleme: {'id': '18668512288036265'}",
+  "processamento: {'id': '18668512288036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18081590900773807'}",
+  "foto story FB: {'id': '122123339001531850'}",
+  "story FB: {'success': True, 'post_id': '3515497415288350'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/DhmBCDlmvBf/",
+ "fim": "2026-12-31T01:11:53.256429Z"
+}
