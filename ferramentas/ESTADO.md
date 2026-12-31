@@ -411,3 +411,4 @@ Atualizado 23/11/2026.
 - 30/12 00:44: legenda ESC03 aprovada ("ok"). Destravado; sai Ter 19/01 22h.
 - 31/12 09:13: Samuel v8 APROVADO. Fila fila/reel-samuel-voz-de-deus, Sex 15/01 22h (2027-01-16T01:00Z), capa v2 nova (S05, menino no corredor; a antiga tinha o menino velho), stories 0-56.75/56.75-116.65/116.65-fim. BLOQUEADO até aprovar capa e legenda.
 - 31/12 12:39: capa e legenda do Samuel aprovadas ("Perfeito"). Destravado.
+- 31/12 12:45: Celio pediu "gás nos vídeos". Fila videoq: Pesca PM01-PM09 (ids P0x já existiam de outro reel) e Fornalha F01-F11 pendentes; rotina horária envia. Narrações originais de 17/12 estão em uploads (16:48 ESC04, 16:54 Fornalha, 16:57 Pesca, 16:59 Futuro, 17:05 correções ESC04); edições antigas perdidas, refazer pelos cortes anotados em 17/12 17:20.
