@@ -2634,7 +2634,9 @@
  {
   "id": "F11",
   "reel": "FORNALHA",
-  "status": "pendente",
-  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem épico, direção de arte rica e detalhada, formato vertical 9:16. Dias de hoje, cidade brasileira. A MULHER: 40 anos, pele morena, cabelo escuro preso, blusa verde-escura. Ela caminha por um corredor de hospital moderno e claro, com passos firmes e o rosto em paz, e uma luz dourada suave caminha ao seu lado, acompanhando-a. Câmera lenta frontal. Sem texto legível, sem legendas, sem logotipos, sem velas, sem névoa, sem fumaça densa, sem bebidas alcoólicas, sem correntes, sem cruzes, sem pessoas reais conhecidas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura."
+  "status": "enviado",
+  "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem épico, direção de arte rica e detalhada, formato vertical 9:16. Dias de hoje, cidade brasileira. A MULHER: 40 anos, pele morena, cabelo escuro preso, blusa verde-escura. Ela caminha por um corredor de hospital moderno e claro, com passos firmes e o rosto em paz, e uma luz dourada suave caminha ao seu lado, acompanhando-a. Câmera lenta frontal. Sem texto legível, sem legendas, sem logotipos, sem velas, sem névoa, sem fumaça densa, sem bebidas alcoólicas, sem correntes, sem cruzes, sem pessoas reais conhecidas. Fotografia real, nítida, alto contraste, cores ricas, sem aspecto de pintura.",
+  "conv": "5690a73a11c3f45d",
+  "enviado": "2027-01-01 04:12 UTC"
  }
 ]
