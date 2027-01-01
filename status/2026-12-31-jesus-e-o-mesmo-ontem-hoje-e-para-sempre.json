@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-31-jesus-e-o-mesmo-ontem-hoje-e-para-sempre",
+ "tipo": "imagem",
+ "inicio": "2027-01-01T01:11:04.972576Z",
+ "etapas": [
+  "container feed IG: {'id': '18108296768482228'}",
+  "processamento: {'id': '18108296768482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "feed IG publicado: {'id': '18115774964316627'}",
+  "convite aceito em celioleme: {'success': True}",
+  "container story IG cristoemnoscelioleme: {'id': '18108297125482228'}",
+  "processamento: {'id': '18108297125482228', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG cristoemnoscelioleme publicado: {'id': '17855901294697249'}",
+  "container story IG celioleme: {'id': '18669114046036265'}",
+  "processamento: {'id': '18669114046036265', 'status': 'Finished: Media has been uploaded and it is ready to be published.', 'status_code': 'FINISHED'}",
+  "story IG celioleme publicado: {'id': '18097647092232782'}",
+  "foto story FB: {'id': '122123512731531850'}",
+  "story FB: {'success': True, 'post_id': '1228326943467710'}",
+  "arquivos temporarios removidos"
+ ],
+ "permalink_ig": "https://www.instagram.com/p/Dhol4YODT_Z/",
+ "fim": "2027-01-01T01:12:18.433221Z"
+}
