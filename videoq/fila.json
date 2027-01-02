@@ -2758,18 +2758,18 @@
  {
   "id": "Z09",
   "reel": "ZAQUEU",
-  "status": "pendente",
+  "status": "enviado",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16, ambientação nos dias de hoje numa cidade brasileira moderna e elegante. O PROTAGONISTA (mesmo homem em todas as cenas): 45 anos, baixo (1,60 m), bonito e bem cuidado, terno azul-marinho sob medida, camisa branca, relógio dourado, cabelo escuro curto com têmporas grisalhas, barba curta bem aparada, pele morena clara. Ele abre a porta de uma casa elegante e moderna, radiante de alegria, e faz sinal para alguém entrar; uma luz quente entra pela porta e enche a sala com mesa posta com jarras de suco. Nenhuma figura aparece. Pessoas bonitas e bem vestidas. Nenhuma figura de Jesus, nenhum personagem vestido de túnica, nenhuma silhueta humana de luz. Sem texto legível, sem legendas, sem logotipos, sem velas, sem cruzes, sem correntes, sem bebidas alcoólicas, sem mãos postas em oração. Fotografia real, nítida, cores ricas, sem aspecto de pintura.",
-  "conv": null,
-  "enviado": null
+  "conv": "2c56ea7c825b567c",
+  "enviado": "2027-01-02 10:17 UTC"
  },
  {
   "id": "Z10",
   "reel": "ZAQUEU",
-  "status": "pendente",
+  "status": "enviado",
   "prompt": "Vídeo realista, estilo cinematográfico de longa-metragem, direção de arte rica e detalhada, formato vertical 9:16, ambientação nos dias de hoje numa cidade brasileira moderna e elegante. Do lado de fora do portão dessa casa elegante, vizinhos bem vestidos cruzam os braços, franzem a testa e comentam entre si com reprovação. Pessoas bonitas e bem vestidas. Nenhuma figura de Jesus, nenhum personagem vestido de túnica, nenhuma silhueta humana de luz. Sem texto legível, sem legendas, sem logotipos, sem velas, sem cruzes, sem correntes, sem bebidas alcoólicas, sem mãos postas em oração. Fotografia real, nítida, cores ricas, sem aspecto de pintura.",
-  "conv": null,
-  "enviado": null
+  "conv": "97df9b17e0238464",
+  "enviado": "2027-01-02 10:18 UTC"
  },
  {
   "id": "Z11",
