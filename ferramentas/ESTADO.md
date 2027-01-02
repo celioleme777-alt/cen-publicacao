@@ -420,3 +420,4 @@ Atualizado 23/11/2026.
 - 02/01 08h BRT: PM10/PM11 baixados e OK; REEL_PESCA_v1 (1:56, 57 MB) montado e enviado ao Celio para aprovação (22/01). Fila de publicação intocada.
 - 02/01: Fornalha F01-F05 baixadas. F05 (close dos três jovens) traz rostos diferentes dos de F03/F04 (pele mais escura, outros traços): avaliar na montagem; se destoar, refazer F05b com a descrição dos três de F03/F04.
 - 02/01 10h: Celio pediu os textos a regravar (Pesca, 3 frases) e 20 temas de posts; proposta em rascunhos/temas-04-02-a-03-03.md (aguarda aprovação).
+- 02/01 10:49: Celio aprovou os 20 temas 04/02-03/03 e os textos de regravação; pediu evitar a palavra 'menina' (menina dos olhos): trocado por 'pupila dos olhos' (NVI Zc 2:8). Regra: não usar 'menina dos olhos'.
